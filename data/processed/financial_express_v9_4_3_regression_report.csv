@@ -1,0 +1,10 @@
+﻿previous_decision,v9_4_3_decision,article_count
+accepted,accepted,21
+accepted,rejected,3
+accepted,review,6
+rejected,accepted,3
+rejected,rejected,103
+rejected,review,2
+review,accepted,5
+review,rejected,13
+review,review,23

@@ -1,0 +1,9 @@
+﻿previous_decision_input,v9_4_4_decision,count
+accepted,Accept,23
+accepted,Review,6
+rejected,Accept,4
+rejected,Reject,12
+rejected,Review,103
+review,Accept,11
+review,Reject,2
+review,Review,18

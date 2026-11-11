@@ -1,0 +1,526 @@
+
+===========================================================================
+1. FILE AVAILABILITY AND LOADING
+===========================================================================
+
+[OK] ACCEPTED
+Path: data\processed\financial_express_v9_3.csv
+Rows: 34
+Columns (26): ['article_id', 'date', 'date_source', 'listing_date', 'date_mismatch', 'date_validation', 'category', 'headline', 'author', 'author_extraction_status', 'body_length', 'paragraph_count', 'quality_flag', 'article_text', 'url', 'stock', 'sector', 'market_scope', 'financial_score', 'classification_confidence', 'classification_evidence', 'bangladesh_link_strength', 'market_evidence', 'sector_evidence', 'global_evidence', 'v9_decision_reason']
+
+[OK] REVIEW
+Path: data\processed\financial_express_v9_3_review.csv
+Rows: 65
+Columns (27): ['article_id', 'date', 'date_source', 'listing_date', 'date_mismatch', 'date_validation', 'category', 'headline', 'author', 'author_extraction_status', 'body_length', 'paragraph_count', 'quality_flag', 'article_text', 'url', 'stock', 'sector', 'market_scope', 'financial_score', 'classification_confidence', 'classification_evidence', 'bangladesh_link_strength', 'market_evidence', 'sector_evidence', 'global_evidence', 'v9_decision_reason', 'review_reason']
+
+[OK] REJECTED
+Path: data\processed\financial_express_v9_3_rejected.csv
+Rows: 80
+Columns (27): ['article_id', 'date', 'date_source', 'listing_date', 'date_mismatch', 'date_validation', 'category', 'headline', 'author', 'author_extraction_status', 'body_length', 'paragraph_count', 'quality_flag', 'article_text', 'url', 'stock', 'sector', 'market_scope', 'financial_score', 'classification_confidence', 'classification_evidence', 'bangladesh_link_strength', 'market_evidence', 'sector_evidence', 'global_evidence', 'v9_decision_reason', 'reject_reason']
+
+[OK] VALIDATION
+Path: data\processed\financial_express_v9_3_validation.csv
+Rows: 179
+Columns (12): ['url', 'listing_date', 'category', 'publication_date', 'date_source', 'date_mismatch', 'body_length', 'paragraph_count', 'quality_flag', 'author_extraction_status', 'decision', 'reason']
+
+[OK] STATE
+Path: data\checkpoint\financial_express_v9_3_state.csv
+Rows: 179
+Columns (4): ['url', 'status', 'updated_at', 'detail']
+
+[OK] URLS
+Path: data\raw\financial_express_v9_3_urls.csv
+Rows: 179
+Columns (4): ['url', 'listing_date', 'category', 'listing_headline']
+
+===========================================================================
+2. DATA QUALITY AUDIT
+===========================================================================
+
+--- ACCEPTED ---
+Unique URLs: 34
+Duplicate URL rows: 0
+Missing URLs: 0
+Duplicate article IDs: 0
+Missing headlines: 0
+Unique headlines: 34
+Valid publication dates: 34
+Invalid/missing dates: 0
+Date range: 2014-01-01 00:00:00 to 2022-08-31 00:00:00
+Empty bodies: 0
+Bodies under 500 chars: 0
+Bodies 500-999 chars: 2
+Bodies 1000+ chars: 32
+Average body length: 3649.3
+Median body length: 3136.0
+Maximum body length: 8,948
+Authors detected: 31
+Authors missing: 3
+
+--- REVIEW ---
+Unique URLs: 65
+Duplicate URL rows: 0
+Missing URLs: 0
+Duplicate article IDs: 0
+Missing headlines: 0
+Unique headlines: 64
+Valid publication dates: 65
+Invalid/missing dates: 0
+Date range: 2007-07-01 00:00:00 to 2022-08-31 00:00:00
+Empty bodies: 7
+Bodies under 500 chars: 12
+Bodies 500-999 chars: 7
+Bodies 1000+ chars: 46
+Average body length: 2213.8
+Median body length: 2177.0
+Maximum body length: 7,928
+Authors detected: 23
+Authors missing: 42
+
+--- REJECTED ---
+Unique URLs: 80
+Duplicate URL rows: 0
+Missing URLs: 0
+Duplicate article IDs: 0
+Missing headlines: 0
+Unique headlines: 79
+Valid publication dates: 80
+Invalid/missing dates: 0
+Date range: 2013-11-24 00:00:00 to 2022-08-31 00:00:00
+Empty bodies: 6
+Bodies under 500 chars: 15
+Bodies 500-999 chars: 18
+Bodies 1000+ chars: 47
+Average body length: 1391.2
+Median body length: 1231.5
+Maximum body length: 5,712
+Authors detected: 13
+Authors missing: 67
+
+--- VALIDATION ---
+Unique URLs: 179
+Duplicate URL rows: 0
+Missing URLs: 0
+
+--- STATE ---
+Unique URLs: 179
+Duplicate URL rows: 0
+Missing URLs: 0
+
+--- URLS ---
+Unique URLs: 179
+Duplicate URL rows: 0
+Missing URLs: 0
+
+===========================================================================
+3. CLASSIFICATION DISTRIBUTION
+===========================================================================
+
+--- ACCEPTED ---
+
+[market_scope]
+market_scope
+macroeconomic      16
+broad_market       10
+stock_specific      5
+sector_specific     3
+
+[sector]
+sector
+MISSING                     25
+Fuel & Power                 4
+Banking                      2
+Telecommunication            2
+Banking; Pharmaceuticals     1
+
+[stock]
+stock
+MISSING                                  29
+Eastern Bank                              1
+Power Grid                                1
+Eastern Bank; Beximco Pharmaceuticals     1
+BRAC Bank                                 1
+Grameenphone; Robi Axiata                 1
+
+[date_validation]
+date_validation
+valid_window    34
+
+[v9_decision_reason]
+v9_decision_reason
+Explicit Bangladesh-linked macroeconomic evidence                                  16
+Bangladesh exchange/capital-market evidence                                        10
+Target-company mention corroborated by financial/market context                     5
+Bangladesh-linked sector evidence with local institutional/market corroboration     3
+
+[quality_flag]
+quality_flag
+normal    34
+
+[date_mismatch]
+date_mismatch
+MISSING    34
+
+--- REVIEW ---
+
+[market_scope]
+market_scope
+unclassified     50
+macroeconomic    10
+global_macro      5
+
+[sector]
+sector
+MISSING            62
+Fuel & Power        2
+Pharmaceuticals     1
+
+[stock]
+stock
+MISSING    65
+
+[date_validation]
+date_validation
+valid_window                         57
+publication_listing_date_mismatch     8
+
+[v9_decision_reason]
+v9_decision_reason
+Insufficient Bangladesh financial/market evidence                      50
+Possible Bangladesh financial relevance; manual validation required     9
+International story without established Bangladesh linkage              5
+Explicit Bangladesh-linked macroeconomic evidence                       1
+
+[quality_flag]
+quality_flag
+normal                               54
+short_or_missing_body                 7
+possible_caption_or_short_article     4
+
+[date_mismatch]
+date_mismatch
+MISSING    57
+True        8
+
+--- REJECTED ---
+
+[market_scope]
+market_scope
+unclassified     77
+global_macro      2
+macroeconomic     1
+
+[sector]
+sector
+MISSING    80
+
+[stock]
+stock
+MISSING    80
+
+[date_validation]
+date_validation
+valid_window                         76
+publication_listing_date_mismatch     4
+
+[v9_decision_reason]
+v9_decision_reason
+Insufficient Bangladesh financial/market evidence                56
+Non-financial section/headline signal; manual review required    24
+
+[quality_flag]
+quality_flag
+normal                               73
+short_or_missing_body                 6
+possible_caption_or_short_article     1
+
+[date_mismatch]
+date_mismatch
+MISSING    76
+True        4
+
+===========================================================================
+4. ACCEPTED ARTICLE INSPECTION
+===========================================================================
+      date listing_date                                                                  headline                                 stock                   sector    market_scope                author  financial_score classification_confidence date_validation                                                              v9_decision_reason
+2014-01-01   2014-01-01                          Larger PCBs see fall in operating profits in ‘13                          Eastern Bank                  Banking  stock_specific        Siddique Islam               21                    medium    valid_window                 Target-company mention corroborated by financial/market context
+2014-01-01   2014-01-01 2014: Carrying the baggage of past year\\\'s political, economic troubles                                   NaN                      NaN    broad_market     Shamsul Huq Zahid               17                      high    valid_window                                     Bangladesh exchange/capital-market evidence
+2014-01-01   2014-01-01                              Where are the state-owned banks heading to ?                                   NaN                      NaN   macroeconomic       Syed Ashraf Ali               12                      high    valid_window                               Explicit Bangladesh-linked macroeconomic evidence
+2014-01-01   2014-01-01                            Political turmoil sends jitters to the economy                                   NaN                      NaN    broad_market       Syed Jamaluddin               19                      high    valid_window                                     Bangladesh exchange/capital-market evidence
+2014-01-01   2014-01-01                                 Bangladesh economy set for unsavoury 2014                                   NaN                      NaN   macroeconomic       Rahman Jahangir               14                      high    valid_window                               Explicit Bangladesh-linked macroeconomic evidence
+2014-01-01   2014-01-01                                     Ending political turmoil for survival                                   NaN                      NaN   macroeconomic         Maskurul Alam                9                      high    valid_window                               Explicit Bangladesh-linked macroeconomic evidence
+2014-01-01   2014-01-01                        Tax authorities find 2013 as an uncomfortable year                                   NaN                      NaN   macroeconomic     Doulot Akter Mala                5                      high    valid_window                               Explicit Bangladesh-linked macroeconomic evidence
+2014-01-01   2014-01-01                                   Stock market sees off a tumultuous year                                   NaN                      NaN    broad_market          Babul Barman               44                      high    valid_window                                     Bangladesh exchange/capital-market evidence
+2014-01-01   2014-01-01                                                AMTOB honours disabled FFs                                   NaN        Telecommunication sector_specific             FE Report                6                    medium    valid_window Bangladesh-linked sector evidence with local institutional/market corroboration
+2014-01-01   2014-01-01                                      NBFIs can adjust loans by Dec \\\'14                                   NaN                      NaN    broad_market             FE Report               10                      high    valid_window                                     Bangladesh exchange/capital-market evidence
+2014-01-01   2014-01-01   Jewellery pawnbrokers charge sky high interest on borrowers in Jhenidah                                   NaN                      NaN   macroeconomic     Our Correspondent                8                      high    valid_window                               Explicit Bangladesh-linked macroeconomic evidence
+2014-01-01   2014-01-01                                  EPB holds seminar on GSP rules of origin                                   NaN                      NaN   macroeconomic     Our Correspondent                7                      high    valid_window                               Explicit Bangladesh-linked macroeconomic evidence
+2015-02-15   2015-02-15                                Uncertainties loom over economy, says MCCI                                   NaN                      NaN    broad_market             FE Report               13                      high    valid_window                                     Bangladesh exchange/capital-market evidence
+2015-02-15   2015-02-15                              BB to create $500m fund for green industries                                   NaN                      NaN   macroeconomic             FE Report                9                      high    valid_window                               Explicit Bangladesh-linked macroeconomic evidence
+2015-02-15   2015-02-15                             Moody\\\'s hints at slide in BD credit rating                                   NaN                      NaN   macroeconomic             FE Report                7                      high    valid_window                               Explicit Bangladesh-linked macroeconomic evidence
+2015-02-15   2015-02-15                              Achieving a higher level of economic freedom                                   NaN                      NaN    broad_market Jafar Ahmed Chowdhury               17                      high    valid_window                                     Bangladesh exchange/capital-market evidence
+2015-02-15   2015-02-15                                     Holding in check Europe\\\'s downfall                                   NaN                      NaN   macroeconomic   Musawer Ahmad Saqif                5                      high    valid_window                               Explicit Bangladesh-linked macroeconomic evidence
+2015-02-15   2015-02-15                                           Global oil price and Bangladesh                                   NaN             Fuel & Power   macroeconomic    Shahiduzzaman Khan               11                      high    valid_window                               Explicit Bangladesh-linked macroeconomic evidence
+2015-02-15   2015-02-15                   IOCs to be invited next year to explore Bay hydrocarbon                                   NaN             Fuel & Power sector_specific             FE Report                5                    medium    valid_window Bangladesh-linked sector evidence with local institutional/market corroboration
+2015-02-15   2015-02-15                 Four-lane road to connect Cox\\\'s Bazar with Maheshkhali                                   NaN             Fuel & Power sector_specific     FHM Humayan Kabir                7                    medium    valid_window Bangladesh-linked sector evidence with local institutional/market corroboration
+2015-02-15   2015-02-15                Vibrant stock market depends on stable politics, says MCCI                                   NaN                      NaN    broad_market             FE Report               26                      high    valid_window                                     Bangladesh exchange/capital-market evidence
+2015-02-15   2015-02-15                   BB governor for e-currency to fit in digital Bangladesh                                   NaN                      NaN   macroeconomic        Siddique Islam               17                      high    valid_window                               Explicit Bangladesh-linked macroeconomic evidence
+2022-08-31   2022-08-31                                                 Another NBFI on the anvil                                   NaN                      NaN   macroeconomic        SIDDIQUE ISLAM                7                      high    valid_window                               Explicit Bangladesh-linked macroeconomic evidence
+2022-08-31   2022-08-31  Rights activists call for sustainable reintegration of migrant returnees                                   NaN                      NaN   macroeconomic             FE REPORT                5                      high    valid_window                               Explicit Bangladesh-linked macroeconomic evidence
+2022-08-31   2022-08-31                                   HC summons BFIU chief for info holdback                                   NaN                      NaN   macroeconomic             FE REPORT                6                      high    valid_window                               Explicit Bangladesh-linked macroeconomic evidence
+2022-08-31   2022-08-31                          Welcome approach to rid ADP of wasteful projects                                   NaN                      NaN   macroeconomic                   NaN                5                      high    valid_window                               Explicit Bangladesh-linked macroeconomic evidence
+2022-08-31   2022-08-31         Poor pvt sector investment, low allocation in health, edn sectors                                   NaN                      NaN    broad_market             FE REPORT               14                      high    valid_window                                     Bangladesh exchange/capital-market evidence
+2022-08-31   2022-08-31                                         HC orders action against culprits                                   NaN                      NaN   macroeconomic             FE REPORT                6                      high    valid_window                               Explicit Bangladesh-linked macroeconomic evidence
+2022-08-31   2022-08-31                   Unit-1 of Rampal plant to go into commercial run in Oct                            Power Grid             Fuel & Power  stock_specific                   NaN               10                    medium    valid_window                 Target-company mention corroborated by financial/market context
+2022-08-31   2022-08-31                       Sonali Paper's new product line goes into operation                                   NaN                      NaN    broad_market             FE REPORT               12                      high    valid_window                                     Bangladesh exchange/capital-market evidence
+2022-08-31   2022-08-31                               Stocks extend gains for fourth straight day Eastern Bank; Beximco Pharmaceuticals Banking; Pharmaceuticals  stock_specific             FE REPORT               38                    medium    valid_window                 Target-company mention corroborated by financial/market context
+2022-08-31   2022-08-31                           Orion Infusion share price doubles in two weeks                                   NaN                      NaN    broad_market             FE REPORT                9                      high    valid_window                                     Bangladesh exchange/capital-market evidence
+2022-08-31   2022-08-31                                BRAC Bank, upay sign deal on fund transfer                             BRAC Bank                  Banking  stock_specific                   NaN                8                      high    valid_window                 Target-company mention corroborated by financial/market context
+2022-08-31   2022-08-31                                        Move underway to boost BR earnings             Grameenphone; Robi Axiata        Telecommunication  stock_specific             FE REPORT               11                    medium    valid_window                 Target-company mention corroborated by financial/market context
+
+===========================================================================
+5. REVIEW ARTICLE INSPECTION
+===========================================================================
+      date listing_date                                                                           headline  stock          sector  market_scope                   date_validation                                                  v9_decision_reason
+2014-01-01   2014-01-01                                                                Happy New Year 2014    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                                   Challenges ahead of RMG industry    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                          Mozena calls for \\\'serious dialogue\\\'    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                             154 opposition men held in eight dists    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                Khaleda had a plan of subversive acts, says Quamrul    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2011-12-30   2014-01-01                                                Pro-AL blue panel sweeps DUTA polls    NaN             NaN  unclassified publication_listing_date_mismatch                   Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                                  Wi-Fi service on BUET campus soon    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2013-08-07   2014-01-01                                             Moon sighting committee meets tomorrow    NaN             NaN  unclassified publication_listing_date_mismatch                   Insufficient Bangladesh financial/market evidence
+2008-01-01   2014-01-01                                                             Welcoming the New Year    NaN             NaN  unclassified publication_listing_date_mismatch                   Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                               Sharp contrast between two countries    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                             US disappointed, renews call for intensifying dialogue    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                           Darkness to go in New Year, says Khaleda    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2017-07-11   2014-01-01                                                                        News Briefs    NaN             NaN  unclassified publication_listing_date_mismatch                   Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                                                 Photo:Premier Bank    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                 Record 5.17m tonnes Aman rice produced in N-region    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2007-07-01   2014-01-01                                                                        news digest    NaN             NaN  unclassified publication_listing_date_mismatch                   Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                          Foreign business proposals being diverted from Bangladesh    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                       Political turmoil halts output in fish processing industries    NaN             NaN macroeconomic                      valid_window Possible Bangladesh financial relevance; manual validation required
+2014-01-01   2014-01-01 Poor response from taxpayers as deadline for tax return submission expires Tuesday    NaN             NaN macroeconomic                      valid_window Possible Bangladesh financial relevance; manual validation required
+2014-01-01   2014-01-01                        BD to press Yangon for shipping links at JTC meeting Jan 14    NaN             NaN macroeconomic                      valid_window Possible Bangladesh financial relevance; manual validation required
+2014-01-01   2014-01-01                        China may raise Iran oil imports with new contract: Sources    NaN             NaN  global_macro                      valid_window          International story without established Bangladesh linkage
+2015-02-15   2015-02-15                         PM calls upon Muslims to resist BNP-Jamaat’s evil politics    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                             PM must take move to end crisis: B Chy    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                             Civil society leaders renew call for national dialogue    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                  Plea to observe \\\'Sundarbans Day\\\' nationally    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                     Move on to set up Dhaka-Jessore rail network thru Padma bridge    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                                           Not always about profits    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                             Tigers need to regroup themselves fast    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                                            Extra-judicial killings    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                                   Dozen more haats in border areas    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                                      ADR in tax dispute resolution    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                                      Traders threaten tougher move    NaN             NaN macroeconomic                      valid_window Possible Bangladesh financial relevance; manual validation required
+2013-08-04   2015-02-15                                                     NAV of MTB Unit Fund disclosed    NaN             NaN  unclassified publication_listing_date_mismatch                   Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                 Yemen clashes kill 26 as embassy closures continue    NaN             NaN  global_macro                      valid_window          International story without established Bangladesh linkage
+2015-02-15   2015-02-15                                          Boko Haram attacks Nigerian city of Gombe    NaN             NaN  global_macro                      valid_window          International story without established Bangladesh linkage
+2015-02-15   2015-02-15                            Manufacturing sector feels the chill from tumult : MCCI    NaN    Fuel & Power macroeconomic                      valid_window Possible Bangladesh financial relevance; manual validation required
+2015-02-15   2015-02-15                                       Tofail upbeat on attaining mid-income status    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2014-09-22   2015-02-15                                          Call off hartal, FBCCI urges BNP alliance    NaN             NaN macroeconomic publication_listing_date_mismatch                   Explicit Bangladesh-linked macroeconomic evidence
+2017-07-11   2015-02-15                                                                        News Briefs    NaN             NaN  unclassified publication_listing_date_mismatch                   Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                              94pc of pvt healthcare outlets errant    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                          Limping BRT project seeks yet longer time    NaN             NaN macroeconomic                      valid_window Possible Bangladesh financial relevance; manual validation required
+2022-08-31   2022-08-31                           People are boarding a boat at Bandar Ghat in Narayanganj    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                   Seven more healthcare centres sealed off in city    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                                  Govt to fix prices within 15 days    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                        Govt must face trial for enforced disappearances, warns BNP    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                              AL will resist BNP’s vandalism: Hasan    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                             New Dy Speaker pays tributes to Liberation War martyrs    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                              Patriotism was base of Bangabandhu's ideology: Anisul    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31          ACC finds massive irregularities in ticket pricing by pvt train operators    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                        How worthy Geneva Package is for Bangladesh    NaN Pharmaceuticals macroeconomic                      valid_window Possible Bangladesh financial relevance; manual validation required
+2022-08-31   2022-08-31                                               Consumer rights protection a far cry    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                                                   Stop child abuse    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                                  Potential of eco-entrepreneurship    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                               Benefits of integrating BBIN sub-regional power grid    NaN    Fuel & Power macroeconomic                      valid_window Possible Bangladesh financial relevance; manual validation required
+2022-08-31   2022-08-31                              BD will never face economic crisis like Sri Lanka: PM    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                 Afghanistan's Rashid Khan (C) successfully appeals    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                         Sonali Bank again atop in implementing APA    NaN             NaN macroeconomic                      valid_window Possible Bangladesh financial relevance; manual validation required
+2022-08-31   2022-08-31                      Harina ferry terminal wears a deserted look, traders sit idle    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                           Perching pest management becomes popular    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                88 fishermen finally back home after 6-month ordeal    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                              Heavy gunfire rocks Iraq's Green Zone    NaN             NaN  global_macro                      valid_window          International story without established Bangladesh linkage
+2022-08-31   2022-08-31                                                6 million Afghans at risk of famine    NaN             NaN  global_macro                      valid_window          International story without established Bangladesh linkage
+2022-08-31   2022-08-31          A sanitary and phytosanitary (SPS) Information Management System Training    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                               Chattogram University Alumni Association of Michigan    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                BD now holds highest-ever food stock, says minister    NaN             NaN  unclassified                      valid_window                   Insufficient Bangladesh financial/market evidence
+
+===========================================================================
+6. REJECTED ARTICLE INSPECTION
+===========================================================================
+      date listing_date                                                                                      headline  stock  sector  market_scope                   date_validation                                            v9_decision_reason
+2014-01-01   2014-01-01                                                     Opposition’s non-stop blockade from today    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                                         AL, BNP lawyers say no to rally at SC    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                         No cent per cent guarantee of peaceful polls: HT Imam    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                                   Morshed Khan, wife, son sued for corruption    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                                       AL men burnt to death in C\\\'nawabganj    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                          Not of humans but of cows, OC about Rana Plaza bones    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                                                          2 found dead in city    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                                     Tk 30m illegal medicine seized at airport    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                                                  Thai: Will the army step in?    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                                            Wish for Kallis and his foundation    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                                                          2014 ushers new hope    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                                                Jan 5 polls very important: PM    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                                  Arrest warrants against Tazreen MD, Chairman    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2017-01-05   2014-01-01                                                                                Prayer Timings    NaN     NaN  unclassified publication_listing_date_mismatch Non-financial section/headline signal; manual review required
+2014-01-01   2014-01-01                                                      Time for stock mkt re-financing extended    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                                  Cold-related diseases break out in Chuadanga    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                                        Hi-tech park to be set up in Gaibandha    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                                4,515 hectares of land under wheat cultivation    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                                     Youth slaughtered by miscreants in Magura    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                                  Myanmar declares no more political prisoners    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                              Rescue for Antarctic ice-bound ship under threat    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                            Thai PM calls for peaceful end to political crisis    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                           Sparkling Sydney kicks off glitzy global 2014 party    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                         4 dead as tension spikes after Iraq protest camp shut    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2014-01-01   2014-01-01                                                                       Prime Bank clinch title    NaN     NaN  unclassified                      valid_window Non-financial section/headline signal; manual review required
+2014-01-01   2014-01-01                                             BD eliminated from ACC U-19 Asia Cup losing to SL    NaN     NaN  unclassified                      valid_window Non-financial section/headline signal; manual review required
+2014-01-01   2014-01-01                                                        I never cared about my records: Kallis    NaN     NaN  unclassified                      valid_window Non-financial section/headline signal; manual review required
+2014-01-01   2014-01-01                                             Warner recall puts power into Australia ODI squad    NaN     NaN  unclassified                      valid_window Non-financial section/headline signal; manual review required
+2014-01-01   2014-01-01                                                                Serena tested in season opener    NaN     NaN  unclassified                      valid_window Non-financial section/headline signal; manual review required
+2014-01-01   2014-01-01                                               Junaid\\\'s 5 keeps Pakistan high in first Test    NaN     NaN  global_macro                      valid_window Non-financial section/headline signal; manual review required
+2017-01-05   2015-02-15                                                                                Prayer Timings    NaN     NaN  unclassified publication_listing_date_mismatch Non-financial section/headline signal; manual review required
+2015-02-15   2015-02-15                                             Nagorik Samaj warns of risks, if initiative fails    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                             Train derails in Rajshahi due to sabotage: 2 held    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                                          People were happier under me: Ershad    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                                  \\\'Amar Ekushey\\\' gets recognition in USA    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                          Noor calls for abiding by law against early marriage    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                                     Foundation stones of bridge, flyover laid    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                                                  Couple found dead in Gazipur    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                              Hartal again from today while blockade continues    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                                                      Anwar Group unveils logo    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2013-11-24   2015-02-15                                                                      Photo: Exim Bank Limited    NaN     NaN  unclassified publication_listing_date_mismatch Non-financial section/headline signal; manual review required
+2015-02-15   2015-02-15                                                                 Photo: Popular Life Insurance    NaN     NaN  unclassified                      valid_window Non-financial section/headline signal; manual review required
+2015-02-15   2015-02-15                                     Drastic drop in flower sales disheartens Rajshahi traders    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                                          Truck helper killed in road accident    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                                   Man killed by stepbrother over land dispute    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                                        2 killed as boat capsizes in Narsingdi    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                  Briquette, charcoal substituting traditional fuel in N-dists    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                                        One shot dead, six arrested in Barguna    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                             Arvind Kejriwal swears to end \\\'VIP culture\\\'    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                                            Rare anti-coup protest in Thailand    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                                                  Ukraine peace deal in danger    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                           Myanmar in fresh airstrikes against northern rebels    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2015-02-15   2015-02-15                                                         NCL Cricket 4th round begins tomorrow    NaN     NaN  unclassified                      valid_window Non-financial section/headline signal; manual review required
+2015-02-15   2015-02-15                                                        Fans gear up for Indo-Pak grudge match    NaN     NaN  unclassified                      valid_window Non-financial section/headline signal; manual review required
+2015-02-15   2015-02-15                                           Sheikh Moni Memorial Int\\\'l Chess begins tomorrow    NaN     NaN  unclassified                      valid_window Non-financial section/headline signal; manual review required
+2015-02-15   2015-02-15                                          ICC admits umpire error in England\\\'s final wicket    NaN     NaN  unclassified                      valid_window Non-financial section/headline signal; manual review required
+2015-02-15   2015-02-15                                                           H’ball referee training course ends    NaN     NaN  unclassified                      valid_window Non-financial section/headline signal; manual review required
+2015-02-15   2015-02-15                                       Chigumbura pins hope Zimbabwe can maintain warm-up form    NaN     NaN  global_macro                      valid_window Non-financial section/headline signal; manual review required
+2014-05-04   2015-02-15                                      Photo: Bangladesh Bank governor Dr Atiur Rahman speaking    NaN     NaN macroeconomic publication_listing_date_mismatch Non-financial section/headline signal; manual review required
+2015-02-15   2015-02-15 Photo: A workshop on \\\'Money Laundering Prevention and Combating Financing of Terrorism\\\'    NaN     NaN  unclassified                      valid_window Non-financial section/headline signal; manual review required
+2022-08-31   2022-08-31                                                         AL not afraid of BNP's threat: Quader    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                     HC seeks to know why Samrat’s bail should not be scrapped    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                                      Stolen newborn rescued, five held in Ctg    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                                    HC grants bail to Gen Harun for six months    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                                                237 more dengue cases reported    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                                                  Health benefits of gardening    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                                              Pakistan floods cost $10 billion    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                                        MTB Foundation partners with Shushilan    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                              Lightning strike kills two brothers in Sunamganj    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                               Summer cauliflower makes Rajshahi farmers happy    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                                  European Union split on visa bans for Russia    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                                    India's Adani world's third-richest person    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                                                Babies wanted for nursing home    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+2022-08-31   2022-08-31                                                               Bangladesh's cricket fans cheer    NaN     NaN  unclassified                      valid_window Non-financial section/headline signal; manual review required
+2022-08-31   2022-08-31                                                                    Hong Kong face India today    NaN     NaN  unclassified                      valid_window Non-financial section/headline signal; manual review required
+2022-08-31   2022-08-31                                                                        Pele 'doing very well'    NaN     NaN  unclassified                      valid_window Non-financial section/headline signal; manual review required
+2022-08-31   2022-08-31                                                     Serena starts US Open farewell with a win    NaN     NaN  unclassified                      valid_window Non-financial section/headline signal; manual review required
+2022-08-31   2022-08-31                             Australia's Mitchell Marsh out of Zimbabwe, NZ series with injury    NaN     NaN  unclassified                      valid_window Non-financial section/headline signal; manual review required
+2022-08-31   2022-08-31                                  Ghana striker Inaki Williams injured for 1st time since 2016    NaN     NaN  unclassified                      valid_window Non-financial section/headline signal; manual review required
+2022-08-31   2022-08-31                                                  Shwapno opens new outlet at Savar Bazar Road    NaN     NaN  unclassified                      valid_window             Insufficient Bangladesh financial/market evidence
+
+===========================================================================
+7. DATE MISMATCH AUDIT
+===========================================================================
+
+ACCEPTED: 0 date mismatches
+
+REVIEW: 8 date mismatches
+listing_date       date                                  headline                                                                                            url                   date_validation
+  2014-01-01 2011-12-30       Pro-AL blue panel sweeps DUTA polls        https://today.thefinancialexpress.com.bd/metro-news/pro-al-blue-panel-sweeps-duta-polls publication_listing_date_mismatch
+  2014-01-01 2013-08-07    Moon sighting committee meets tomorrow     https://today.thefinancialexpress.com.bd/metro-news/moon-sighting-committee-meets-tomorrow publication_listing_date_mismatch
+  2014-01-01 2008-01-01                    Welcoming the New Year                      https://today.thefinancialexpress.com.bd/editorial/welcoming-the-new-year publication_listing_date_mismatch
+  2014-01-01 2017-07-11                               News Briefs                           https://today.thefinancialexpress.com.bd/stock-corporate/news-briefs publication_listing_date_mismatch
+  2014-01-01 2007-07-01                               news digest                                     https://today.thefinancialexpress.com.bd/world/news-digest publication_listing_date_mismatch
+  2015-02-15 2013-08-04            NAV of MTB Unit Fund disclosed        https://today.thefinancialexpress.com.bd/stock-corporate/nav-of-mtb-unit-fund-disclosed publication_listing_date_mismatch
+  2015-02-15 2014-09-22 Call off hartal, FBCCI urges BNP alliance https://today.thefinancialexpress.com.bd/trade-market/call-off-hartal-fbcci-urges-bnp-alliance publication_listing_date_mismatch
+  2015-02-15 2017-07-11                               News Briefs                              https://today.thefinancialexpress.com.bd/trade-market/news-briefs publication_listing_date_mismatch
+
+REJECTED: 4 date mismatches
+listing_date       date                                                 headline                                                                                                           url                   date_validation
+  2014-01-01 2017-01-05                                           Prayer Timings                                             https://today.thefinancialexpress.com.bd/last-page/prayer-timings publication_listing_date_mismatch
+  2015-02-15 2017-01-05                                           Prayer Timings                                            https://today.thefinancialexpress.com.bd/first-page/prayer-timings publication_listing_date_mismatch
+  2015-02-15 2013-11-24                                 Photo: Exim Bank Limited                              https://today.thefinancialexpress.com.bd/stock-corporate/photo-exim-bank-limited publication_listing_date_mismatch
+  2015-02-15 2014-05-04 Photo: Bangladesh Bank governor Dr Atiur Rahman speaking https://today.thefinancialexpress.com.bd/trade-market/photo-bangladesh-bank-governor-dr-atiur-rahman-speaking publication_listing_date_mismatch
+
+===========================================================================
+8. CROSS-FILE DUPLICATE CHECK
+===========================================================================
+ACCEPTED ∩ REVIEW: 0 duplicate URLs
+ACCEPTED ∩ REJECTED: 0 duplicate URLs
+REVIEW ∩ REJECTED: 0 duplicate URLs
+
+Unique URLs across all three: 179
+Total category URL count: 179
+
+===========================================================================
+9. CHECKPOINT STATE AUDIT
+===========================================================================
+
+State status distribution:
+status
+rejected    80
+review      65
+accepted    34
+
+State URLs: 179
+Duplicate state URLs: 0
+State URLs missing from output: 4
+Output URLs missing from state: 4
+
+===========================================================================
+10. URL DISCOVERY AUDIT
+===========================================================================
+Discovered rows: 179
+Unique discovered URLs: 179
+Duplicate discovered URLs: 0
+
+[listing_date]
+listing_date
+2014-01-01    63
+2015-02-15    58
+2022-08-31    58
+
+[category]
+category
+politics-policies    18
+metro-news           18
+stock-corporate      18
+sports               18
+editorial            17
+country              17
+world                17
+trade-market         17
+first-page           16
+last-page            16
+views-opinion         6
+views-reviews         1
+
+===========================================================================
+11. FINAL SUMMARY
+===========================================================================
+ACCEPTED: 34 rows
+REVIEW: 65 rows
+REJECTED: 80 rows
+VALIDATION: 179 rows
+STATE: 179 rows
+URLS: 179 rows
+
+Total classified output rows: 179
+ACCEPTED: 18.99%
+REVIEW: 36.31%
+REJECTED: 44.69%

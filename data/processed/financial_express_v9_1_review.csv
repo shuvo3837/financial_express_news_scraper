@@ -1,0 +1,296 @@
+﻿article_id,date,date_source,listing_date,date_mismatch,date_validation,headline,author,article_text,url,stock,sector,market_scope,financial_score,classification_confidence,classification_evidence,bangladesh_link_strength,market_evidence,sector_evidence,global_evidence,v9_decision_reason,review_reason
+6890ddddc30f50a9,2014-01-01,post_content_byline,2014-01-01,,valid_window,Happy New Year 2014,,,https://today.thefinancialexpress.com.bd/first-page/happy-new-year-2014,,,unclassified,0,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": []}",none,,{},,Insufficient Bangladesh financial/market evidence,Headline or extracted article body is too short
+42084250e2c6583f,2011-12-30,post_content_byline,2014-01-01,True,publication_listing_date_mismatch,Pro-AL blue panel sweeps DUTA polls,,,https://today.thefinancialexpress.com.bd/metro-news/pro-al-blue-panel-sweeps-duta-polls,,,unclassified,0,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": []}",none,,{},,Insufficient Bangladesh financial/market evidence,Publication date outside target window: 2011-12-30
+fb175586e7d957aa,2013-08-07,post_content_byline,2014-01-01,True,publication_listing_date_mismatch,Moon sighting committee meets tomorrow,,,https://today.thefinancialexpress.com.bd/metro-news/moon-sighting-committee-meets-tomorrow,,,unclassified,0,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": []}",none,,{},,Insufficient Bangladesh financial/market evidence,Publication date outside target window: 2013-08-07
+3c5c7a82f6c87154,2008-01-01,post_content_byline,2014-01-01,True,publication_listing_date_mismatch,Welcoming the New Year,,,https://today.thefinancialexpress.com.bd/editorial/welcoming-the-new-year,,,unclassified,0,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": []}",none,,{},,Insufficient Bangladesh financial/market evidence,Publication date outside target window: 2008-01-01
+4f35d681bb8813e9,2017-01-05,post_content_byline,2014-01-01,True,publication_listing_date_mismatch,Prayer Timings,,,https://today.thefinancialexpress.com.bd/last-page/prayer-timings,,,unclassified,0,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": []}",none,,{},,Insufficient Bangladesh financial/market evidence,Publication date differs from archive listing date by more than one day; manual date validation required
+90d8cc3c485066c3,2017-07-11,post_content_byline,2014-01-01,True,publication_listing_date_mismatch,News Briefs,,"Construction fairs begin Thursday
+
+Four international expositions related to building materials will begin Thursday in the city's International Convention City Bashundhara (ICCB) aiming to give an impetus to the country's construction sector. The three-day event is expected create a matchmaking platform for the stakeholders showcasing the latest products, services and trending technology at one place. The expo organisers made the announcement at a press conference at a city hotel on Monday. According to the organisers, the expos are '3rd Bangladesh Buildcon International Expo 2017', 'Bangladesh Lighting Expo 2017', 'Bangladesh Wood International Expo 2017' and '2nd Interior Exterior International Expo 2017'. ASK Trade and Exhibition Limited, along with Futurex Trade and Events Limited and F Touch Events limited is organising the fair. Director of ASK trade Nandogopal K, sponsoring company Saif Powertec Limited's Director Mohammed Shawkat Hossain Khan and JAT holdings Bangladesh Limited's Assistant General Manager Md. Tazul Islam attended the press conference, among others. According to the organisers, State Minister for Power, Energy and Mineral Resource Nasrul Hamid is expected to inaugurate the expo on Thursday. Building construction and materials related 200 local and foreign companies from India, China, Turkey, Singapore, Vietnam, Italy and Germany will display participate in the trade fairs. They will display hundreds of construction materials including bathroom fittings, sanitaryware, chemicals, machinery, lighting equipment, wooden materials, and tools to build furniture and lacquers The expos will remain open for the visitors from 11 am to 7 pm and there will be no entree fees. — FE Report
+
+IATA holds safety training for Biman crew
+
+The International Air Transport Association (IATA) organised a three-day safety programme titled ""Crew Resource Management for Instructor (CRMI)"" for Biman Bangladesh Airlines crew at the Bangladesh Airlines Training Centre. World renowned aviation trainer Richard Khan, who has 20,000 hours flying track record, is imparting the training programme, which was inaugurated by Biman's Managing Director and CEO AM Mosaddique Ahmed on Sunday, Biman said on Monday. The chief of the national flag carrier said Biman is implementing many safety related programmes to ensure full proof security and safety of the passengers. The safety programmes include safety management system, flight safety, flight data analysis, fire safety, airside safety and emergency response, he added. Biman Bangladesh achieved IATA Operational Safety Audit certificate in the last five years consecutively. A total of 16 crew including 13 of cockpit are receiving the training. — BSS",https://today.thefinancialexpress.com.bd/stock-corporate/news-briefs,,,unclassified,0,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [""bangladesh""], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": []}",strong,,{},,Insufficient Bangladesh financial/market evidence,Publication date differs from archive listing date by more than one day; manual date validation required
+f2975bce3870d659,2014-01-01,post_content_byline,2014-01-01,,valid_window,Photo:Premier Bank,,,https://today.thefinancialexpress.com.bd/stock-corporate/photopremier-bank,,,unclassified,2,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": [""bank""]}",none,,{},,Insufficient Bangladesh financial/market evidence,Headline or extracted article body is too short
+7148c5b4889bf0f8,2007-07-01,post_content_byline,2014-01-01,True,publication_listing_date_mismatch,news digest,,,https://today.thefinancialexpress.com.bd/world/news-digest,,,unclassified,0,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": []}",none,,{},,Insufficient Bangladesh financial/market evidence,Publication date outside target window: 2007-07-01
+8c0818e11f32b565,2014-01-01,post_content_byline,2014-01-01,,valid_window,Junaid\\\'s 5 keeps Pakistan high in first Test,,"ABU DHABI, Dec 31 (AFP): Paceman Junaid Khan grabbed five wickets and Bilawal Bhatti finished with three as Pakistan enjoyed the better of the opening day of the first Test against Sri Lanka in Abu Dhabi on Tuesday.
+
+Junaid claimed his fourth five-wicket haul, taking figures of 5-58, while Bhatti took 3-65 in his first Test as Sri Lanka were bowled out for 204 after Misbah-ul-Haq won the toss and opted to bowl first on a greenish Sheikh Zayed Stadium pitch.
+
+By the close on the opening day Pakistan reached 46-1 with debutant opener Ahmed Shehzad not out on 25. Fellow opener Khurram Manzoor ran himself out after making 21, leaving Pakistan trailing by 158 runs but with nine first-innings wickets remaining.
+
+Amidst the collapse in the Sri Lankan innings, skipper Angelo Mathews stood out, defying the Pakistan attack for 160 minutes for his 91.
+
+He added an invaluable 61 for the ninth wicket with Shaminda Eranga (14) to lift Sri Lanka from a precarious 124-8.",https://today.thefinancialexpress.com.bd/sports/junaids-5-keeps-pakistan-high-in-first-test,,,global_macro,0,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [""sri lanka""], ""financial_hits"": []}",none,,{},sri lanka,International story without strong Bangladesh linkage,International/global story; Bangladesh linkage not established
+baf929f2adf6842c,2014-01-01,post_content_byline,2014-01-01,,valid_window,Political turmoil halts output in fish processing industries,Sonia H Moni,"Frozen food exporters have been facing a tough time as the country's fish processing units can use only 10 per cent of their capacity for not having adequate fish supply for the last three months.
+
+According to the industry players, they could not bring adequate quantity of fishes to the processing plants due mainly to the ongoing political turmoil, leaving 90 per cent of the fish processing capacity unused.
+
+""Only 10 per cent of the total production capacity of fish processing plants could be used as the fish supply system broke down as a result of continuous political unrest,"" Bangladesh Frozen Foods Exporters Association (BFFEA) senior vice president Kazi Belayet Hossain told the FE.
+
+He said fish supply to fish processing plants for export and its transportation from Satkhira, Bagerhat, Khulna, Patuakhali, Jessore, Narail, Barguna, Barisal and Cox's Bazar, Chokoria, Chandpur, Sunamganj and Kishoreganj came to a halt due to political unrest.
+
+The number of fish processing plants in the country is 162 and their production capacity is 350,000 metric tonnes per year. And out of 162, only 50 to 55 processing plants are in operation, BFFEA sources said.
+
+Around 65 per cent fish processing plants are situated in Khulna region and the rest are in Chittagong, Chandpur, Sunamganj and Kishoreganj.
+
+Mr Hossain, also the managing director of Sobi Fish Processing Industries Ltd said: ""We tried to collect shrimp and fish from farm level but we were the victims of vandalism due to this political impasse including hartals and blockades in last three months.""
+
+""We could not carry shrimp and fish at all for than one and a half months as transportation system has totally collapsed.""
+
+""For this reason, production in most of the processing plants has been stopped but the wage of workers, electricity and other bills and bank loan are increasing gradually,"" he also said.
+
+BFFEA vice president said the amount of working capital and term loan for frozen food exporters from the state-owned and private banks stood at around Tk 17.00 billion and interest for October to December quarter stood at Tk 400 million.
+
+""The financial loss in terms of export in the sector from October to December quarter will stand at around Tk 1.80 billion due to the political turmoil and fall in international market price."" It has created liquidity crisis in frozen food sector.""
+
+Mr Amin, also the managing director of ARK Sea Foods Ltd said the exporters missed a lot of Christmas shipments due to the political stalemate and as a result, around 10,000 metric tonnes of frozen shrimp and other fishes valued at Tk 10 billion remain stockpiled.
+
+The exporters informed that price of per pound shrimp has fallen by maximum US$ 2 as they failed to export. The price of a pound of black tiger (16-20 size) was US $ 9.5 which is now US$ 7.5. On the other hand, a pound of fresh water prawn (U/5) was US$ 11.60 which is now US$ 10.50.
+
+The price has fallen in the international market as the demand of frozen food decreases among the importers after Christmas rush.
+
+He said: ""The export activities have been seriously hampered due to the political unrest but we shall have to bear all the expenditures including interest on bank loans, electricity and other utility bills on a regular basis.""
+
+""In this situation, the exporters are facing severe liquidity crisis and to get rid of this situation we need government support,"" BFFEA President also said.",https://today.thefinancialexpress.com.bd/trade-market/political-turmoil-halts-output-in-fish-processing-industries,,,macroeconomic,6,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [""bangladesh""], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": [""bank"", ""loan"", ""liquidity""]}",strong,,{},,Possible Bangladesh financial relevance; category ambiguous,Bangladesh relevance/confidence needs manual validation
+5c27d1adc0bf2cd5,2014-01-01,post_content_byline,2014-01-01,,valid_window,Poor response from taxpayers as deadline for tax return submission expires Tuesday,FE Report,"Deadline for submission of income tax returns expired Tuesday with a poor response from taxpayers despite extension of time thrice considering ongoing political turmoil.
+
+The National Board of Revenue (NBR) has received a large number of applications seeking more time with filing of 8,50,000 tax returns from the individual taxpayers until Monday.
+
+Last year, the NBR received a total of 1.1 million tax returns from the individual taxpayers.
+
+However, the final figure of tax return submission was not available as tax offices were receiving tax returns until filing of the report at 8.0 pm Tuesday.
+
+Explaining the reason for submission of poor tax returns, a senior tax official said many individual taxpayers could not submit their tax returns as Tuesday was holiday for commercial banks.
+
+""Tax payment receipt from banks is mandatory along with the tax returns. Taxpayers who haven't paid their tax in the banks failed to submit tax returns due to bank holidays on the last day of tax return submission,"" he added.
+
+After visiting some tax offices this correspondent found rush of taxpayers and tax lawyers to submit time petition before expiry of deadline.
+
+The official said NBR high-ups instructed the tax offices to be considerate in accepting time petitions as many of the taxpayers could not complete their returns due to political unrest.
+
+""We may receive a large number of time petition this year despite extension of deadline thrice,"" he said.
+
+The NBR extended deadline for submission of individuals' tax returns thrice this year.
+
+The first deadline was September 30, while second one October 31 and third December 1.
+
+The tax official said the NBR has extended the online TIN registration deadline but unable to extend the time for submission of individuals' tax returns further under the income tax law.
+
+""We have received a number of applications from the taxpayers for extending time for individuals' tax returns further but it is not possible as per existing income tax law,"" he added.
+
+According to income tax law, a Deputy Commissioner of Taxes (DCT) can allow three months' extension of tax return submission to an individual taxpayer. With the approval of joint commissioner, DCT can allow three more months, total six months, for submission of tax returns. Under the circumstances, extension of time for submission of individuals' tax returns is not possible beyond December 31 as taxmen cannot allow taxpayers to submit their returns after expiry of tax year on June 30.
+
+Considering political unrest and stagnant economic situation, the taxmen suggested the tax payers to seek time to the DCT for their respective tax files, the official said.
+
+On extension of e-TIN deadline, the tax official said taxpayers need some more time to adopt with the newly launched system.
+
+Some 9,50,000 taxpayers registered with e-TIN until Monday. Of the TIN holders, some 7,73,000 are existing taxpayers who have re-registered themselves by obtaining new TIN while 1,77,000 are new taxpayers.",https://today.thefinancialexpress.com.bd/trade-market/poor-response-from-taxpayers-as-deadline-for-tax-return-submission-expires-tuesday,,,macroeconomic,2,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [""national board of revenue"", ""nbr""], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": [""bank""]}",moderate,,{},,Possible Bangladesh financial relevance; category ambiguous,Bangladesh relevance/confidence needs manual validation
+7a1aaa84b8ec9923,2014-01-01,post_content_byline,2014-01-01,,valid_window,BD to press Yangon for shipping links at JTC meeting Jan 14,Rezaul Karim,"The government will press Yangon for allowing country's shipping links with Myanmar in the upcoming Bangladesh-Myanmar Joint Trade Commission (JTC) meeting to be held on January 14 next, in Myanmar to boost bilateral trade, officials said Tuesday.
+
+Besides, border trade, cooperation in the power and gas sectors, facilitation and promotion of trade and Asian Clearing Union (ACU) would be discussed on priority basis in the meeting, they said.
+
+The JTC meeting between Bangladesh and Myanmar would be held in Yangon from January 14 to 15. The previous JTC meeting was held in Dhaka last year.
+
+""The meeting will discuss various issues to enhance bilateral trade and introduce border trade and cooperate in power, gas, agriculture and fisheries sectors,' a Joint secretary, ministry of commerce (MoC) told the FE.
+
+""Introducing direct shipping links and opening up of border trade are the highest priority issues for the businessmen of Bangladesh, he said adding that Myanmar's businessmen also want to establish a close tie with us,"" he added.
+
+Presently, Myanmar is allowed to use Bangladesh's ports. But Bangladeshi ships are not allowed to touch Myanmar ports.
+
+Draft of Standard operating procedure (SOP) and the Agreement of Coastal & Maritime Shipping by Bangladesh have already been finalized. The contract, in this regard, might be signed within February next, if the Bangladesh-Myanmar authorities approve.
+
+""The Myanmar officials concerned will inspect our ports. Already, the Joint Shipping committee of Myanmar has been invited to visit Bangladesh ports,"" he said.
+
+Earlier, Myanmar was supposed to sign two separate agreements on setting up of direct shipping links between the two countries during the proposed visit of Myanmar's president Thein Sein in 2012. But the visit was postponed due to ethnic violence in Myanmar. Bangladesh officials already visited three ports in Myanmar. The ports are Yangon, Pathein and Sittw.
+
+According to the proposed agreement, both sides will allow movement of non-conventional vessels or small vessels, between the two countries in a bid to enhance bilateral trade through the waterways.
+
+The Myanmar government is ready to give long-term lease of land to Bangladeshi entrepreneurs for agricultural purposes from which both the countries would benefit.
+
+Officials of the MoC said the JTC meeting would discuss how to carry out most of the transactions through the ACU payment system.
+
+Bangladeshi importers now settle their payments for bulk shipments by bank drafts issued by foreign banks to a third country.
+
+The potential for setting up wholesale border markets at Bangladesh's Teknaf and Myanmar's Maungdaw, a border town, would also be discussed in the meeting.
+
+The volume of bilateral trade between Bangladesh and Myanmar was worth $ 79 million in fiscal year (FY) 2011-12. Bangladesh exported goods worth $ 13.45 million to Myanmar while imported goods worth $ 65.55 million from that country during the fiscal year (2011-2012).",https://today.thefinancialexpress.com.bd/trade-market/bd-to-press-yangon-for-shipping-links-at-jtc-meeting-jan-14,,,macroeconomic,2,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [""bangladesh"", ""bangladeshi""], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": [""bank""]}",strong,,{},,Possible Bangladesh financial relevance; category ambiguous,Bangladesh relevance/confidence needs manual validation
+167522cfaad254fc,2014-01-01,post_content_byline,2014-01-01,,valid_window,China may raise Iran oil imports with new contract: Sources,,"BEIJING, DEC 31(Reuters): China may buy more Iranian oil next year as a state trader is negotiating a new light crude contract that could raise imports from Tehran to levels not seen since tough Western sanctions were imposed in 2012, running the risk of upsetting Washington.
+
+An increase would go against the spirit of November's breakthrough agreement relaxing some of the stringent measures slapped on Iran two years ago over its nuclear program.
+
+The November deal between Tehran and the group known as P5+1 -- made up of the United States and five other global powers-paused efforts to reduce Iran's crude sales but required buyers to hold to ""current average amounts"" of Iranian oil imports.
+
+That agreement was seen as a reward for a softer diplomatic tone from Tehran that was forced, some US officials and lawmakers say, by US and EU sanctions that slashed Iran's oil exports by more than half to about 1 million barrels per day (bpd) and cost it as much as $80 billion in lost revenue.
+
+But industry sources say Chinese state-trader Zhuhai Zhenrong Corp, which was sanctioned by Washington in early 2012 for supplying gasoline to Iran, is in talks with the National Iranian Oil Company (NIOC) for a new contract for condensate.
+
+However, it was not clear how much of the light crude would be imported through any new term deal. Zhenrong or others could also continue buying condensate through spot deals.
+
+""If they do step up imports from Iran, they are risking more sanctions from the US,"" said a trader with a Western trading house that sells to China. ""The Chinese government may make some noises if overall imports from Iran rise too much, but not if there is a slight increase.""
+
+Zhenrong, an affiliate of China's defense authorities in the 1990s, acts largely as an import agent for China Petroleum and Chemical Corp, or Sinopec, whose refineries process Iranian crude.
+
+Zhenrong also buys a small amount for a PetroChina-controlled refinery.
+
+The new condensate contract would be through a subsidiary, Tianjin Zhenrong International Energy Corp, for delivery to independent petrochemical plant Dragon Aromatics in southeast China's Fujian province, the sources said.
+
+Dragon Aromatics since around August has been buying from Zhenrong on a spot basis about 66,000 bpd of condensate produced from Iran's giant South Pars gas project.
+
+A Zhenrong spokesperson declined to comment on any negotiations and whether they ran the risk of putting the company under pressure from Washington.
+
+""More pressure? Do you think they really care?"" said a former Zhenrong trader. Zhenrong, with no investments in the United States that could be targeted, has long thought it could be folded into a larger state company as a crude oil desk and probably has few concerns about any future sanctions, he said.
+
+Besides the new deal, Iran's largest trade partner and oil customer China is set to roll over its existing import volumes of about 505,000 bpd.
+
+Actual imports from Iran in the first 11 months of this year have been lower at 421,520 bpd, down 0.6 per cent on year, according to Chinese customs figures, due to pressure from the Western sanctions.",https://today.thefinancialexpress.com.bd/trade-market/china-may-raise-iran-oil-imports-with-new-contract-sources,,,global_macro,0,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [""united states""], ""financial_hits"": []}",none,,{},united states,International story without strong Bangladesh linkage,International/global story; Bangladesh linkage not established
+3e51db4755fd65ee,,missing_publication_date,2014-01-01,,missing_publication_date,Advertisement - Rate Card for Print,,,https://today.thefinancialexpress.com.bd/page/advertisement,,,unclassified,0,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": []}",none,,{},,Insufficient Bangladesh financial/market evidence,Publication date missing; archive listing date is not substituted
+4c330428b02371e4,2017-01-05,post_content_byline,2015-02-15,True,publication_listing_date_mismatch,Prayer Timings,,,https://today.thefinancialexpress.com.bd/first-page/prayer-timings,,,unclassified,0,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": []}",none,,{},,Insufficient Bangladesh financial/market evidence,Publication date differs from archive listing date by more than one day; manual date validation required
+f3a878aeb881f877,2015-02-15,post_content_byline,2015-02-15,,valid_window,Traders threaten tougher move,FE Report,"Stakeholders in the country's textile and garment sector threatened on Saturday a tougher move, if the ongoing political stalemate does not come to a peaceful end immediately.
+
+""Don't force us to take to the streets with all of our workers paralysing the whole country,"" said Md Atiqul Islam, president of Bangladesh Garment Manufacturers and Exporters Association (BGMEA), at a token hunger strike programme in front of the BGMEA headquarters in the city.
+
+He also warned the political leaders not to take their token hunger strike lightly.
+
+He requested all the political parties to hammer out a decision immediately to solve the ongoing crisis and create a trade and business-friendly environment.
+
+At the beginning of the hunger strike cocktails were blasted near the venue panicking the strikers. Trade bodies from different areas slammed the cocktail blast.
+
+BGMEA, Bangladesh Knitwear Manufacturers and Exporters Association (BKMEA) and Bangladesh Textile Mills Association (BTMA) jointly organised the hunger strike programme. Leaders from the Federation of Bangladesh Chambers of Commerce and Industries (FBCCI), Dhaka Chamber of Commerce and Industry (DCCI) and other backward and forward linkage industries and a group of labour leaders also participated in the strike.
+
+In the evening Dhaka University Vice-Chancellor AAMS Arefin Siddique offered them water to break the hunger strike that started at 11am.
+
+Condemning the bomb blast, the BGMEA president said: ""We think it is an attack on the entire business community and it has created panic.""
+
+""For God's sake, please give us a peaceful and trade and business-friendly environment,"" Mr Islam said.
+
+""Buyers are frequently asking about the ongoing situation and making queries whether we will be able to make timely shipment,"" FBCCI former president AK Azad said.
+
+""Helplessly, we are trying to convince them that the ongoing deadlock would come to an end shortly, though the reality is we don't know when the destructive activities will come to an end,"" he added.
+
+He also warned of a tougher move with all the business community and other professionals, if the ongoing political turmoil is not resolved soon.
+
+Condemning the destructive political activities, BTMA president Tapan Chowdhury said: ""We are here to protest such destructive political activities.""
+
+""We hope we don't need to declare further programmes and that all the political parties will resolve the ongoing crisis.""
+
+FBCCI President Kazi Akram Uddin Ahmed called for a mutual solution to save the economy saying if the trade and business were destroyed, the economy would be ruined.
+
+Former BGMEA president Abdus Salam Murshedy called on the political parties to resolve the political deadlock politically for the sake of the economy and the country.
+
+Expressing solidarity with the hunger strike programme, Executive Director of the Policy Research Institute of Bangladesh (PRI) Ahsan H Mansur suggested the political parties to take a move for a long term solution in the greater interest of the country's economy.
+
+However, two committees were formed at the hunger strike programme.
+
+One is headed by BGMEA former president Shafiul Islam Mohiuddin with all its former presidents and leaders and representatives from the three apparel trade bodies and other associations engaged in apparel business to decide on what to do against the backdrop of the deepening political turmoil.
+
+The other committee, headed by BGMEA former president Abdus Salam Murshedy, will deal with the issues related to bank, insurance and customs.
+
+However, different trade bodies condemned the cocktail blasts near the hunger strike venue.
+
+In a written statement issued on the day, the FBCCI condemned the cocktail attacks.
+
+Dhaka Chamber of Commerce and Industry (DCCI) also condemned the attack and expressed its deep concern.
+
+""DCCI thinks that businessmen are now raising their voice to save their industries,"" said the statement issued on the day.
+
+Our Correspondent in Chittagong reports: The manufacturers and exporters of readymade garment in Chittagong staged a symbolic hunger strike at the BGMEA Chittagong regional office at Khulsi to protest against the political stalemate.
+
+On the occasion BGMEA first vice president Nasiruddin Ahmed Chowdhury said the RMG industry was on the verge of total destruction. The RMG export target of US$ 50 billion by 2021 cannot be attained if this violent political situation lingers on.
+
+BGMEA director Syed Nazrul Islam, Anjan Shakhar Das, former first vice president SM Abu Tayab, former director SM Sajudul Islam, Helal Uddin Chowdhury, Hasanuzzaman Chowdhury and AM Chowdhury Selim were also present.",https://today.thefinancialexpress.com.bd/last-page/traders-threaten-tougher-move,,,macroeconomic,4,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [""bangladesh""], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": [""bank"", ""insurance""]}",strong,,{},,Possible Bangladesh financial relevance; category ambiguous,Bangladesh relevance/confidence needs manual validation
+5e3236c50279629c,2013-11-24,post_content_byline,2015-02-15,True,publication_listing_date_mismatch,Photo: Exim Bank Limited,,,https://today.thefinancialexpress.com.bd/stock-corporate/photo-exim-bank-limited,,,unclassified,2,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": [""bank""]}",none,,{},,Insufficient Bangladesh financial/market evidence,Publication date outside target window: 2013-11-24
+69c89df6206522e8,2015-02-15,post_content_byline,2015-02-15,,valid_window,Photo: Popular Life Insurance,,,https://today.thefinancialexpress.com.bd/stock-corporate/photo-popular-life-insurance,,,unclassified,2,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": [""insurance""]}",none,,{},,Insufficient Bangladesh financial/market evidence,Headline or extracted article body is too short
+93940d87aa7aac4c,2013-08-04,post_content_byline,2015-02-15,True,publication_listing_date_mismatch,NAV of MTB Unit Fund disclosed,,,https://today.thefinancialexpress.com.bd/stock-corporate/nav-of-mtb-unit-fund-disclosed,,,unclassified,0,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": []}",none,,{},,Insufficient Bangladesh financial/market evidence,Publication date outside target window: 2013-08-04
+882230663d1fd757,2015-02-15,post_content_byline,2015-02-15,,valid_window,Chigumbura pins hope Zimbabwe can maintain warm-up form,,"HAMILTON, New Zealand, Feb 14 (AFP): Zimbabwe captain Elton Chigumbura is optimistic his team can carry the good form they showed during the warm-up matches into their opening World Cup Pool B tie against South Africa in Hamilton Sunday.
+
+The 28-year-old said good showings in the rained-off first warm-up game against New Zealand-where they reduced the co-hosts to 157 for seven-and then a shock seven-wicket win over Sri Lanka had bolstered Zimbabwe's morale.
+
+""It (the warm-up performances) gives us a lot of confidence,"" said Chigumbura Saturday. ""It gives us a lot of the belief that we do need as a team, that it's possible to beat a big team, and obvious, looking at the guys who performed, our main batters, which is a good sign.""
+
+Zimbabwe's two key batsmen were both in the runs against Sri Lanka, the 1996 champions and losing finalists at the last two World Cups, with Hamilton Masakadza hitting a brilliant unbeaten hundred and Brendon Taylor making 63.
+
+""We're looking forward to the main games now, and hopefully the guys who performed well will carry on with their form and hopefully finish on the better side tomorrow,"" Chigumbura added.",https://today.thefinancialexpress.com.bd/sports/chigumbura-pins-hope-zimbabwe-can-maintain-warm-up-form,,,global_macro,0,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [""sri lanka""], ""financial_hits"": []}",none,,{},sri lanka,International story without strong Bangladesh linkage,International/global story; Bangladesh linkage not established
+7a29e10bdb7bac97,2014-09-22,post_content_byline,2015-02-15,True,publication_listing_date_mismatch,"Call off hartal, FBCCI urges BNP alliance",FE Report,"The Federation of Bangladesh Chambers of Commerce and Industry (FBCCI) called upon the BNP-led 20-party alliance to withdraw today's (Monday) hartal for the sake of saving country's economy from fresh setbacks.
+
+Packed in a note of concern, the call from the apex trade body came in the wake of return of cycles of shutdowns to end a lull following the pre-election strikes and bouts of mayhem.
+
+Today's dawn-to-dusk general strike begins when a 24-hour second spell of hartal called alone by Jamaat-e-Islami, a major component of the alliance, ends at 6am.
+
+Earlier on Thursday, the Islamic party sponsored the first round of 24-hour shutdown to press for complete release of its leader Delwar Hossain Sayedee whose death sentence was commuted to life in prison the day before.
+
+Concerned over the strike call, the FBCCI aired the fear that any destructive programme, including hartal, would cast a negative impact on country's image and discourage foreign investment.
+
+""Investment-friendly environment is now prevailing in the country. There are positive signs for foreign-currency reserve, remittance, foreign investment, and import-export activities,"" it said in a statement Sunday.
+
+The statement adds: ""Foreign investors of different countries, including China and Japan, have expressed interest in investing in the country. In this situation, repeated hartal and other destructive programmes would cast a negative impact on the country's image and discourage investment.""
+
+The apex trade body also pointed out that the transportaion of sacrificail animals and other commercial activities are being hampered due to hartal. It also affects the country's ecnonomy and other activities.
+
+The FBCCI noted that a political party (Bangladesh Jamaat-e-Islami) enforced 48 hours' hartal. And calling hartal again for Monday by another politicla party (BNP and its allies) would hamper public life, production, transportion of goods, eduction and other activities of different sectors.
+
+""Destructive programme like hartal would push the country's economy towards detruction. The country's business community expresses concren over hartal. In the name of hartal, creating destruction and loss of life and property can never be welcomed,"" the statement said.",https://today.thefinancialexpress.com.bd/trade-market/call-off-hartal-fbcci-urges-bnp-alliance,,,macroeconomic,2,high,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [""bangladesh""], ""market_hits"": [], ""macro_hits"": [""remittance""], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": []}",strong,,{},,Bangladesh-linked macroeconomic/financial evidence,Publication date differs from archive listing date by more than one day; manual date validation required
+51dd9441bfc6a378,2017-07-11,post_content_byline,2015-02-15,True,publication_listing_date_mismatch,News Briefs,,"Construction fairs begin Thursday
+
+Four international expositions related to building materials will begin Thursday in the city's International Convention City Bashundhara (ICCB) aiming to give an impetus to the country's construction sector. The three-day event is expected create a matchmaking platform for the stakeholders showcasing the latest products, services and trending technology at one place. The expo organisers made the announcement at a press conference at a city hotel on Monday. According to the organisers, the expos are '3rd Bangladesh Buildcon International Expo 2017', 'Bangladesh Lighting Expo 2017', 'Bangladesh Wood International Expo 2017' and '2nd Interior Exterior International Expo 2017'. ASK Trade and Exhibition Limited, along with Futurex Trade and Events Limited and F Touch Events limited is organising the fair. Director of ASK trade Nandogopal K, sponsoring company Saif Powertec Limited's Director Mohammed Shawkat Hossain Khan and JAT holdings Bangladesh Limited's Assistant General Manager Md. Tazul Islam attended the press conference, among others. According to the organisers, State Minister for Power, Energy and Mineral Resource Nasrul Hamid is expected to inaugurate the expo on Thursday. Building construction and materials related 200 local and foreign companies from India, China, Turkey, Singapore, Vietnam, Italy and Germany will display participate in the trade fairs. They will display hundreds of construction materials including bathroom fittings, sanitaryware, chemicals, machinery, lighting equipment, wooden materials, and tools to build furniture and lacquers The expos will remain open for the visitors from 11 am to 7 pm and there will be no entree fees. — FE Report
+
+IATA holds safety training for Biman crew
+
+The International Air Transport Association (IATA) organised a three-day safety programme titled ""Crew Resource Management for Instructor (CRMI)"" for Biman Bangladesh Airlines crew at the Bangladesh Airlines Training Centre. World renowned aviation trainer Richard Khan, who has 20,000 hours flying track record, is imparting the training programme, which was inaugurated by Biman's Managing Director and CEO AM Mosaddique Ahmed on Sunday, Biman said on Monday. The chief of the national flag carrier said Biman is implementing many safety related programmes to ensure full proof security and safety of the passengers. The safety programmes include safety management system, flight safety, flight data analysis, fire safety, airside safety and emergency response, he added. Biman Bangladesh achieved IATA Operational Safety Audit certificate in the last five years consecutively. A total of 16 crew including 13 of cockpit are receiving the training. — BSS",https://today.thefinancialexpress.com.bd/trade-market/news-briefs,,,unclassified,0,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [""bangladesh""], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": []}",strong,,{},,Insufficient Bangladesh financial/market evidence,Publication date differs from archive listing date by more than one day; manual date validation required
+1a13f74164988fe0,2014-05-04,post_content_byline,2015-02-15,True,publication_listing_date_mismatch,Photo: Bangladesh Bank governor Dr Atiur Rahman speaking,,,https://today.thefinancialexpress.com.bd/trade-market/photo-bangladesh-bank-governor-dr-atiur-rahman-speaking,,,macroeconomic,4,high,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [""bangladesh"", ""bangladesh bank""], ""market_hits"": [], ""macro_hits"": [""bangladesh bank""], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": [""bank""]}",strong,,{},,Bangladesh-linked macroeconomic/financial evidence,Publication date differs from archive listing date by more than one day; manual date validation required
+9ccd6c72581097b4,2015-02-15,post_content_byline,2015-02-15,,valid_window,Photo: A workshop on \\\'Money Laundering Prevention and Combating Financing of Terrorism\\\',,,https://today.thefinancialexpress.com.bd/trade-market/photo-a-workshop-on-money-laundering-prevention-and-combating-financing-of-terrorism,,,unclassified,0,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": []}",none,,{},,Insufficient Bangladesh financial/market evidence,Headline or extracted article body is too short
+bdc87094dbd3ea0b,2022-08-31,post_content_byline,2022-08-31,,valid_window,Limping BRT project seeks yet longer time,FE REPORTFHM HUMAYAN KABIR,"Already late by years, the ill-fated Airport-Gazipur Bus Rapid Transit (BRT) corridor seeks time extension for a fifth time, up to December next year, sources say.
+
+The ministry of road transport and bridges has sought the time extension and also called for project revision for a third time to complete Bangladesh's first, 20.5km, dedicated bus lane meant for clearing an acute traffic congestion.
+
+The BRT project was started six years ago in December 2016, aiming to ease traffic on the busy corridor. Now, analysts say, the remedy seems to be worse than the disease as on its long trek there have been numerous incidents and sufferings for people.
+
+The under-construction raised road has not only created severe traffic congestions over the years, 5-6 people had died for lack of safety measure on the project site. A latest tragedy in crane collapse on a car shocked all.
+
+Planning Commission (PC) officials Tuesday said the Ministry of Road Transport and Bridges has recently sought revision of the long-struggling project.
+
+The sources say although the project authority has failed to complete it even after extending time on four occasions and revision for a second time, the government may again extend the deadline without questioning the project authority over their failure.
+
+The revisions on the previous two occasions have not only delayed the project, it has also eaten up 153-percent higher public tax money from the original estimation.
+
+The Executive Committee of the National Economic Council (ECNEC) in November 2016 approved the project worth Tk 20.40 billion.
+
+When the project-implementing agencies failed to complete works in time, the government revised it for a second with the cost hiked to Tk 42.68 billion-up 109 per cent from the original Tk 20.40-billion estimation.
+
+For the third revision, the project authority has now sought extra Tk 1.53 billion or 75-percent higher funds from the project aid (loan) while it reduced the same amount of funds from government's internal resources.
+
+Currently, the government, out of total Tk 42.68 billion, has allocated Tk28.42 billion from the project aid (loan) while Tk 12.73 billion from the internal resources.
+
+Economic Relations Division (ERD) officials say the Asian Development Bank (ADB) has agreed to provide US$100 million in additional funds for the much-talked-about BRT project.
+
+Besides, the France Development Agency and the Global Environmental Facilities Fund (GEF) are also bankrolling the BRT project.
+
+Three agencies -- Roads and Highways Department (RHD), Bangladesh Bridge Authority (BBA) and Local Government Engineering Department (LGED) -- are implementing the 20.5km dedicated bus-lane project.
+
+""The project authority has sought revision of the project for 3rd time. Although the authority is not extending the overall cost, it has sought time extension for the fifth occasion. This is very unfortunate,"" says a senior PC official.
+
+When asked, a Ministry of Road Transport and Bridges official said design change of the pavement, changing scope of earth work, new office-building construction for the BRT company, traffic-management problem, procurement-related changes and complexities are the major reasons for revision of the project this time around.
+
+""We are hopeful about completing the BRT line by the middle of next year for opening it to traffic,"" he said.
+
+In a bid to ease nagging traffic congestions in and around the capital, the government in 2016 took up the ADB consultant-advised BRT project which now turns out to be one of causes of suffering for traffic movement on the busy corridor between Dhaka city and northern and northeastern districts.
+
+Another PC official says, ""We are scrutinizing the revision proposal from the ministry. If we find its importance, we'll endorse it.""",https://today.thefinancialexpress.com.bd/first-page/limping-brt-project-seeks-yet-longer-time-1661881261,,,macroeconomic,4,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [""bangladesh""], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": [""bank"", ""loan""]}",strong,,{},,Possible Bangladesh financial relevance; category ambiguous,Bangladesh relevance/confidence needs manual validation
+5775a289d9c60d7b,2022-08-31,post_content_byline,2022-08-31,,valid_window,Sonali Bank again atop in implementing APA,FE REPORT,"The Sonali Bank Ltd secured the top position in implementing the Annual Performance Agreement (APA) among the state-owned commercial banks in the fiscal year 2021-22, says a press release.
+
+The Financial Institutions Division under the Ministry of Finance made the announcement Tuesday in a letter sent to the bank.
+
+The Sonali Bank Ltd held the first position in the fiscal year 2020-21 too in APA implementation among the state-owned commercial banks.",https://today.thefinancialexpress.com.bd/stock-corporate/sonali-bank-again-atop-in-implementing-apa-1661876840,,,macroeconomic,2,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [""ministry of finance""], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [], ""financial_hits"": [""bank""]}",moderate,,{},,Possible Bangladesh financial relevance; category ambiguous,Bangladesh relevance/confidence needs manual validation
+886d8f32b0b8359c,2022-08-31,post_content_byline,2022-08-31,,valid_window,6 million Afghans at risk of famine,,"UNITED NATIONS, Aug 30 (AP): Warning that Afghanistan faces deepening poverty with 6 million people at risk of famine, the U.N. humanitarian chief on Monday urged donors to restore funding for economic development and immediately provide $770 million to help Afghans get through the winter as the United States argued with Russia and China over who should pay.
+
+Martin Griffiths told the U.N. Security Council that Afghanistan faces multiple crises-humanitarian, economic, climate, hunger and financial.
+
+Conflict, poverty, climate shocks and food insecurity ""have long been a sad reality"" in Afghanistan, but he said what makes the current situation ""so critical"" is the halt to large-scale development aid since the Taliban takeover a year ago.
+
+More than half the Afghan population-some 24 million people-need assistance and close to 19 million are facing acute levels of food insecurity, Griffiths said. And ""we worry"" that the figures will soon become worse because winter weather will send already high fuel and food prices skyrocketing.
+
+Despite the challenges, he said U.N. agencies and their NGO partners have mounted ""an unprecedented response"" over the past year, reaching almost 23 million people.
+
+But he said $614 million is urgently required to prepare for winter including repairing and upgrading shelters and providing warm clothes and blankets-and an additional $154 million is needed to preposition food and other supplies before the weather cuts access to certain areas.
+
+Griffiths stressed, however, that ""humanitarian aid will never be able to replace the provision of system-wide services to 40 million people across the country.""",https://today.thefinancialexpress.com.bd/world/6-million-afghans-at-risk-of-famine-1661875231,,,global_macro,0,low,"{""stock_hits"": [], ""headline_stock_hits"": [], ""bangladesh_hits"": [], ""market_hits"": [], ""macro_hits"": [], ""sector_hits"": {}, ""global_hits"": [""united states""], ""financial_hits"": []}",none,,{},united states,International story without strong Bangladesh linkage,International/global story; Bangladesh linkage not established

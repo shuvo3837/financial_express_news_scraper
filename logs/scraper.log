@@ -1,0 +1,6 @@
+2026-11-03 00:13:11,928 | INFO | Search page: https://today.thefinancialexpress.com.bd/search?page=12114
+2026-11-03 00:13:17,859 | INFO | Page 12114: 60 URLs
+2026-11-03 00:13:21,168 | WARNING | HTTP 404: https://today.thefinancialexpress.com.bd/cdn-cgi/l/email-protection
+2026-11-03 00:13:23,286 | WARNING | HTTP 404: https://today.thefinancialexpress.com.bd/cdn-cgi/l/email-protection
+2026-11-03 00:13:27,414 | WARNING | HTTP 404: https://today.thefinancialexpress.com.bd/cdn-cgi/l/email-protection
+2026-11-03 00:16:51,655 | INFO | Checkpoint saved: 12 articles

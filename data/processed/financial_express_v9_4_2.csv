@@ -1,0 +1,577 @@
+﻿article_id,date,date_source,listing_date,date_mismatch,date_validation,category,headline,author,author_extraction_status,body_length,paragraph_count,quality_flag,article_text,url,stock,sector,market_scope,financial_score,classification_confidence,classification_evidence,bangladesh_link_strength,market_evidence,sector_evidence,global_evidence,v9_decision_reason,classification_version,rule_version,normalized_url,retry_count,last_error,decision_evidence,review_reason,reject_reason,v9_4_2_decision,v9_4_2_reason,previous_decision
+31054216da044162,2014-01-01,post_content_byline,2014-01-01,,valid_window,first-page,Larger PCBs see fall in operating profits in ‘13,Siddique Islam,found,5468,28,normal,"The unaudited operating profits of the country's private commercial banks (PCBs) witnessed a mixed trend in the just-concluded calendar year with those of larger banks falling significantly.
+
+Bankers attributed the fall in operating profits of major banks to the rise in their non-performing loans caused by the country's prevailing political turmoil coupled with the decline in the interest rate spread.
+
+A number of PCBs were able to record only a modest rate of growth in their operating profits in 2013 over those of the previous calendar year. But the growth rates of operating profits of some other PCBs in 2013 were lower than those in 2012, they added.
+
+Talking to the FE, a senior official of a leading PCB said conventional banks performed better than Shariah-based Islamic banks due to the higher yields of government-approved securities in 2013.
+
+The interest rate on treasury bills (T-bills) was, on an average, more than 10 per cent in 2013 while the yield of government bonds was over 12 per cent, according to the PCB official.
+
+Currently, three T-bills are being transacted through auctions to adjust the government's borrowing from the banking system. The T-bills have 91-day, 182-day and 364-day maturity periods.
+
+Furthermore, five government bonds having the tenures of two, five, 10, 15 and 20 years are being traded in the market.
+
+The interest rate spread in the country's banking sector came down to below 5.0 per cent in October last because of the lower credit demand prompted by the ongoing political uncertainty.
+
+The weighted average spread between lending and deposit rates offered by the commercial banks came down to 4.95 per cent in October 2013 from 5.13 per cent in January last year.
+
+The weighted average rate on lending came down to 13.42 per cent in October, while the interest rate on deposits was 8.47 per cent.
+
+In January last the average lending rate was 13.73 per cent and average deposit rate 8.60 per cent, according to the Bangladesh Bank (BB) statistics.
+
+Besides, the sluggish trend in the country's capital market, lower import payments and different loan scams led to the lower level of profits of the banks in 2013, the private banker explained.
+
+""Some banks have been able to raise their operating profits with the BB's relaxation of the loan rescheduling policy,"" the banker noted.
+
+Earlier on December 23 last, the central bank relaxed the loan rescheduling policy for the next six months to facilitate financing for businesses affected by the ongoing political unrest.
+
+The central bank has taken the latest measure as the country's overall business activities came under tremendous pressure in the recent months following frequent spells of blockade and shutdown programmes, enforced by the opposition parties over formation of the poll-time government.
+
+Operating profits, however, do not indicate the real financial health of a bank. Because, the banks have to make room for provisioning against bad loans and taxes that have to be paid to the government from such profits.
+
+The operating profits of banks and non-banking financial institutions are a major source of income taxes collected from business entities by the National Board of Revenue (NBR). As such, the aggregate position of operating profits of PCBs has an impact, favourable or otherwise, on revenue collections, in the form of direct taxes, collected by the NBR, depending upon the level of such profits.
+
+The FE could collect data on operating profits of 18 banks, out of a total of 39 including nine new PCBs, until its going to the press Tuesday.
+
+Of those banks, the Islami Bank Bangladesh Ltd. (IBBL) was the top operating-profit earner in 2013. But its earnings came down to Tk 16 billion in 2013 from Tk 18.30 billion a year ago.
+
+The Prime Bank Ltd. was placed in the second position with an estimated earning of Tk 8.50 billion in operating profit, down from Tk 9.75 billion in 2012.
+
+The Pubali Bank Ltd. was placed in the third position with an estimated earning of Tk 8.15 billion in operating profit, compared to that of Tk 6.40 billion in 2012.
+
+The operating profit of the National Bank dropped to Tk 6.70 billion in 2013 from Tk 7.80 billion in the previous year. The UCBL earned Tk 7.11 billion in operating profits against Tk 5.90 billion and Southeast Bank Ltd. Tk 6.80 billion against Tk 5.53 billion.
+
+The operating profit of Eastern Bank Ltd. rose to Tk 5.70 billion last year from around Tk 5.65 billion in 2012 while Bank Asia earned Tk 5.48 billion against Tk 5.03 billion.
+
+The National Credit and Commerce Bank Ltd (NCCBL) earned Tk 4.05 billion against Tk 4.03 billion.
+
+Al-Arafah Islami Bank made an operating profit worth Tk 4.70 billion in 2013 against Tk 4.52 billion of the previous year while Mutual Trust Bank earned Tk 2.11 billion, up from Tk 1.33 billion in 2012.
+
+The operating profit of Social Islami Bank Ltd (SIBL) came down to Tk 3.25 billion in 2013 from Tk 3.85 billion in the previous year while the Shahjalal Islami Bank's operating profit dropped to Tk 3.0 billion from Tk 4.57 billion.
+
+The IFIC Bank rose to Tk 4.03 billion from Tk 3.46 billion and Mercantile Bank to Tk 4.30 billion from Tk 3.50 billion. The First Security Bank Ltd. posted the operating profit worth Tk 2.0 billion in 2013 compared to Tk 1.98 billion in 2012.
+
+The operating profits of EXIM Bank came down to Tk 5.20 billion from Tk 5.50 billion and those of Standard Bank Ltd fell to Tk 3.30 billion from Tk 3.53 billion.",https://today.thefinancialexpress.com.bd/first-page/larger-pcbs-see-fall-in-operating-profits-in-‘13,,,macroeconomic,3,medium,"{""category"": ""first page"", ""strong_company_matches"": [], ""body_only_company_matches"": [{""stock"": ""Eastern Bank"", ""sector"": ""Banking"", ""body_aliases"": [""eastern bank""]}], ""bangladesh_cues"": [""bangladesh"", ""bangladesh bank"", ""national board of revenue""], ""institution_cues"": [""bangladesh bank"", ""national board of revenue""], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [""capital market""], ""headline_macro_cues"": [], ""body_macro_cues"": [""interest rate""], ""headline_financial_cues"": [""profits""], ""body_financial_cues"": [""earnings"", ""profit"", ""profits"", ""revenue"", ""loan"", ""lending"", ""deposit"", ""financing"", ""credit"", ""banking""], ""headline_sector_cues"": {}, ""body_sector_cues"": {""Banking"": [""banking sector""]}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",strong,capital market,{},,Meets v9.4.2 macroeconomic rules,9.4.2,9.4.2,https://today.thefinancialexpress.com.bd/first-page/larger-pcbs-see-fall-in-operating-profits-in-‘13,,,"{""category"": ""first page"", ""strong_company_matches"": [], ""body_only_company_matches"": [{""stock"": ""Eastern Bank"", ""sector"": ""Banking"", ""body_aliases"": [""eastern bank""]}], ""bangladesh_cues"": [""bangladesh"", ""bangladesh bank"", ""national board of revenue""], ""institution_cues"": [""bangladesh bank"", ""national board of revenue""], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [""capital market""], ""headline_macro_cues"": [], ""body_macro_cues"": [""interest rate""], ""headline_financial_cues"": [""profits""], ""body_financial_cues"": [""earnings"", ""profit"", ""profits"", ""revenue"", ""loan"", ""lending"", ""deposit"", ""financing"", ""credit"", ""banking""], ""headline_sector_cues"": {}, ""body_sector_cues"": {""Banking"": [""banking sector""]}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",,,accepted,Meets v9.4.2 macroeconomic rules,accepted
+3813724203bae839,2014-01-01,post_content_byline,2014-01-01,,valid_window,first-page,"2014: Carrying the baggage of past year\\\'s political, economic troubles",Shamsul Huq Zahid,found,6312,17,normal,"The nation, along with rest of the world, stepped into the year, 2014, at zero hour last night at the end of what many might feel like describing as a nightmarish year, in terms of both political and economic developments.
+
+However, the dreadful time, it seems, is not yet over. The confrontational politics that caused untold physical, social and economic sufferings to millions across the country for the last few months has trailed the nation as it has entered the New Year.
+
+Nobody knows for sure how much toll the troubled politics would exact in the coming months. Yet one can, at least, be assured that the economic toll will be quite a heavy one.
+
+There is no denying that the people had to endure terrible physical sufferings during hartals and blockades enforced by the political opposition during 2013, particularly in the final months of the year. This was largely because of disruption caused to communications throughout the country.
+
+But the economy took a serious beating. Large, medium and small manufacturing and commercial units have virtually been brought to their knees.
+
+The large commercial and manufacturing units might use their reserve-strength to cope with the problems for some more time. But the worst-hit small and medium enterprises, according to their owners, are not in a position even to pay salary and wages to their employees and workers.
+
+When the overall business scenario is so pitiable, it is hard to expect the national economy to remain in a better shape. And a number of economists, while talking to The Financial Express last Monday, portrayed rather gloomy economic prospects for the country in 2014. And, their observation is based on the developments in various sectors of the economy in 2013 and the political trends and their possible consequences for the economy in 2014.
+
+The economists have noted that the year 2014 is most likely to be a 'bleak' one for the country's economy. This means that the economy's prospects of flourishing would be, other things remaining the same, a remote possibility to exploit even to any marked extent. However, such a frustrating projection on their part is not for any external reason since the problems are truly indigenous and man-made.
+
+It is obvious that the economic growth rate would be far less than the official projection at 7.0 per cent during the current fiscal year. Even with an immediate improvement in the political situation, the growth rate reaching 6.0 per cent might prove really difficult.
+
+The uptrend in inflation should cause enough of worries to both the ministry of finance and the consumers. After showing a declining trend in the months of September and October, inflation in November last went up and the trend might have persisted in December also. But the situation should have been the opposite during the winter months with the arrival of Aman crop and availability of sufficient quantities of fish and vegetables. The disruption in supply of essentials due to political programmes was responsible for higher costs and the consequent jump in food-inflation.
+
+The danger of loss of jobs by a good number of people employed in small industrial and commercial establishments now looms large. With the current political situation persisting in the future months, this could prove a real possibility.
+
+The year 2013 was a terrible one for the banks. The troubles the state-owned banks faced, in most cases, were their own making because of weak management, poor selection of borrowers and political interference.
+
+The private sector banks mainly suffered due to weak demand for funds under otherwise sluggish economic conditions. Their profit earnings are most likely to be at one of the lowest levels in recent history. Even some banks might incur losses, if their accounts are fairly prepared and no improper advantage is taken of the latest directive of the central bank about relaxed conditions for classification or reclassification of their loan portfolios under the prevailing conditions in the country's economy, amid serious buffeting by its fractious polity. The banking sector witnessed a surge in their non-performing loans in the recent months. The banks might find it really difficult to make a turnaround within a short time even if the political situation takes a positive turn sooner rather than later. Besides, the banking sector was jolted by a few loan scams, though not all being as large as the one of the Hall-Mark.
+
+The performance of the external sector was, however, not disconcerting in 2013. The export recorded more than 13 per cent growth in the first five months of the current fiscal over that of the corresponding period, despite a major industrial accident -- Rana Plaza collapse, serious concern expressed by the international buyers of apparels and suspension of GSP (generalised system of preferences) by the US. The import of raw materials, capital goods and essentials was also steady and stable in 2013, though the rise in import of duty-free capital machinery in a stagnant investment scenario was somewhat puzzling. Some analysts explained this phenomenon, giving a hint at possible flight of capital through over-invoicing.
+
+The balance of payments (Bo P), however, did not experience any kind of pressure in 2013. But with the ongoing trend about receipts of remittance and flow of export orders in recent months, the Bo P might come under pressure in the near future.
+
+The foreign exchange reserve continued to go up throughout the year and crossed the $18 billion mark in December last. The amount is more than sufficient to meet country's import requirement for five months.
+
+The performance of the stock market was as-usual except for sudden abnormal buoyancy, which, according to market insiders, was nothing but outcome of small-scale manipulation from time to time. The craze among a section of investors about new stocks, low-cap issues and multinationals appear to be highly unusual. The securities regulator continued to show its indifference towards these developments. However, the overall performance of the stock market was stable and steps were already taken for the much-needed demutualization of the stock exchanges. The market did not react even to serious political developments in the country. That was, by any measure, highly unusual.",https://today.thefinancialexpress.com.bd/first-page/2014-carrying-the-baggage-of-past-years-political-economic-troubles,,,macroeconomic,1,medium,"{""category"": ""first page"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""ministry of finance""], ""institution_cues"": [""ministry of finance""], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [""stock market""], ""headline_macro_cues"": [], ""body_macro_cues"": [""inflation"", ""foreign exchange reserve"", ""remittance"", ""balance of payments"", ""economic growth""], ""headline_financial_cues"": [], ""body_financial_cues"": [""earnings"", ""profit"", ""investment"", ""loan"", ""banking""], ""headline_sector_cues"": {}, ""body_sector_cues"": {""Banking"": [""banking sector""], ""Engineering"": [""capital machinery""]}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",strong,stock market,{},,Meets v9.4.2 macroeconomic rules,9.4.2,9.4.2,https://today.thefinancialexpress.com.bd/first-page/2014-carrying-the-baggage-of-past-years-political-economic-troubles,,,"{""category"": ""first page"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""ministry of finance""], ""institution_cues"": [""ministry of finance""], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [""stock market""], ""headline_macro_cues"": [], ""body_macro_cues"": [""inflation"", ""foreign exchange reserve"", ""remittance"", ""balance of payments"", ""economic growth""], ""headline_financial_cues"": [], ""body_financial_cues"": [""earnings"", ""profit"", ""investment"", ""loan"", ""banking""], ""headline_sector_cues"": {}, ""body_sector_cues"": {""Banking"": [""banking sector""], ""Engineering"": [""capital machinery""]}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",,,accepted,Meets v9.4.2 macroeconomic rules,accepted
+896bd725065e9695,2014-01-01,post_content_byline,2014-01-01,,valid_window,editorial,Ending political turmoil for survival,Maskurul Alam,found,1671,6,normal,"It is a matter of regret that the economy of the country is being strangulated to death due to the ongoing political turmoil. If this situation goes on for a long time, the GDP will be much lower than what was targeted. The turmoil is pushing our country to the brink of destruction. The readymade garment (RMG) sector has been playing a significant role in our economic development over the years. But this sector is now gasping for life owing to the ongoing political violence. According to the BGMEA, the RMG sector suffered a loss of Tk 20 billion in the October- November period alone.
+
+Then there has been a massive erosion of goodwill that the RMG sector as a whole used to enjoy. These unbearable losses have snuffed out all the hopes of the owners for survival of their businesses. According to one assessment, the RMG orders for Bangladesh have already dropped by some 40 per cent in the current buying season and could decline further in the weeks ahead.
+
+Many RMG owners have already closed down their factories due to the political deadlock. Thousands of workers are becoming unemployed in a short period of time.
+
+Revenue collection shortfall owing to the political deadlock is another cause for concern. According to the National Board of Revenue (NBR), the revenue shortfall in the first five months of the present financial year has been Tk 60 billion taka.
+
+A political negotiation can change the situation overnight. If the ruling Awami League and its arch rival BNP sit for negotiation and really mean business, the crisis can be solved immediately.
+
+The writer is of the Department of Statistics, the Islamic University, Bangladesh. [email protected]",https://today.thefinancialexpress.com.bd/editorial/ending-political-turmoil-for-survival,,,macroeconomic,1,medium,"{""category"": ""editorial"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""bangladesh"", ""national board of revenue""], ""institution_cues"": [""national board of revenue""], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [], ""headline_macro_cues"": [], ""body_macro_cues"": [""gdp"", ""revenue collection""], ""headline_financial_cues"": [], ""body_financial_cues"": [""revenue""], ""headline_sector_cues"": {}, ""body_sector_cues"": {}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",strong,,{},,Meets v9.4.2 macroeconomic rules,9.4.2,9.4.2,https://today.thefinancialexpress.com.bd/editorial/ending-political-turmoil-for-survival,,,"{""category"": ""editorial"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""bangladesh"", ""national board of revenue""], ""institution_cues"": [""national board of revenue""], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [], ""headline_macro_cues"": [], ""body_macro_cues"": [""gdp"", ""revenue collection""], ""headline_financial_cues"": [], ""body_financial_cues"": [""revenue""], ""headline_sector_cues"": {}, ""body_sector_cues"": {}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",,,accepted,Meets v9.4.2 macroeconomic rules,accepted
+6baca7940843c961,2014-01-01,post_content_byline,2014-01-01,,valid_window,last-page,Tax authorities find 2013 as an uncomfortable year,Doulot Akter Mala,found,4805,20,normal,"The outgoing 2013 was quite an uncomfortable year for the tax authorities as the government's overall revenue collection passed through a slow growth throughout the second half of the calendar year primarily due to the persistent political unrest.
+
+Such less-than-expected growth of revenue earnings has also kept the government exchequer under pressure, officials and experts said.
+
+According to them, large corporate taxpayers, including banks and financial institutions, faced a severe financial blow in the outgoing calendar year 2013.
+
+Experts and tax officials feared that the government might face a shortfall worth Tk 100 billion in its aggregate internal revenue collection target for the current fiscal year.
+
+The government set Tk 1.67 trillion as internal revenue collection in the budget for FY 2013-14. In the budget, the target for the National Board of Revenue (NBR) has been set at Tk 1.36 trillion that will be collected as income tax, customs duty and Value Added Tax (VAT) from domestic consumption and imported products.
+
+Tax authorities are unlikely to achieve the ambitious target in revenue collection in the current fiscal year due to the continuous political unrest that has continued since October 2013. In 2012-13, the NBR missed its tax collection target for Tk 1.12 trillion by a sum above Tk 30 billion.
+
+Banks and financial institutions, cigarette companies, mobile phone operators, import and domestic Value Added Tax (VAT) are the major sources of tax, revenue collection.
+
+In 2013, majority of the banks saw decline in their profit. Banks pay 42.5 per cent tax on its income. Import of major revenue-generating commodities also dropped significantly amid the political turmoil.
+
+In July-November period, the NBR faced nearly Tk 60 billion in shortfall against its target. The shortfall may be offset slightly by the end of the FY 2013-14 with the implementation of the government's development work. According to an estimate of the tax officials, the NBR could hardly collect Tk 1.25 trillion out of its target for Tk 1.36 trillion.
+
+However, the NBR expects higher tax collection growth after completion of its digitalisation of tax administration.
+
+Despite all these odds, the NBR continued its efforts to increase tax collection and ensure better services for the taxpayers by devising different fiscal measures and strategies.
+
+Despite the unfavourable situation in revenue collection, the taxmen achieved remarkable success in the outgoing year of 2013 by introducing online TIN (Taxpayers Identification Number) on July 1. E-TIN is considered a landmark step to resolve the long-standing complexities over TIN issuance issues.
+
+There had been widespread allegation against taxmen of harassment at the time of issuance of TIN that is mandatory for obtaining different services. The TIN issuance procedure has now been simplified and made transparent as it has been tagged with the National Identity Card of all citizens. Both existing and new taxpayers have started registering themselves for obtaining the new TINs.
+
+To simplify the customs procedures, the NBR introduced Asycuda World System to Chittagong Customs House on July 1 in a bid to put in place a paperless customs clearance system. The system will be introduced to other customs houses gradually to establish interconnectivity with each other and the importers.
+
+In 2013, the NBR offered the opportunities for disclosure of undeclared or 'black' money, without facing any question from taxmen. People can invest in purchase of flats and apartments with a reduced rate of taxes. The board expects Tk 6.0 billion tax from the opportunity in fiscal year 2013-14.
+
+However, some 220 people disclosed their income voluntarily in FY 2012-13 contributing Tk 130 million in income tax to the public exchequer.
+
+Expecting higher taxes from the well-off section of the people, the NBR introduced two slabs for collection of wealth tax. People having assets worth above Tk 20 million have to pay 10 per cent tax, in addition to their normal tax, while the surcharge will be imposed at a rate of 15 per cent for having assets worth Tk 100 million.
+
+To monitor collection of the corporate tax, the NBR introduced another Large Taxpayers Unit (LTU) in Chittagong after it found that businesses had flourished in the port city.
+
+Expansion of service centres across the country is also a significant step of the revenue authorities to motivate and facilitate taxpayers in payment of taxes. With the two existing service centres, the NBR is setting up five more in Narayanganj, Gazipur, Mymensingh, Rangpur and Bogra.
+
+In 2013, the NBR also introduced localised minimum tax to expand the tax net in growth centres. It also introduced a new tax return form for salaried taxpayers to help them pay tax without harassment.",https://today.thefinancialexpress.com.bd/last-page/tax-authorities-find-2013-as-an-uncomfortable-year,,,macroeconomic,1,medium,"{""category"": ""last page"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""national board of revenue""], ""institution_cues"": [""national board of revenue""], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [], ""headline_macro_cues"": [], ""body_macro_cues"": [""revenue collection""], ""headline_financial_cues"": [], ""body_financial_cues"": [""earnings"", ""profit"", ""revenue""], ""headline_sector_cues"": {}, ""body_sector_cues"": {}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",strong,,{},,Meets v9.4.2 macroeconomic rules,9.4.2,9.4.2,https://today.thefinancialexpress.com.bd/last-page/tax-authorities-find-2013-as-an-uncomfortable-year,,,"{""category"": ""last page"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""national board of revenue""], ""institution_cues"": [""national board of revenue""], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [], ""headline_macro_cues"": [], ""body_macro_cues"": [""revenue collection""], ""headline_financial_cues"": [], ""body_financial_cues"": [""earnings"", ""profit"", ""revenue""], ""headline_sector_cues"": {}, ""body_sector_cues"": {}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",,,accepted,Meets v9.4.2 macroeconomic rules,accepted
+98d4005475952221,2014-01-01,post_content_byline,2014-01-01,,valid_window,stock-corporate,Stock market sees off a tumultuous year,Babul Barman,found,6878,34,normal,"The Dhaka Stock Exchange (DSE) passed a volatile year in 2013 despite a positive ending of the broad share price index for the first time in last three years amid mounting political tensions.
+
+Analysts said a disappointing scenario might continue into 2014 because of the poor macroeconomic condition and the heightened political tensions.
+
+The market saw a bull-and-bear game of domination throughout the first half of the year while the second half saw the market hovering around the same points on the price index trying to find a direction.
+
+The DSE main index DSEX started the year at 4,090.47 points and closed at 4,266.55 Monday, the last trading day of 2013, gaining 4.30 per cent, after weak performance in the last three consecutive years.
+
+It gave investors some solace as they became hopeful of a comeback in 2014.
+
+On the other hand, the DS30 index of blue chip companies, formerly DSE 20 index, remained flat in the negative zone. It slipped by 0.46 per cent in the year.
+
+""Positive export data in spite of political unrest helped the market close on a positive note, though the DSEX did not get the expected rhythm,"" said an analyst.
+
+""However, many investors are still sticking to their 'wait-and-see' policy and waiting for a clear direction. A gloomy political outlook was a major setback for the market in recent weeks,"" he said.
+
+All other market-related indicators suffered the jolts modestly during the period. The average daily trade value dropped by 4.76 per cent to Tk 4.0 billion against last year's average of Tk 4.20 billion.
+
+The total market capitalisation of the DSE went up by 10.16 per cent while the ratio of market capitalisation to GDP was 25.51 in 2013 against 26.27 in 2012. The market weighted average ratio for the DSE stood at 15.07 against 12.07.
+
+On January 27 last the prime bourse launched the two new price indices-DSE Broad Index (DSEX) and the DSE-30 Index (DS30)-by replacing the DSE General Index (DGEN) and the DSE-20 respectively for better calculation of the market activities.
+
+The base points of the DSEX and the DSE30 were 4,055.90 and 1.460.30 respectively.
+
+The market was volatile throughout the first half (January-June) of the year and the key index of the DSE came down to 3,438.89 points on April 30 with the investors seized by panic. It hit the high of 4,439.59 points on November 20 last.
+
+Demutualisation of both the stock exchanges of the country was a much-talked-about issue in 2013. The Bangladesh Securities and Exchange Commission (BSEC) approved the demutualisation schemes on November 21, paving the way for separating the bourses' management from ownership and ensuring transparency and accountability.
+
+""It's a milestone in the history of Bangladesh's stock market,"" the BSEC said after giving approval to the schemes prepared by the Dhaka and Chittagong stock exchanges, analysts said. ""It would ensure transparency and accountability in the market as it separates management from ownership.""
+
+However, former BSEC chairman Faruq Ahmad Siddiqi said the demutualisation would bring the expected results, if the existing stock exchange members mean it and act accordingly. ""Otherwise, it will not be effective and it will not bring any good results,"" he added.
+
+Fifteen new securities were listed with the DSE in 2013. They raised Tk 10.56 billion through initial public offerings (IPO).
+
+""Performance of the primary market was relatively good, as newly-listed companies' prices jumped many times on their debut trading day, which also encouraged investors to get at least one IPO lot to book short-term profit,"" said Mr Akhter Hossain Sannamat, managing director of the Union Capital of Bangladesh and also vice president of Bangladesh Merchant Bankers Association (BMBA).
+
+Only six listed companies raised over Tk 1.80 billion through rights offers from the stock market in 2013.
+
+Mutual funds that entered the market in 2010-when they were at their peak-had been watching the market movements from the sidelines throughout 2013 despite taking some opportunities.
+
+The Chittagong Stock Exchange (CSE), the second bourse of the country, introduced the T+2 Settlement Cycle from November 3 last. The CSE authorities consider the initiative another milestone for development of the capital market in Bangladesh.
+
+However, the premier bourse DSE launched on February 21 the Bangla version of its website in a bid to provide investors with information in their mother language for better understanding of it and providing information on listed companies in an easier way.
+
+The government's initiative of compensating the retail investors who lost money during the market downswings in 2011, gave the investors some confidence in the last half of the year.
+
+The first instalment of Tk 3.0 billion out of the Tk 9.0 billion refinance scheme for the affected retail investors was released to the Investment Corporation of Bangladesh (ICB) on August 26 last for disbursement through merchant banks and stock brokers.
+
+But the merchant banks and stock brokers drew poor response from the retail investors because of tough conditions attached to it, sources said.
+
+""The market is still stagnant as investors' confidence is yet to be restored despite the broad index ending the year on a positive note,"" said AB Mirza Azizul Islam, former adviser to caretaker government.
+
+""There is no sign of recovery in 2014 as the macroeconomic scenario is not promising, GDP growth has been forecast to be lower and the capital machinery import is getting down continuously. These are not good for the economy as well as for the market,"" Mr Islam said.
+
+The government's initiative for compensating the retail investors was yet to be fulfilled and actions against market manipulators were yet to be taken, said Mr Islam, also former chairman of the BSEC.
+
+Several spells of countrywide blockades in the last two months already took a heavy toll on the country's overall trade and commerce, he said adding: ""The market stability depends on political stability in 2014.""
+
+Mr Akhter Sannamat said: ""The market passed a positive year when it comes to the index, though we did not get the expected result.""
+
+""Although the market managed to close positive, the political uncertainty still drives investors to trade cautiously,"" he said.
+
+The last half of the year started with much optimism, as the investors were upbeat about a peaceful solution to the ongoing political stalemate.
+
+""The overall market is yet to be stable amid growing political tensions, as business almost halted amid frequent shutdowns, blockades and political violence in the last half of the year,"" he said.
+
+The current economic situation might leave negative impacts on the investors' psychology, as they already became frustrated over the prevailing political standoff, he said. The market stability would largely depend on political stability, he added.",https://today.thefinancialexpress.com.bd/stock-corporate/stock-market-sees-off-a-tumultuous-year,,,broad_market,26,high,"{""category"": ""stock corporate"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""bangladesh"", ""bangladesh securities and exchange commission""], ""institution_cues"": [""bangladesh securities and exchange commission"", ""dhaka stock exchange"", ""chittagong stock exchange""], ""local_exchange_cues"": [""dhaka stock exchange"", ""chittagong stock exchange"", ""bangladesh securities and exchange commission"", ""dsex"", ""ds30""], ""headline_market_cues"": [""stock market""], ""body_market_cues"": [""stock market"", ""capital market"", ""share price"", ""market capitalisation"", ""dsex"", ""ds30"", ""ipo"", ""listed companies""], ""headline_macro_cues"": [], ""body_macro_cues"": [""gdp""], ""headline_financial_cues"": [], ""body_financial_cues"": [""profit"", ""investment""], ""headline_sector_cues"": {}, ""body_sector_cues"": {""Engineering"": [""capital machinery""]}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",strong,stock market; capital market; share price; market capitalisation; dsex; ds30; ipo; listed companies,{},,Meets v9.4.2 broad_market rules,9.4.2,9.4.2,https://today.thefinancialexpress.com.bd/stock-corporate/stock-market-sees-off-a-tumultuous-year,,,"{""category"": ""stock corporate"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""bangladesh"", ""bangladesh securities and exchange commission""], ""institution_cues"": [""bangladesh securities and exchange commission"", ""dhaka stock exchange"", ""chittagong stock exchange""], ""local_exchange_cues"": [""dhaka stock exchange"", ""chittagong stock exchange"", ""bangladesh securities and exchange commission"", ""dsex"", ""ds30""], ""headline_market_cues"": [""stock market""], ""body_market_cues"": [""stock market"", ""capital market"", ""share price"", ""market capitalisation"", ""dsex"", ""ds30"", ""ipo"", ""listed companies""], ""headline_macro_cues"": [], ""body_macro_cues"": [""gdp""], ""headline_financial_cues"": [], ""body_financial_cues"": [""profit"", ""investment""], ""headline_sector_cues"": {}, ""body_sector_cues"": {""Engineering"": [""capital machinery""]}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",,,accepted,Meets v9.4.2 broad_market rules,accepted
+9255bf55948c0b43,2015-02-15,post_content_byline,2015-02-15,,valid_window,first-page,"Uncertainties loom over economy, says MCCI",FE Report,found,3160,17,normal,"Country's premier trade-promotion-organisation MCCI aired fears Saturday about serious decline in export earnings, remittances, foreign aid and investment, and fiscal revenues unless the prolonged political unrest is addressed in right earnest.
+
+Based on its calculations on these fundamentals of the national economy amid a nonstop blockade and periodic hartals, the Metropolitan Chamber of Commerce and Industry forecast that the government might revise downward its economic growth estimations.
+
+The government has set growth target at 7.3 per cent for the current fiscal year (2014-15).
+
+The apprehensions and suggestions came in the MCCI's last quarter (October-December 2014) review of the country's economic health. The review report on 'Economic Situation of Bangladesh' was released Saturday.
+
+The MCCI noted both Bangladesh Bank and a number of international organisations had already forecast downturn in the economy for disruption of economic activity.
+
+Highlighting the adverse impacts of the ongoing blockade and strikes on the economy, the business body hinted it would create a lot of uncertainties in the economy in future.
+
+The MCCI, however, observed the October-December quarter was peaceful and many sectors, including industry and agriculture, did better despite many obstructions.
+
+It thinks the major challenges now facing the country are to restore the confidence of the country's business and investor community, boost private investment, and bring momentum in economic activities.
+
+""Entrepreneurs, whether local or foreign, are not as interested in economic incentives as they are in sound economic policies, a favourable business environment and a stable political climate,"" it is stated in the report.
+
+It also reads: ""These (foreign and local investment) are also some of the essential preconditions for accelerating the country's economic growth.""
+
+Doing the anatomy of the nation's economic health the chamber mentioned total tax-revenue collection (NBR and non-NBR) during the first five months of FY15 was higher by 13.7 per cent, but remained below target because of falling consumption, and sluggish economic activity.
+
+At the same time, NBR tax-revenue collection during the July-November period of FY15 stood at Tk 477.25 billion, which was 23.5 per cent short of the target.
+
+The country's oldest chamber body cautioned that without developing new infrastructures and improving the existing ones, Bangladesh may miss the bus on way to becoming a middle-income country within the targeted timeframe.
+
+It noted stability on the capital market in the first half of 2014 but deplored that the last half saw a struggle between bulls and bears as it tried to find a direction.
+
+The trade body said: ""Efforts were made to shore up the market in the past three years, but the market is still stagnant as investors' confidence is yet to be restored.""
+
+In its view the market stability would largely depend on political stability in 2015.
+
+Services sectors are doing well but will need adequate government support to enable them to recoup the losses they suffered during the political crisis before the January 5th, 2014 elections.",https://today.thefinancialexpress.com.bd/first-page/uncertainties-loom-over-economy-says-mcci,,,macroeconomic,1,medium,"{""category"": ""first page"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""bangladesh"", ""bangladesh bank""], ""institution_cues"": [""bangladesh bank""], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [""capital market""], ""headline_macro_cues"": [], ""body_macro_cues"": [""export earnings"", ""revenue collection"", ""economic growth""], ""headline_financial_cues"": [], ""body_financial_cues"": [""earnings"", ""revenue"", ""investment""], ""headline_sector_cues"": {}, ""body_sector_cues"": {}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",strong,capital market,{},,Meets v9.4.2 macroeconomic rules,9.4.2,9.4.2,https://today.thefinancialexpress.com.bd/first-page/uncertainties-loom-over-economy-says-mcci,,,"{""category"": ""first page"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""bangladesh"", ""bangladesh bank""], ""institution_cues"": [""bangladesh bank""], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [""capital market""], ""headline_macro_cues"": [], ""body_macro_cues"": [""export earnings"", ""revenue collection"", ""economic growth""], ""headline_financial_cues"": [], ""body_financial_cues"": [""earnings"", ""revenue"", ""investment""], ""headline_sector_cues"": {}, ""body_sector_cues"": {}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",,,accepted,Meets v9.4.2 macroeconomic rules,accepted
+518284772dcb4741,2015-02-15,post_content_byline,2015-02-15,,valid_window,first-page,Moody\\\'s hints at slide in BD credit rating,FE Report,found,3137,14,normal,"The international credit rating agency Moody's has hinted at downgrading Bangladesh's country credit rating due to the ongoing political violence.
+
+Moody's current credit rating for Bangladesh is 'Ba3' which generally means a stable economic situation. Such ratings provide international investors with a tool to evaluate future relative creditworthiness of any country.
+
+In its latest analysis on 'credit implication of current events' the agency said that intensifying political unrest was negative for Bangladesh, as 'it is weighing on the sovereign's export performance, investment activity and headline growth.'
+
+As per the agency's global rating scale, ""obligations rated Ba are judged to be speculative and are subject to substantial credit risk."" The agency also adds numerical modifiers 1, 2 and 3 to each generic rating classification and modifier 3 indicates a ranking at the lower end of that generic rating category.
+
+Just one step down from 'Ba3' will put Bangladesh in the 'B1' category meaning the country's global 'obligations are subject to high credit risk.
+
+The analysis finds export growth, which had been immune to political turmoil in the past, has begun to weaken. During the first seven months (July-January) of the current fiscal year, exports grew by just 2.1 per cent.
+
+""Prolonged political unrest will likely weigh on export growth and hinder the country's investment environment,"" it added. ""The transport blockade has hindered factories' ability to deliver goods to major ports.""
+
+Moody's apprehended that ""protracted political tensions also risk distracting the government from its economic reform program.""
+
+In this connection, the analysis referred to the International Monetary Fund's (IMF) $900 million extended credit facility. It mentioned that the country already secured $644 million in financial assistance by ""implementing several important reforms.""
+
+But, ""the successful completion of the program involves the passage of further structural measures, including introduction of a new value-added tax and steps to improve the state-owned banking system,"" it added.
+
+""Such measures become more challenging to achieve in a factious political environment,"" said Moody's. Dr Mustafa K Mujeri, director general (DG) of Bangladesh Institute of Development Studies (BIDS), however, did not find something very devastating in such an analysis.
+
+""Credit rating reflects resilience capacity of an economy to face unseen turmoil and downgrading of international credit rating will reduce the confidence of international investors,"" Dr Mujeri told the FE. ""But there will be no immediate effect, as Bangladesh doesn't hold any sovereign bond in the international financial market.""
+
+""There are some private foreign borrowings, but the amount is very low and Bangladesh economy doesn't depend on such borrowings,"" he added. Dr Mujeri, however, opined that the current political turmoil was severely affecting the country's economic activities and growth potentials.
+
+Moody's, however said that despite rising political tensions, the country's external payment position had not yet been significantly affected.",https://today.thefinancialexpress.com.bd/first-page/moodys-hints-at-slide-in-bd-credit-rating,,,macroeconomic,3,medium,"{""category"": ""first page"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""bangladesh""], ""institution_cues"": [], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [], ""headline_macro_cues"": [""credit rating""], ""body_macro_cues"": [""credit rating""], ""headline_financial_cues"": [""credit""], ""body_financial_cues"": [""investment"", ""capacity"", ""fund"", ""credit"", ""banking""], ""headline_sector_cues"": {}, ""body_sector_cues"": {}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",moderate,,{},,Meets v9.4.2 macroeconomic rules,9.4.2,9.4.2,https://today.thefinancialexpress.com.bd/first-page/moodys-hints-at-slide-in-bd-credit-rating,,,"{""category"": ""first page"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""bangladesh""], ""institution_cues"": [], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [], ""headline_macro_cues"": [""credit rating""], ""body_macro_cues"": [""credit rating""], ""headline_financial_cues"": [""credit""], ""body_financial_cues"": [""investment"", ""capacity"", ""fund"", ""credit"", ""banking""], ""headline_sector_cues"": {}, ""body_sector_cues"": {}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",,,accepted,Meets v9.4.2 macroeconomic rules,accepted
+10d34708b3ca35c6,2015-02-15,post_content_byline,2015-02-15,,valid_window,editorial,Global oil price and Bangladesh,Shahiduzzaman Khan,found,5746,16,normal,"The government is still unwilling to consider any reduction in the prices of petroleum products in the domestic market, although their prices slumped to a four-year-low in the international market. However, there is a probability that it might consider a price cut if the current trend in petroleum prices continues in the international market for some more months.
+
+International oil prices slumped to a new low, as the Organisation of Petroleum Exporting Countries (OPEC) decided not to cut oil production. Twelve members of the organisation decided to keep their daily oil output at 30 million barrels despite a major oversupply that has caused oil prices to fall more than 30 per cent.
+
+The Bangladesh Petroleum Corporation's (BPC) diesel import is more than half of its total import of around 5.40 million tonnes of petroleum products in the current calendar year. It has been importing around 3.0 million tonnes of diesel on an average during the past several years. It also imports around 1.0 million tonnes of furnace oil from the international market, which is the second highest quantity of petroleum products.
+
+The corporation is making profit against sale of all petroleum products, as their price in the international market fell sharply. If the downtrend of petroleum prices in the international market continues for several more months, BPC could recover its losses, incurred in the previous years. The corporation currently has outstanding debts worth around Tk 40 billion.
+
+Most global forecasts suggest that oil prices are unlikely to go beyond $80 a barrel for next few months because the current level of extraction will remain the same. The drastic fall of oil price in 2014 had its effects on the economies of exporting and importing countries.
+
+Exporting countries lost huge revenues that affected their economies in many ways and on the other hand, importing countries benefited from reduction of their production and output costs. The decrease of oil price is the result of conflicts among oil-producing countries and the invasion of Ukraine by Russia.
+
+The International Energy Agency (IEA) disclosed in its recent oil market report that world oil demand is softening at a remarkable pace as the European and Chinese economies falter. Lower oil prices, if sustained, should have a positive effect on domestic growth. In theory, the fall in oil prices could lead to higher purchasing power and consumer spending and hence add to real gross domestic product (GDP). It will boost public coffer and enhance reserve, as the government has to spend billions of dollar as oil import bill every year. The fall in oil prices, therefore, translates into huge foreign exchange savings.
+
+Meantime, many economists say falling oil price is a boon for Bangladesh. Usually, lower oil prices helps reduce the cost of living by lowering transport costs and bringing down inflation. Lower oil prices also pass through directly into lower fuel costs and retail electricity prices. But since the government is the lone oil importer, benefit to the consumers depends on lowering petroleum prices in the domestic market, they said.
+
+Bangladesh mainly procures diesel, followed by furnace oil, to feed its expensive power plants. The country is currently making profits at a range between Tk1.5 and Tk 02 by selling a litre of diesel. But previously, it used to lose Tk7.0 to Tk 8.0 per litre, which required subsidy. Around 75 per cent of the subsidy went for diesel.
+
+BPC has to spend Tk120 billion a year as subsidy, which mostly goes to the quick rental power plants. It used to purchase the petroleum fuels at a cost ranging between $105 to $107 a barrel a few months back. Now, it purchases a barrel of petroleum fuels at around $70. Its liability is gradually shrinking due to the yawning gap between the past and the current prices. So, it is not possible at this moment to lower the prices of petroleum products as the BPC has cash crisis and limited storage capacity.
+
+Petroleum analysts suggested adjusting prices of petroleum products on a quarterly basis. But it is a common phenomenon in our country that if prices go up in the international market, we do not raise the domestic prices and if international prices go down, we do not reduce the domestic prices. This actually results in subsidy.
+
+The government has allowed some fuel oil-run private companies to feed their own factories and power plants. Falling oil price can have a direct positive impact on aviation firms, paints and power plants (where crude oil is a vital input).
+
+Analysts say the government should open the domestic oil market for the private sector to bring quality service in energy sector and give benefit at retail level. On the supply side, energy-related costs including fertilisers, chemicals, lubricants and fuel account for about 50 per cent of the production costs for crops like corn and wheat in developed countries.
+
+Now that markets have swung in the other direction, oil-importing states should take the opportunity to reduce fossil fuel subsidies and invest the money in rural infrastructure instead. If the money saved by lower energy expenditures is invested in agricultural research, roads and new technologies, the poorest of the poor could benefit immensely.
+
+Rationalising oil prices in Bangladesh through phasing out of subsidies as result of subdued global petroleum market would imply saving from lower subsidies that could be used for infrastructure development and social protection.
+
+A depressed fuel price also provides leverage for the government to keep domestic fuel prices low which, in turn, gives some respite to consumers, particularly the low and fixed income groups who can then spend their savings on other purposes.",https://today.thefinancialexpress.com.bd/editorial/global-oil-price-and-bangladesh,,,macroeconomic,1,medium,"{""category"": ""editorial"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""bangladesh"", ""bangladesh petroleum corporation""], ""institution_cues"": [""bangladesh petroleum corporation""], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [], ""headline_macro_cues"": [], ""body_macro_cues"": [""gross domestic product"", ""gdp"", ""inflation""], ""headline_financial_cues"": [], ""body_financial_cues"": [""profit"", ""profits"", ""production"", ""capacity""], ""headline_sector_cues"": {}, ""body_sector_cues"": {""Fuel & Power"": [""petroleum"", ""energy sector""]}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",strong,,{},,Meets v9.4.2 macroeconomic rules,9.4.2,9.4.2,https://today.thefinancialexpress.com.bd/editorial/global-oil-price-and-bangladesh,,,"{""category"": ""editorial"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""bangladesh"", ""bangladesh petroleum corporation""], ""institution_cues"": [""bangladesh petroleum corporation""], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [], ""headline_macro_cues"": [], ""body_macro_cues"": [""gross domestic product"", ""gdp"", ""inflation""], ""headline_financial_cues"": [], ""body_financial_cues"": [""profit"", ""profits"", ""production"", ""capacity""], ""headline_sector_cues"": {}, ""body_sector_cues"": {""Fuel & Power"": [""petroleum"", ""energy sector""]}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",,,accepted,Meets v9.4.2 macroeconomic rules,accepted
+68cf27893f8fc431,2015-02-15,post_content_byline,2015-02-15,,valid_window,stock-corporate,"Vibrant stock market depends on stable politics, says MCCI",FE Report,found,2636,14,normal,"A leading trade body has said the capital market's vibrancy will largely depend on stable political environment throughout the year.
+
+In its October-December economic review, released Saturday, the Metropolitan Chamber of Commerce and Industry, Dhaka said while efforts were made to shore up the capital market in the past three years, it ""… still remains stagnant as investors' confidence is yet to be restored.""
+
+The review said the capital market was stable in the first half of 2014 while the last half saw a struggle between ""bulls and bears"" as it tries to find to find a direction.
+
+""The capital market eventually ended in positive territory,"" the review said.
+
+It said, benchmark index--DSEX-- started the year with 4,266.55 points and closed at 4,864.96 point on 30 December, the last trading day of 2014, gaining 14.03 per cent on Dhaka Stock Exchange (DSE).
+
+On the other hand, the blue chip indices-- DS30, and Shariah compliant, DSES-- also returned 23 per cent and 22 per cent respectively, during the year.
+
+The daily turnover, the most important indicator of the market, stood at Tk.4.99 billion on average, up 24.75 per cent year-on-year, according to the review.
+
+""The market capitalisation rose 23.09 per cent to Tk.3,259.24 billion at the end of the year compared with the previous year while the ratio of DSE market capitalisation to GDP was 24.12 in 2014 against 25.51 in 2013,"" said the review of MCCI prepared based on the data available on the premier bourse.
+
+A total of 17 new securities, which were listed with the DSE in 2014, raised an aggregate amount of fund worth around Tk.10.0 billion through initial public offerings (IPO).
+
+""Nevertheless, the market is still stagnant as investors' confidence is yet to be restored despite the broad index ending the year on a positive note,"" the MCCI said.
+
+Referring to foreign portfolio investment on the DSE, the MCCI said foreign investment marked a significant jump in 2014 compared to 2013 as foreign fund managers considered the market lucrative for long-term investment due to low prices of fundamentally strong stocks.
+
+""Net investment by foreign investors in 2014 stood at Tk.26.20 billion, which was Tk.19.43 billion in 2013, registering 34.8 percent rise over the year.""
+
+According to MCCI review, the turnover made by foreign investors increased to Tk.62.05 billion in 2014 from Tk.33.62 billion in the previous year.
+
+Mentioning the DSE data, the MCCI said, ""Foreign investors bought shares worth Tk.44.06 billion in 2014 compared to Tk.26.52 billion in 2013, while they sold stocks worth Tk.17.98 billion in 2014 compared to Tk.7.09 billion in 2013.""",https://today.thefinancialexpress.com.bd/stock-corporate/vibrant-stock-market-depends-on-stable-politics-says-mcci,,,broad_market,16,high,"{""category"": ""stock corporate"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [], ""institution_cues"": [""dhaka stock exchange""], ""local_exchange_cues"": [""dhaka stock exchange"", ""dsex"", ""ds30""], ""headline_market_cues"": [""stock market""], ""body_market_cues"": [""capital market"", ""market capitalisation"", ""dsex"", ""ds30"", ""ipo""], ""headline_macro_cues"": [], ""body_macro_cues"": [""gdp""], ""headline_financial_cues"": [], ""body_financial_cues"": [""investment"", ""fund""], ""headline_sector_cues"": {}, ""body_sector_cues"": {}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",strong,stock market; capital market; market capitalisation; dsex; ds30; ipo,{},,Meets v9.4.2 broad_market rules,9.4.2,9.4.2,https://today.thefinancialexpress.com.bd/stock-corporate/vibrant-stock-market-depends-on-stable-politics-says-mcci,,,"{""category"": ""stock corporate"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [], ""institution_cues"": [""dhaka stock exchange""], ""local_exchange_cues"": [""dhaka stock exchange"", ""dsex"", ""ds30""], ""headline_market_cues"": [""stock market""], ""body_market_cues"": [""capital market"", ""market capitalisation"", ""dsex"", ""ds30"", ""ipo""], ""headline_macro_cues"": [], ""body_macro_cues"": [""gdp""], ""headline_financial_cues"": [], ""body_financial_cues"": [""investment"", ""fund""], ""headline_sector_cues"": {}, ""body_sector_cues"": {}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",,,accepted,Meets v9.4.2 broad_market rules,accepted
+ba6f8ea6841e428f,2015-02-15,post_content_byline,2015-02-15,,valid_window,stock-corporate,BB governor for e-currency to fit in digital Bangladesh,Siddique Islam,found,8948,52,normal,"The central bank mulls over introducing electronic money-better known as e-currency-on a pilot basis in the process of digitization of Bangladesh.
+
+Saying adieu to paper currency and metal coin is a brainchild of the Governor of Bangladesh Bank (BB), as the world is on a transition into IT-based knowledge economy.
+
+""This is my dream. We're thinking about introducing e-currency in Bangladesh in the near future on a pilot basis,"" said Dr Atiur Rahman said in an exclusive interview with the FE recently.
+
+""The mobile financial services will be boosted further if we can do this,"" added the BB governor.
+
+As part of the move, the central bank hopes to convert a portion of normal currency to electronic one to reduce the printing cost as well as facilitating the digitization.
+
+E-currency is money that is exchanged on the computer and the mobile phone.
+
+Using e-currency, customers can pay bills, change money from one account to another, and pay for things they want to buy, such as food and household products.
+
+""We're also working to bring all banks and non-banking financial institutions (NBFIs) in a single electronic network to oversee their overall functions instantly,"" Dr Rahman explained.
+
+The central bank has already launched a 'dashboard' for monitoring all kinds of foreign-exchange transactions. It provides summary of export, import, inland back-to-back letter of credit (LC), and inward and outward remittances separately.
+
+The 'dashboard' and the Integrated Supervision System (ISS) are in place in the central bank to monitor all banking operations at the branch level digitally.
+
+""Any irregularity shown in either of the dashboards warrants immediate interventions by the relevant examiners. Bankers are, therefore, kept on their toes and have become extremely cautious about due diligence in their operations,"" the BB governor said.
+
+He also said: ""Our monitoring using 'dashboard' has helped increase the level of accountability and transparency in the country's financial system.""
+
+The central bank has also been able to encourage the banks and NBFIs to improve their own internal controls and compliance for checking fraud and forgery in the country's banking sector, the central bank chief explained.
+
+""We've already reorganized our supervision system by placing one focal point for each bank that provides all information of that bank,"" the BB governor said in reply to a query.
+
+""It helped improve the quality of our supervision and monitoring.""
+
+The BB governor sees no major problem in the banking sector right now, excepting political crises.
+
+He earnestly requested the political parties to resolve the ongoing political impasse immediately for the sake of the economy. He hopes peace and calm will return soon.
+
+He said the central bank is now implementing a cautious monetary policy stance for the second half (H2) of the ongoing fiscal year (FY) 2014-15 with an aim to maximise economic growth by curbing inflationary pressure on the economy.
+
+He also said the BB will endeavour to reduce the spread and thus lending rates to boost investment.
+
+The central bank kept enough space for the expansion of credits to the private sector, which is the main driving force of the economy, he added.
+
+The ceiling for private-sector-credit growth remained unchanged at 15.5 per cent for the H2 of FY'15 while public sector, including government, it is re-fixed at 25.3 per cent from 24.8 per cent earlier, according to the current monetary policy statement (MPS).
+
+""We're ready to increase the ceiling of private-sector-credit growth in line with requirement,"" Dr Rahman noted.
+
+Although inflation is currently at a tolerable level of 6.87 per cent, the BB will continue its efforts to bring it down to 6.5 per cent by the end of June 2015,
+
+according to the governor.
+
+He also hoped that the MPS for the H2 of FY'15 would play the same effective role as the previous one in instilling and strengthening public confidence in the BB's actions aimed at containing and stabilising the inflation.
+
+About exchange-rate policy, the BB governor said exchange rate stability will continue to stay in place and hence a sound amount of foreign-currency reserves will be maintained.
+
+And they would continue their efforts to reduce the volume of non-performing loans (NPLs) for improving the financial health of the banks.
+
+The amount of NPLs fell by more than 12 per cent to Tk 501.56 billion in the fourth quarter (Q4) of the last calendar year from Tk 572.91 billion in the preceding quarter.
+
+During the Q4, the share of such dud money in the total outstanding loans of the banking system came down to 9.69 per cent from 11.60 per cent in the previous quarter.
+
+The improvement is attributed to close monitoring and supervision by the central bank.
+
+The BB is working to expedite its ongoing financial-inclusion programmes through strengthening digitization, school banking and empowering women for achieving sustainable economic growth.
+
+Governor Dr Atiur said the BB has already launched multifarious initiatives to fully digitize the financial sector. These include Bangladesh Automated Clearing House (BACH), National Payment Switch of Bangladesh (NPSB), Online Credit Information and Supervisory Reporting, and Mobile Financial Service (MFS).
+
+""The mobile banking activities have become highly popular in Bangladesh. The growth of such transaction has increased rapidly,"" he noted.
+
+More than 25.25 million people have opened accounts so far to avail the MFS, which is growing day by day, according to the central banker.
+
+The banks are providing MFS to their clients through 0.54 million agents across the country. The average daily transactions now amount to about Tk 3.50 billion.
+
+""Our policy priorities of inclusive, sustainable financing rest on three broad fronts of agriculture, SME and green financing with a view to enhancing income and employment generation through narrowing down inequality in advancement opportunities,"" Dr Rahman explained.
+
+He also said the central bank is now working to bring street children into the traditional banking channel aiming to prevent their derailment through developing their financial position.
+
+About 7.4 million children aged 5-17 are estimated to work to support their families, or simply to survive in Bangladesh. Some of them return home at night while others live full-time on the streets.
+
+In Bangladesh, children aged 14 and above are legally permitted to engage in non-hazardous work.
+
+""They all need bank accounts. I hope the banks will provide the same with the help of non-governmental organisations (NGOs) working for them,"" Dr Rahman said.
+
+Earlier on February 8 last, the BB asked all banks and financial institutions to set up separate units at their head offices to serve women entrepreneurs effectively.
+
+""Women entrepreneurship development is one of the important dimensions of the inclusive policy,"" the governor said.
+
+He also said engaging women in economic activity by providing enhanced access to financial services is the key target.
+
+""No-frill accounts for farmers, itinerant wage labourers and other individuals of meagre means, for street children and for schoolchildren are building new base of inclusive growth,"" the governor noted about their banking philosophy.
+
+Around 1.5 million '10-taka accounts' have been opened so far to distribute financial aid to social-security-programme beneficiaries, hardcore poor, freedom fighters and destitute beneficiaries under Hindu Welfare Trust.
+
+On the other hand, schoolchildren have opened around 0.85 million bank accounts so far across the country, depositing more than Tk 7.0 billion into such accounts.
+
+Dr Rahman also said Bangladesh's approach of internalizing inclusive, green financing within the framework of traditional stability-focused monetary and financial polices have started attracting external attention.
+
+Financial Times-owned magazine The Banker has recently awarded the BB governor as the 'Best Central Bank Governor' award 2015 from the Asia-Pacific region for his contribution to the successful maintenance of macroeconomic stability in the country.
+
+The United Kingdom-based prestigious financial magazine had selected Dr Rahman for the award in recognition of his role in promoting socially responsible financing, financing inclusiveness and green funding.
+
+In November last year, the BB governor received the ""GUSI Peace Prize International 2014"" award for his contribution to establishing peace by reducing poverty in Bangladesh.
+
+Dr Rahman also received the prestigious ""Indira Gandhi Gold Plaque for 2011"" for his contribution to international cooperation towards human progress.
+
+Ever since assuming office as central bank governor in 2009, Dr Rahman has been spearheading initiatives of ingraining in the Bangladesh financial sector socially and environmentally responsible financing ethos, with multi-pronged facilitation and policy support for inclusive, green financing.",https://today.thefinancialexpress.com.bd/stock-corporate/bb-governor-for-e-currency-to-fit-in-digital-bangladesh,,,macroeconomic,1,medium,"{""category"": ""stock corporate"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""bangladesh"", ""bangladesh bank""], ""institution_cues"": [""bangladesh bank""], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [], ""headline_macro_cues"": [], ""body_macro_cues"": [""inflation"", ""exchange rate"", ""monetary policy"", ""economic growth""], ""headline_financial_cues"": [], ""body_financial_cues"": [""investment"", ""lending"", ""financing"", ""credit"", ""banking""], ""headline_sector_cues"": {}, ""body_sector_cues"": {""Banking"": [""banking sector""]}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",strong,,{},,Meets v9.4.2 macroeconomic rules,9.4.2,9.4.2,https://today.thefinancialexpress.com.bd/stock-corporate/bb-governor-for-e-currency-to-fit-in-digital-bangladesh,,,"{""category"": ""stock corporate"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""bangladesh"", ""bangladesh bank""], ""institution_cues"": [""bangladesh bank""], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [], ""headline_macro_cues"": [], ""body_macro_cues"": [""inflation"", ""exchange rate"", ""monetary policy"", ""economic growth""], ""headline_financial_cues"": [], ""body_financial_cues"": [""investment"", ""lending"", ""financing"", ""credit"", ""banking""], ""headline_sector_cues"": {}, ""body_sector_cues"": {""Banking"": [""banking sector""]}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",,,accepted,Meets v9.4.2 macroeconomic rules,accepted
+3fdf9624a10e3595,2022-08-31,post_content_byline,2022-08-31,,valid_window,stock-corporate,Orion Infusion share price doubles in two weeks,FE REPORT,found,727,5,normal,"Share price of Orion Infusion has doubled in only two weeks even though there was no undisclosed price sensitive information (PSI) behind such an 'unusual' price hike.
+
+The company's share price ended at Tk 265.50 on Dhaka Stock Exchange (DSE) on Tuesday, registering an increase of 105.65 per cent from Tk 129.10, the closing price on August 14.
+
+The price surge prompted DSE to make two queries -- on August 3 and 25 -- to know whether there was any price sensitive information behind the company's unusual price hike.
+
+In response to both the queries, the company informed that there is no undisclosed price sensitive information.
+
+Orion Infusion, presently an 'A' category company, was listed on the stock exchange in 1994.",https://today.thefinancialexpress.com.bd/stock-corporate/orion-infusion-share-price-doubles-in-two-weeks-1661876666,,,broad_market,8,high,"{""category"": ""stock corporate"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [], ""institution_cues"": [""dhaka stock exchange""], ""local_exchange_cues"": [""dhaka stock exchange""], ""headline_market_cues"": [""share price""], ""body_market_cues"": [""share price""], ""headline_macro_cues"": [], ""body_macro_cues"": [], ""headline_financial_cues"": [], ""body_financial_cues"": [], ""headline_sector_cues"": {}, ""body_sector_cues"": {}, ""independent_bangladesh_link"": true, ""financial_context"": false, ""category_excluded"": false, ""title_excluded"": false}",strong,share price,{},,Meets v9.4.2 broad_market rules,9.4.2,9.4.2,https://today.thefinancialexpress.com.bd/stock-corporate/orion-infusion-share-price-doubles-in-two-weeks-1661876666,,,"{""category"": ""stock corporate"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [], ""institution_cues"": [""dhaka stock exchange""], ""local_exchange_cues"": [""dhaka stock exchange""], ""headline_market_cues"": [""share price""], ""body_market_cues"": [""share price""], ""headline_macro_cues"": [], ""body_macro_cues"": [], ""headline_financial_cues"": [], ""body_financial_cues"": [], ""headline_sector_cues"": {}, ""body_sector_cues"": {}, ""independent_bangladesh_link"": true, ""financial_context"": false, ""category_excluded"": false, ""title_excluded"": false}",,,accepted,Meets v9.4.2 broad_market rules,accepted
+95938e5e490cfc39,2015-02-15,post_content_byline,2015-02-15,,valid_window,first-page,BB to create $500m fund for green industries,FE Report,found,4753,25,normal,"The Bangladesh Bank (BB) will soon develop a new Export Development Fund (EDF) worth about US$ 500 million to support environment-friendly industrial and development projects.
+
+BB Governor Dr Atiur Rahman disclosed this while addressing a seminar on 'Access to Finance - Environmental Sustainability in the Textiles Sector' in Dhaka on Saturday. He asked concerned officials to implement the instructions accordingly.
+
+Addressing the seminar, organised by a private think-tank -- Policy Research Institute (PRI) of Bangladesh-the central bank governor expressed the hope that the country's mainstream banking system would soon be transformed into Green Banking which, he said, would unlock new opportunities and spur business activities.
+
+""To achieve US$50 billion RMG export by the year 2021, there is no alternative to environment-friendly industries,"" said the governor urging banks and non-bank financial institutions to finance more projects that promote green initiatives.
+
+The whole world, including India, the governor said, has now concentrated more on green technologies and is making budgetary provisions to promote eco-friendly industries. But, he lamented, Bangladesh is yet to take any initiatives in this regard.
+
+He urged the government to make budgetary allocation from the next fiscal and incorporate the issue into the ensuing Seventh 5-year Plan to promote green industries.
+
+""There should be separate allocation in the budget for green financing,"" said the governor.
+
+In the backdrop of local entrepreneurs' demand for enhanced financial support to meet environmental compliance as per global market requirement, the central bank has come up with the new initiative to introduce the new EDF.
+
+""Entrepreneurs who want to invest in eco-friendly
+
+Continued to page 7 Col. 1
+
+Continued from page 1 col. 8
+
+industries will get assistance from the fund. Small enterprises from leather and RMG sector may utilise it,"" said the governor.
+
+The BB has so far identified 47 green products under the refinance scheme with addition of three new ones, including the garment sector.
+
+""All financial institutions have been directed to allocate at least 5 per cent of their loanable funds to green finance by the year 2016,"" said the governor.
+
+He said the BB has remained proactive in lining up policy support, both on its own and also in cooperation with the government and the development partners. The central bank supports lending for installation of Effluent Treatment Plants (ETPs) in textiles dyeing and finishing establishments.
+
+The PRI organised the seminar in collaboration with the IFC to find out ways and means how to turn textile and RMG industries, a major contributor to water pollution, into an eco-friendly industry by addressing the challenges, ensuring safety issues and improving environmental efficiencies.
+
+A large number of entrepreneurs, economists, researchers, bankers and environment activists attended the seminar.
+
+Held at the PRI conference room, the seminar was addressed among others by Bangladesh Water Pact Programme Manager Mrinal Sircar, Centre for Policy Dialogue (CPD) executive director Dr Mustafizur Rahman, Standard Chartered Bank CEO Abrar A Anwar, chairman of Financial Excellence Limited Mamun Rashid, former BGMEA vice president Faruque Hassan and Business Initiative Leading Development (BUILD) CEO Ferdaus Ara Begum.
+
+PRI executive director Dr Ahsan H Mansur presented the keynote paper on the subject.
+
+According to Dr Mansur, the industry is now at a crucial juncture. Several outstanding structural deficiencies have been brought under the spotlight following a series of recent tragic incidents like Rana Plaza building collapse and Tazreen fire.
+
+To overcome the problems, he said, the Bangladesh Bank could extend various credit lines for green investments to encourage the polluting industries to adopt more environment-friendly processing facilities and inputs.
+
+To make the RMG sector more compliant and environment-friendly, speakers at the meeting urged the government to eliminate customs, supplementary and regulatory duties in case of importing environment-friendly, cleaner technology equipments and machineries.
+
+Dr Mustafizur Rahman in his speech highlighted the urgency for extending necessary financial help to small and medium enterprises (SMEs) which are confronting a lot of problems to make those more efficient and compliant both technically and environmentally.
+
+""Efficiency leads to higher productivity,"" he said.
+
+To make the Export Development Fund more effective, Dr Mamun Rashid suggested modification of the fund, extension of its time limit and increase in the size of the fund. He also felt that there should be political commitment to ensure viable use of the fund.",https://today.thefinancialexpress.com.bd/first-page/bb-to-create-$500m-fund-for-green-industries,,,macroeconomic,2,medium,"{""category"": ""first page"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""bangladesh"", ""bangladesh bank""], ""institution_cues"": [""bangladesh bank""], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [], ""headline_macro_cues"": [], ""body_macro_cues"": [], ""headline_financial_cues"": [""fund""], ""body_financial_cues"": [""lending"", ""fund"", ""financing"", ""credit"", ""banking""], ""headline_sector_cues"": {}, ""body_sector_cues"": {}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",strong,,{},,Meets v9.4.2 macroeconomic rules,9.4.2,9.4.2,https://today.thefinancialexpress.com.bd/first-page/bb-to-create-$500m-fund-for-green-industries,,,"{""category"": ""first page"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""bangladesh"", ""bangladesh bank""], ""institution_cues"": [""bangladesh bank""], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [], ""headline_macro_cues"": [], ""body_macro_cues"": [], ""headline_financial_cues"": [""fund""], ""body_financial_cues"": [""lending"", ""fund"", ""financing"", ""credit"", ""banking""], ""headline_sector_cues"": {}, ""body_sector_cues"": {}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",Potential Bangladesh financial relevance; evidence needs human validation,,accepted,Meets v9.4.2 macroeconomic rules,review
+924c4e13c3aaf7c2,2022-08-31,post_content_byline,2022-08-31,,valid_window,first-page,Another NBFI on the anvil,SIDDIQUE ISLAM,found,3830,22,normal,"One more non-bank financial institution, styled Nagad Finance PLC, is being born to facilitate financial-inclusion initiatives through serving more unbanked people, officials say.
+
+The board of directors of Bangladesh Bank (BB) in a meeting held Tuesday at the central bank headquarters in Dhaka with BB Governor Abdur Rouf Talukder in the chair approved the proposal for its launch.
+
+""Our board has decided to issue letter of intent (Lo I) to the NBFI on some conditions,"" BB spokesperson Md. Serajul Islam told the FE after the meeting, without elaborating.
+
+Nagad Finance PLC will act as an individual private NBFI without involvement of the state-owned Bangladesh Post Office, another BB official said, quoting the proposal of the financial institution.
+
+He also said the paid-up capital for the proposed NBFI has been fixed at Tk 1.0 billion in line with the existing Financial Institutions Act 1993. Most of the money will come from overseas sources, particularly from the United States.
+
+The number of directors will be limited to 7-11, according to the BB official.
+
+The central banker also said the board would give final approval for the proposed Nagad Finance PLC to run business after complying with all the conditions of Lo I properly.
+
+The latest BB approval came when a few NBFIs have struggled to survive and even expressed inability to repay depositors' money following rise in non-performing loans (NPLs) along with weak corporate governance.
+
+Currently, 35 NBFIs are running their business across the country.
+
+""The central bank may give approval for another NBFI if the proposed financial institution works as a specialized one,"" Dr Salehuddin Ahmed, a former governor of the BB, told the FE while replying to a query.
+
+He also said the central bank should apply due diligence along with examining all the relevant documents properly before issuing final approval.
+
+""The central bank should monitor the activities of the NBFI as to whether the financial institution acts as per commitments,"" the former governor notes.
+
+Tanvir A Mishuk, founder and managing director (MD) of Nagad Limited, says Nagad Finance PLC will operate as an independent financial institution.
+
+However, the existing partnership between the postal department and the mobile financial service provider Nagad Limited will remain unchanged, according to the MD.
+
+""Nagad Limited will be run as a Postal Department's mobile financial service whereas Nagad Finance PLC will operate similarly as any other NBFI,"" he explains in a statement.
+
+As a mobile financial service, Nagad Limited is currently in partnership with several institutions. In this case, the relationship between Nagad Finance PLC and Nagad Limited will also remain the same.
+
+However, Nagad Finance PLC will promote its products and services through Nagad Limited, according to the MD.
+
+""Nagad Finance PLC and Nagad Limited will work jointly to bring the underserved into the fold of digital financial inclusion. It will also reduce the cost of services while improving the quality of service,"" says Mr Mishuk.
+
+Nagad, a leading mobile financial services provider, now runs its operations as a service of Bangladesh Post Office based on a joint venture with Third Wave Technologies Limited under the Post Office (Amendment) Act 2010 without obtaining licence from the central bank.
+
+The central bank had issued a no-objection certificate to Nagad allowing it to run its operations after meeting some conditions.
+
+He also says the operations of Nagad will have to convert to a subsidiary of scheduled bank, NBFI or stated-run entity instead of the existing joint venture to comply with mobile financial services rule and regulations properly
+
+In that case, minimum 51-percent shares will have to be held by the scheduled bank, NBFI or the state-owned entity of the subsidiary.",https://today.thefinancialexpress.com.bd/first-page/another-nbfi-on-the-anvil-1661880898,,,macroeconomic,1,medium,"{""category"": ""first page"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""bangladesh"", ""bangladesh bank""], ""institution_cues"": [""bangladesh bank""], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [], ""headline_macro_cues"": [], ""body_macro_cues"": [], ""headline_financial_cues"": [], ""body_financial_cues"": [""financial institution""], ""headline_sector_cues"": {}, ""body_sector_cues"": {}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",strong,,{},,Meets v9.4.2 macroeconomic rules,9.4.2,9.4.2,https://today.thefinancialexpress.com.bd/first-page/another-nbfi-on-the-anvil-1661880898,,,"{""category"": ""first page"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""bangladesh"", ""bangladesh bank""], ""institution_cues"": [""bangladesh bank""], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [], ""headline_macro_cues"": [], ""body_macro_cues"": [], ""headline_financial_cues"": [], ""body_financial_cues"": [""financial institution""], ""headline_sector_cues"": {}, ""body_sector_cues"": {}, ""independent_bangladesh_link"": true, ""financial_context"": true, ""category_excluded"": false, ""title_excluded"": false}",Potential Bangladesh financial relevance; evidence needs human validation,,accepted,Meets v9.4.2 macroeconomic rules,review
+3e9655cf157c8d72,2022-08-31,post_content_byline,2022-08-31,,valid_window,last-page,BD will never face economic crisis like Sri Lanka: PM,,not_present_or_not_detected,5345,25,normal,"Prime Minister Sheikh Hasina on Tuesday made it clear that Bangladesh will never face an economic crisis like Sri Lanka as her government has been developing the country in a planned way, reports UNB.
+
+""There is no use of making false accusations against us. Bangladesh will never become Sri Lanka and it can't be,"" she said.
+
+The premier was addressing a commemorative meeting organised jointly by Awami League's Dhaka north and south city units at Bangabandhu International Conference Centre here to mark the National Mourning Day of August 15, the day the country's founding leader Bangabandhu Sheikh Mujibur Rahman was assassinated along with most members of his family in 1975.
+
+Hasina, who is also the president of governing Awami League, said her government has been placing the budget in planned ways for the continuation of the country's economic development.
+
+She said every development project is taken considering its economic return in the country.
+
+""Before taking every development plan, we think how it will help benefit the country and its people once it is completed. We don't at all think about getting a large amount of money as commission from a big project,"" she said. ""Sheikh Hasina doesn't take any project thinking in this way (to get money as commission),"" she added.
+
+The PM said Bangladesh has been repaying the foreign debts in time. ""We don't eat ghee (clarified butter) by borrowing money. The amount of our debts is not so high that we would fall in (the debt) trap of anyone,"" she said.
+
+She, however, said Bangladesh had to face a Sri Lanka-like situation during the 2001-2006 regime of BNP, but her government has pulled the country out from that state.
+
+Citing misrule of BNP regime, the AL chief said when BNP was in power, Bangladesh became the champion in corruption five times, and prices of essential commodities were soaring, there was scarcity of electricity, water and employment, the country witnessed militancy, violence and grenade attacks.
+
+Noting that BNP is now staging a drama over sending Khaleda Zia abroad for treatment, the PM said the BNP leader, convicted of corruption, has been shown enough kindness.
+
+""She (Khaleda) has been shown much kindness. It is not possible to show more compassion towards her,"" she said, adding that Khaleda has been allowed to stay in her house by exercising PM's executive authority considering her age, sickness and sufferings in the jail.
+
+Khaleda, the PM said, goes to hospital wearing makeup and well dressed, and on the other hand, her doctor reports that her condition is very bad and her liver has been seriously damaged. Everyone knows what (drink/food) causes the liver to rot quickly, she added.
+
+She once again alleged that Khaleda patronised the killers of her (PM's) parents, backed attempts to kill her and insulted her during the death of Koko (the younger son of Khaleda).
+
+Noting the remarks the BNP chairperson made before the August 21 grenade attack in 2004 and the Kotalipara bomb plantation in 2000, she said ""There is no doubt that they (BNP) were behind all bomb plots in the country.""
+
+She questioned why they (BNP government) didn't allow the trial of August 21 grenade attack, destroyed all evidences and staged 'George Miah' drama.
+
+""How can they now seek so much compassion from us after such things happened? It is my question. Time and again they wanted to kill me. Even then I showed compassion (to her),"" she went on.
+
+Hasina said she rushed to console Khaleda Zia after the death of her younger son but she was not allowed to enter the house.
+
+""The door was closed before me. I was not allowed to enter. What a humiliation?"" she said citing that the incident reminded her that Khaleda Zia along with her husband used to go to her (Hasina's) house after every one or two month and couldn't sit in chair in many times rather had to sit in cane tool there.
+
+""Unfortunately, I was not allowed into her house. The gate was closed as soon as my car stopped there,"" she said recalling her memory at that time.
+
+The PM said she has already shown compassion towards her (Khaleda) even after such an insult. ""How much more kindness will I show to her who wanted to kill me?"" she said.
+
+Sheikh Hasina said Pakistan's Baluchistan was badly hit by flood and she already directed the officials concerned to consider what items are needed for the flood victims. ""We will send them relief items,"" she said.
+
+The premier asked all to prevent wastage and rather exercise austerity in the use of every item including electricity, water and fuels as the USA would not let this Russia-Ukraine war stop soon.
+
+She said this war will not stop until the next US election and the world might witness a deeper crisis in the days to come.
+
+Hasina asked all the people to grow more crops and other foods in Bangladesh to prevent any food crisis.
+
+AL's Dhaka city south unit president Abu Ahmed Mannafi presided over the function. AL's Dhaka city north unit president Sheikh Bazlur Rahman, Mayor of Dhaka South City Corporation Sheikh Fazle Noor Taposh and Mayor of Dhaka North City Corporation Atiqul Islam, north city unit vice presidents Sadek Khan MP and MA Quader Khan, its general secretary SM Mannan Kachi, and south city unit vice presidents Shahid Serniabat and Nurul Amin Ruhul MP and its general secretary Humayun Kabir, spoke on the occasion.",https://today.thefinancialexpress.com.bd/last-page/bd-will-never-face-economic-crisis-like-sri-lanka-pm-1661881542,,,macroeconomic,2,medium,"{""category"": ""last page"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""bangladesh""], ""institution_cues"": [], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [], ""headline_macro_cues"": [""economic crisis""], ""body_macro_cues"": [], ""headline_financial_cues"": [], ""body_financial_cues"": [], ""headline_sector_cues"": {}, ""body_sector_cues"": {}, ""independent_bangladesh_link"": true, ""financial_context"": false, ""category_excluded"": false, ""title_excluded"": false}",moderate,,{},,Meets v9.4.2 macroeconomic rules,9.4.2,9.4.2,https://today.thefinancialexpress.com.bd/last-page/bd-will-never-face-economic-crisis-like-sri-lanka-pm-1661881542,,,"{""category"": ""last page"", ""strong_company_matches"": [], ""body_only_company_matches"": [], ""bangladesh_cues"": [""bangladesh""], ""institution_cues"": [], ""local_exchange_cues"": [], ""headline_market_cues"": [], ""body_market_cues"": [], ""headline_macro_cues"": [""economic crisis""], ""body_macro_cues"": [], ""headline_financial_cues"": [], ""body_financial_cues"": [], ""headline_sector_cues"": {}, ""body_sector_cues"": {}, ""independent_bangladesh_link"": true, ""financial_context"": false, ""category_excluded"": false, ""title_excluded"": false}",,No sufficient independent Bangladesh financial/market relevance,accepted,Meets v9.4.2 macroeconomic rules,rejected

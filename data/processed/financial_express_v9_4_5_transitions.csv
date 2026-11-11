@@ -1,0 +1,37 @@
+﻿headline,old_decision,new_decision,old_scope,new_scope,reason
+Where are the state-owned banks heading to ?,Accept,Review,financial_regulation,possible_market_news,opinion_about_state_owned_banks_manual_review
+Sonali Paper's new product line goes into operation,Review,Review,possible_market_news,broad_market,capital_market_phrase_detected_body_requires_review
+Happy New Year 2014,Review,Reject,unclassified,nonfinancial,empty_or_missing_article_body
+Pro-AL blue panel sweeps DUTA polls,Review,Reject,unclassified,nonfinancial,empty_or_missing_article_body
+Moon sighting committee meets tomorrow,Review,Reject,unclassified,nonfinancial,empty_or_missing_article_body
+Welcoming the New Year,Review,Reject,unclassified,nonfinancial,empty_or_missing_article_body
+Jewellery pawnbrokers charge sky high interest on borrowers in Jhenidah,Accept,Review,financial_regulation,unclassified,informal_jewellery_lending_not_formal_financial_regulation
+news digest,Review,Reject,unclassified,nonfinancial,empty_or_missing_article_body
+Anwar Group unveils logo,Accept,Reject,macroeconomic,nonfinancial,ordinary_corporate_logo_launch_not_market_relevant
+NAV of MTB Unit Fund disclosed,Review,Reject,possible_market_news,nonfinancial,empty_or_missing_article_body
+Another NBFI on the anvil,Accept,Review,financial_regulation,financial_regulation,possible_financial_institution_development_needs_manual_confirmation
+Benefits of integrating BBIN sub-regional power grid,Accept,Review,sector_specific,sector_specific,power_sector_topic_but_bangladesh_market_linkage_needs_confirmation
+Prayer Timings,Review,Reject,unclassified,nonfinancial,empty_or_missing_article_body
+Time for stock mkt re-financing extended,Review,Review,unclassified,broad_market,direct_stock_market_refinancing_topic_but_body_too_short
+Photo:Premier Bank,Accept,Reject,sector_specific,nonfinancial,empty_or_missing_article_body
+Prime Bank clinch title,Accept,Reject,sector_specific,nonfinancial,sports_category_exclusion
+I never cared about my records: Kallis,Review,Reject,unclassified,nonfinancial,sports_category_exclusion
+Warner recall puts power into Australia ODI squad,Review,Reject,unclassified,nonfinancial,sports_category_exclusion
+Serena tested in season opener,Review,Reject,unclassified,nonfinancial,sports_category_exclusion
+Junaid\\\'s 5 keeps Pakistan high in first Test,Review,Reject,possible_market_news,nonfinancial,sports_category_exclusion
+Prayer Timings,Review,Reject,unclassified,nonfinancial,empty_or_missing_article_body
+Photo: Exim Bank Limited,Review,Reject,sector_specific,nonfinancial,empty_or_missing_article_body
+Photo: Popular Life Insurance,Review,Reject,unclassified,nonfinancial,empty_or_missing_article_body
+NCL Cricket 4th round begins tomorrow,Review,Reject,unclassified,nonfinancial,sports_category_exclusion
+Sheikh Moni Memorial Int\\\'l Chess begins tomorrow,Review,Reject,unclassified,nonfinancial,sports_category_exclusion
+ICC admits umpire error in England\\\'s final wicket,Review,Reject,unclassified,nonfinancial,sports_category_exclusion
+H’ball referee training course ends,Review,Reject,unclassified,nonfinancial,sports_category_exclusion
+Chigumbura pins hope Zimbabwe can maintain warm-up form,Review,Reject,possible_market_news,nonfinancial,sports_category_exclusion
+Photo: Bangladesh Bank governor Dr Atiur Rahman speaking,Review,Reject,sector_specific,nonfinancial,empty_or_missing_article_body
+Photo: A workshop on \\\'Money Laundering Prevention and Combating Financing of Terrorism\\\',Review,Reject,unclassified,nonfinancial,empty_or_missing_article_body
+Sonali Bank again atop in implementing APA,Accept,Reject,sector_specific,nonfinancial,government_apa_performance_ranking_not_financial_market_news
+Hong Kong face India today,Review,Reject,unclassified,nonfinancial,sports_category_exclusion
+Pele 'doing very well',Review,Reject,unclassified,nonfinancial,sports_category_exclusion
+Serena starts US Open farewell with a win,Review,Reject,unclassified,nonfinancial,sports_category_exclusion
+"Australia's Mitchell Marsh out of Zimbabwe, NZ series with injury",Review,Reject,unclassified,nonfinancial,sports_category_exclusion
+Ghana striker Inaki Williams injured for 1st time since 2016,Review,Reject,unclassified,nonfinancial,sports_category_exclusion
