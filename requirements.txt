@@ -1,6 +1,13 @@
-requests
-beautifulsoup4
-pandas
-tqdm
-lxml
-python-dateutil
+# Financial Express news pipeline -- pinned versions verified 2026-12-16 (Python 3.12, Windows)
+requests==2.34.2
+beautifulsoup4==4.15.0
+pandas==3.1.0
+numpy==2.5.4
+python-dateutil==4.0.0
+# sentiment
+pysentiment2==0.1.1          # bundles the Loughran-McDonald word list (LM.csv)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu            # FinBERT inference on CPU
+transformers==4.57.6
+tokenizers==0.22.2
+huggingface_hub==0.36.2

@@ -1,0 +1,1400 @@
+{
+ "sample": "holdout",
+ "n": 124,
+ "n_adjudicated": 42,
+ "label_source": "AI annotation: two independent Claude passes + Claude adjudication (2026-12-16). NOT human-reviewed.",
+ "agreement": [
+  {
+   "field": "company_tags",
+   "n": 124,
+   "exact_agreement": 0.992,
+   "cohen_kappa": 0.976,
+   "note": "kappa over the exact tag set"
+  },
+  {
+   "field": "company_tags:ACI",
+   "n": 124,
+   "exact_agreement": 1.0,
+   "cohen_kappa": 1.0,
+   "note": "binary per label"
+  },
+  {
+   "field": "company_tags:BRACBANK",
+   "n": 124,
+   "exact_agreement": 1.0,
+   "cohen_kappa": 1.0,
+   "note": "binary per label"
+  },
+  {
+   "field": "company_tags:CITYBANK",
+   "n": 124,
+   "exact_agreement": 0.992,
+   "cohen_kappa": 0.853,
+   "note": "binary per label"
+  },
+  {
+   "field": "company_tags:PADMAOIL",
+   "n": 124,
+   "exact_agreement": 1.0,
+   "cohen_kappa": 1.0,
+   "note": "binary per label"
+  },
+  {
+   "field": "company_tags:PRIMEBANK",
+   "n": 124,
+   "exact_agreement": 1.0,
+   "cohen_kappa": 1.0,
+   "note": "binary per label"
+  },
+  {
+   "field": "company_tags:RENATA",
+   "n": 124,
+   "exact_agreement": 1.0,
+   "cohen_kappa": 1.0,
+   "note": "binary per label"
+  },
+  {
+   "field": "company_tags:SQURPHARMA",
+   "n": 124,
+   "exact_agreement": 1.0,
+   "cohen_kappa": 1.0,
+   "note": "binary per label"
+  },
+  {
+   "field": "company_tags:TITASGAS",
+   "n": 124,
+   "exact_agreement": 1.0,
+   "cohen_kappa": 1.0,
+   "note": "binary per label"
+  },
+  {
+   "field": "sector_tags",
+   "n": 124,
+   "exact_agreement": 0.927,
+   "cohen_kappa": 0.882,
+   "note": "kappa over the exact tag set"
+  },
+  {
+   "field": "sector_tags:Banking",
+   "n": 124,
+   "exact_agreement": 0.976,
+   "cohen_kappa": 0.926,
+   "note": "binary per label"
+  },
+  {
+   "field": "sector_tags:Pharmaceuticals",
+   "n": 124,
+   "exact_agreement": 1.0,
+   "cohen_kappa": 1.0,
+   "note": "binary per label"
+  },
+  {
+   "field": "sector_tags:Fuel & Power",
+   "n": 124,
+   "exact_agreement": 0.96,
+   "cohen_kappa": 0.806,
+   "note": "binary per label"
+  },
+  {
+   "field": "sector_tags:Engineering",
+   "n": 124,
+   "exact_agreement": 0.976,
+   "cohen_kappa": 0.788,
+   "note": "binary per label"
+  },
+  {
+   "field": "market_wide",
+   "n": 124,
+   "exact_agreement": 0.935,
+   "cohen_kappa": 0.742,
+   "note": ""
+  },
+  {
+   "field": "relevance",
+   "n": 124,
+   "exact_agreement": 0.935,
+   "cohen_kappa": 0.886,
+   "note": ""
+  },
+  {
+   "field": "article_type",
+   "n": 124,
+   "exact_agreement": 0.887,
+   "cohen_kappa": 0.87,
+   "note": ""
+  },
+  {
+   "field": "sentiment_4class",
+   "n": 124,
+   "exact_agreement": 0.863,
+   "cohen_kappa": 0.799,
+   "note": ""
+  },
+  {
+   "field": "sentiment_3class",
+   "n": 124,
+   "exact_agreement": 0.871,
+   "cohen_kappa": 0.807,
+   "note": "mixed->neutral"
+  }
+ ],
+ "classifier_frozen_tags": {
+  "company": [
+   {
+    "label": "ALL",
+    "tp": 21,
+    "fp": 14,
+    "fn": 5,
+    "precision": 0.6,
+    "recall": 0.808,
+    "f1": 0.689
+   },
+   {
+    "label": "ACI",
+    "tp": 3,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   {
+    "label": "BRACBANK",
+    "tp": 6,
+    "fp": 3,
+    "fn": 0,
+    "precision": 0.667,
+    "recall": 1.0,
+    "f1": 0.8
+   },
+   {
+    "label": "BSRMSTEEL",
+    "tp": 0,
+    "fp": 3,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": "",
+    "f1": ""
+   },
+   {
+    "label": "CITYBANK",
+    "tp": 2,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.667,
+    "recall": 0.667,
+    "f1": 0.667
+   },
+   {
+    "label": "PADMAOIL",
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": "",
+    "recall": 0.0,
+    "f1": ""
+   },
+   {
+    "label": "PRIMEBANK",
+    "tp": 0,
+    "fp": 3,
+    "fn": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   {
+    "label": "RENATA",
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   {
+    "label": "SQURPHARMA",
+    "tp": 5,
+    "fp": 4,
+    "fn": 2,
+    "precision": 0.556,
+    "recall": 0.714,
+    "f1": 0.625
+   },
+   {
+    "label": "TITASGAS",
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  ],
+  "sector": [
+   {
+    "label": "ALL",
+    "tp": 46,
+    "fp": 25,
+    "fn": 19,
+    "precision": 0.648,
+    "recall": 0.708,
+    "f1": 0.676
+   },
+   {
+    "label": "Banking",
+    "tp": 22,
+    "fp": 13,
+    "fn": 4,
+    "precision": 0.629,
+    "recall": 0.846,
+    "f1": 0.721
+   },
+   {
+    "label": "Pharmaceuticals",
+    "tp": 10,
+    "fp": 4,
+    "fn": 3,
+    "precision": 0.714,
+    "recall": 0.769,
+    "f1": 0.741
+   },
+   {
+    "label": "Fuel & Power",
+    "tp": 12,
+    "fp": 5,
+    "fn": 5,
+    "precision": 0.706,
+    "recall": 0.706,
+    "f1": 0.706
+   },
+   {
+    "label": "Engineering",
+    "tp": 2,
+    "fp": 3,
+    "fn": 7,
+    "precision": 0.4,
+    "recall": 0.222,
+    "f1": 0.286
+   }
+  ],
+  "market_wide": {
+   "n": 124,
+   "accuracy": 0.8951612903225806,
+   "macro_f1": 0.8481394253414979,
+   "per_class": {
+    "no": {
+     "precision": 0.989010989010989,
+     "recall": 0.8823529411764706,
+     "f1": 0.9326424870466321,
+     "support": 102
+    },
+    "yes": {
+     "precision": 0.6363636363636364,
+     "recall": 0.9545454545454546,
+     "f1": 0.7636363636363637,
+     "support": 22
+    }
+   },
+   "confusion_matrix": {
+    "no": {
+     "no": 90,
+     "yes": 12
+    },
+    "yes": {
+     "no": 1,
+     "yes": 21
+    }
+   },
+   "gold_distribution": {
+    "no": 102,
+    "yes": 22
+   },
+   "pred_distribution": {
+    "no": 91,
+    "yes": 33
+   },
+   "predicted_neutral_share": 0.0
+  },
+  "relevance": {
+   "n": 124,
+   "accuracy": 0.7580645161290323,
+   "macro_f1": 0.6847801321485533,
+   "per_class": {
+    "irrelevant": {
+     "precision": 0.5652173913043478,
+     "recall": 0.8666666666666667,
+     "f1": 0.6842105263157895,
+     "support": 15
+    },
+    "relevant": {
+     "precision": 0.8072289156626506,
+     "recall": 0.9436619718309859,
+     "f1": 0.8701298701298701,
+     "support": 71
+    },
+    "uncertain": {
+     "precision": 0.7777777777777778,
+     "recall": 0.3684210526315789,
+     "f1": 0.5,
+     "support": 38
+    }
+   },
+   "confusion_matrix": {
+    "irrelevant": {
+     "irrelevant": 13,
+     "relevant": 1,
+     "uncertain": 1
+    },
+    "relevant": {
+     "irrelevant": 1,
+     "relevant": 67,
+     "uncertain": 3
+    },
+    "uncertain": {
+     "irrelevant": 9,
+     "relevant": 15,
+     "uncertain": 14
+    }
+   },
+   "gold_distribution": {
+    "uncertain": 38,
+    "relevant": 71,
+    "irrelevant": 15
+   },
+   "pred_distribution": {
+    "uncertain": 18,
+    "relevant": 83,
+    "irrelevant": 23
+   },
+   "predicted_neutral_share": 0.0
+  },
+  "relevance_binary": {
+   "n": 124,
+   "accuracy": 0.8387096774193549,
+   "macro_f1": 0.8286819563415307,
+   "per_class": {
+    "not_relevant": {
+     "precision": 0.9024390243902439,
+     "recall": 0.6981132075471698,
+     "f1": 0.7872340425531914,
+     "support": 53
+    },
+    "relevant": {
+     "precision": 0.8072289156626506,
+     "recall": 0.9436619718309859,
+     "f1": 0.8701298701298701,
+     "support": 71
+    }
+   },
+   "confusion_matrix": {
+    "not_relevant": {
+     "not_relevant": 37,
+     "relevant": 16
+    },
+    "relevant": {
+     "not_relevant": 4,
+     "relevant": 67
+    }
+   },
+   "gold_distribution": {
+    "not_relevant": 53,
+    "relevant": 71
+   },
+   "pred_distribution": {
+    "not_relevant": 41,
+    "relevant": 83
+   },
+   "predicted_neutral_share": 0.0
+  },
+  "article_type": {
+   "n": 124,
+   "accuracy": 0.5161290322580645,
+   "macro_f1": 0.4282911825017088,
+   "per_class": {
+    "banking_monetary_policy": {
+     "precision": 0.7272727272727273,
+     "recall": 0.7272727272727273,
+     "f1": 0.7272727272727273,
+     "support": 11
+    },
+    "company_specific": {
+     "precision": 0.5714285714285714,
+     "recall": 0.5,
+     "f1": 0.5333333333333333,
+     "support": 16
+    },
+    "corporate_announcement": {
+     "precision": 0.5,
+     "recall": 0.2,
+     "f1": 0.28571428571428575,
+     "support": 15
+    },
+    "earnings_financial_results": {
+     "precision": 0.2857142857142857,
+     "recall": 0.6666666666666666,
+     "f1": 0.4,
+     "support": 3
+    },
+    "industry_sector": {
+     "precision": 0.3333333333333333,
+     "recall": 0.14285714285714285,
+     "f1": 0.2,
+     "support": 7
+    },
+    "irrelevant_general": {
+     "precision": 0.5652173913043478,
+     "recall": 0.8666666666666667,
+     "f1": 0.6842105263157895,
+     "support": 15
+    },
+    "macroeconomic": {
+     "precision": 0.75,
+     "recall": 0.375,
+     "f1": 0.5,
+     "support": 24
+    },
+    "other_financial": {
+     "precision": 0.0,
+     "recall": null,
+     "f1": null,
+     "support": 0
+    },
+    "regulatory_government": {
+     "precision": 0.20833333333333334,
+     "recall": 0.45454545454545453,
+     "f1": 0.28571428571428575,
+     "support": 11
+    },
+    "stock_market_trading": {
+     "precision": 0.6521739130434783,
+     "recall": 0.6818181818181818,
+     "f1": 0.6666666666666666,
+     "support": 22
+    }
+   },
+   "confusion_matrix": {
+    "banking_monetary_policy": {
+     "banking_monetary_policy": 8,
+     "company_specific": 0,
+     "corporate_announcement": 0,
+     "earnings_financial_results": 0,
+     "industry_sector": 0,
+     "irrelevant_general": 0,
+     "macroeconomic": 2,
+     "other_financial": 0,
+     "regulatory_government": 1,
+     "stock_market_trading": 0
+    },
+    "company_specific": {
+     "banking_monetary_policy": 1,
+     "company_specific": 8,
+     "corporate_announcement": 2,
+     "earnings_financial_results": 0,
+     "industry_sector": 2,
+     "irrelevant_general": 2,
+     "macroeconomic": 0,
+     "other_financial": 1,
+     "regulatory_government": 0,
+     "stock_market_trading": 0
+    },
+    "corporate_announcement": {
+     "banking_monetary_policy": 0,
+     "company_specific": 4,
+     "corporate_announcement": 3,
+     "earnings_financial_results": 1,
+     "industry_sector": 0,
+     "irrelevant_general": 1,
+     "macroeconomic": 0,
+     "other_financial": 0,
+     "regulatory_government": 2,
+     "stock_market_trading": 4
+    },
+    "earnings_financial_results": {
+     "banking_monetary_policy": 0,
+     "company_specific": 0,
+     "corporate_announcement": 0,
+     "earnings_financial_results": 2,
+     "industry_sector": 0,
+     "irrelevant_general": 0,
+     "macroeconomic": 0,
+     "other_financial": 0,
+     "regulatory_government": 0,
+     "stock_market_trading": 1
+    },
+    "industry_sector": {
+     "banking_monetary_policy": 1,
+     "company_specific": 0,
+     "corporate_announcement": 0,
+     "earnings_financial_results": 0,
+     "industry_sector": 1,
+     "irrelevant_general": 0,
+     "macroeconomic": 0,
+     "other_financial": 0,
+     "regulatory_government": 5,
+     "stock_market_trading": 0
+    },
+    "irrelevant_general": {
+     "banking_monetary_policy": 0,
+     "company_specific": 0,
+     "corporate_announcement": 0,
+     "earnings_financial_results": 0,
+     "industry_sector": 0,
+     "irrelevant_general": 13,
+     "macroeconomic": 0,
+     "other_financial": 0,
+     "regulatory_government": 2,
+     "stock_market_trading": 0
+    },
+    "macroeconomic": {
+     "banking_monetary_policy": 1,
+     "company_specific": 1,
+     "corporate_announcement": 0,
+     "earnings_financial_results": 0,
+     "industry_sector": 0,
+     "irrelevant_general": 5,
+     "macroeconomic": 9,
+     "other_financial": 0,
+     "regulatory_government": 8,
+     "stock_market_trading": 0
+    },
+    "other_financial": {
+     "banking_monetary_policy": 0,
+     "company_specific": 0,
+     "corporate_announcement": 0,
+     "earnings_financial_results": 0,
+     "industry_sector": 0,
+     "irrelevant_general": 0,
+     "macroeconomic": 0,
+     "other_financial": 0,
+     "regulatory_government": 0,
+     "stock_market_trading": 0
+    },
+    "regulatory_government": {
+     "banking_monetary_policy": 0,
+     "company_specific": 1,
+     "corporate_announcement": 0,
+     "earnings_financial_results": 0,
+     "industry_sector": 0,
+     "irrelevant_general": 2,
+     "macroeconomic": 0,
+     "other_financial": 0,
+     "regulatory_government": 5,
+     "stock_market_trading": 3
+    },
+    "stock_market_trading": {
+     "banking_monetary_policy": 0,
+     "company_specific": 0,
+     "corporate_announcement": 1,
+     "earnings_financial_results": 4,
+     "industry_sector": 0,
+     "irrelevant_general": 0,
+     "macroeconomic": 1,
+     "other_financial": 0,
+     "regulatory_government": 1,
+     "stock_market_trading": 15
+    }
+   },
+   "gold_distribution": {
+    "macroeconomic": 24,
+    "banking_monetary_policy": 11,
+    "stock_market_trading": 22,
+    "company_specific": 16,
+    "regulatory_government": 11,
+    "irrelevant_general": 15,
+    "corporate_announcement": 15,
+    "industry_sector": 7,
+    "earnings_financial_results": 3
+   },
+   "pred_distribution": {
+    "regulatory_government": 24,
+    "banking_monetary_policy": 11,
+    "macroeconomic": 12,
+    "company_specific": 14,
+    "earnings_financial_results": 7,
+    "stock_market_trading": 23,
+    "irrelevant_general": 23,
+    "corporate_announcement": 6,
+    "industry_sector": 3,
+    "other_financial": 1
+   },
+   "predicted_neutral_share": 0.0
+  }
+ },
+ "classifier_current_tagger": {
+  "company": [
+   {
+    "label": "ALL",
+    "tp": 21,
+    "fp": 14,
+    "fn": 5,
+    "precision": 0.6,
+    "recall": 0.808,
+    "f1": 0.689
+   },
+   {
+    "label": "ACI",
+    "tp": 3,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   {
+    "label": "BRACBANK",
+    "tp": 6,
+    "fp": 3,
+    "fn": 0,
+    "precision": 0.667,
+    "recall": 1.0,
+    "f1": 0.8
+   },
+   {
+    "label": "BSRMSTEEL",
+    "tp": 0,
+    "fp": 3,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": "",
+    "f1": ""
+   },
+   {
+    "label": "CITYBANK",
+    "tp": 2,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.667,
+    "recall": 0.667,
+    "f1": 0.667
+   },
+   {
+    "label": "PADMAOIL",
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": "",
+    "recall": 0.0,
+    "f1": ""
+   },
+   {
+    "label": "PRIMEBANK",
+    "tp": 0,
+    "fp": 3,
+    "fn": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   {
+    "label": "RENATA",
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   {
+    "label": "SQURPHARMA",
+    "tp": 5,
+    "fp": 4,
+    "fn": 2,
+    "precision": 0.556,
+    "recall": 0.714,
+    "f1": 0.625
+   },
+   {
+    "label": "TITASGAS",
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  ],
+  "sector": [
+   {
+    "label": "ALL",
+    "tp": 46,
+    "fp": 25,
+    "fn": 19,
+    "precision": 0.648,
+    "recall": 0.708,
+    "f1": 0.676
+   },
+   {
+    "label": "Banking",
+    "tp": 22,
+    "fp": 13,
+    "fn": 4,
+    "precision": 0.629,
+    "recall": 0.846,
+    "f1": 0.721
+   },
+   {
+    "label": "Pharmaceuticals",
+    "tp": 10,
+    "fp": 4,
+    "fn": 3,
+    "precision": 0.714,
+    "recall": 0.769,
+    "f1": 0.741
+   },
+   {
+    "label": "Fuel & Power",
+    "tp": 12,
+    "fp": 5,
+    "fn": 5,
+    "precision": 0.706,
+    "recall": 0.706,
+    "f1": 0.706
+   },
+   {
+    "label": "Engineering",
+    "tp": 2,
+    "fp": 3,
+    "fn": 7,
+    "precision": 0.4,
+    "recall": 0.222,
+    "f1": 0.286
+   }
+  ],
+  "market_wide": {
+   "n": 124,
+   "accuracy": 0.8951612903225806,
+   "macro_f1": 0.8481394253414979,
+   "per_class": {
+    "no": {
+     "precision": 0.989010989010989,
+     "recall": 0.8823529411764706,
+     "f1": 0.9326424870466321,
+     "support": 102
+    },
+    "yes": {
+     "precision": 0.6363636363636364,
+     "recall": 0.9545454545454546,
+     "f1": 0.7636363636363637,
+     "support": 22
+    }
+   },
+   "confusion_matrix": {
+    "no": {
+     "no": 90,
+     "yes": 12
+    },
+    "yes": {
+     "no": 1,
+     "yes": 21
+    }
+   },
+   "gold_distribution": {
+    "no": 102,
+    "yes": 22
+   },
+   "pred_distribution": {
+    "no": 91,
+    "yes": 33
+   },
+   "predicted_neutral_share": 0.0
+  },
+  "relevance": {
+   "n": 124,
+   "accuracy": 0.7580645161290323,
+   "macro_f1": 0.6847801321485533,
+   "per_class": {
+    "irrelevant": {
+     "precision": 0.5652173913043478,
+     "recall": 0.8666666666666667,
+     "f1": 0.6842105263157895,
+     "support": 15
+    },
+    "relevant": {
+     "precision": 0.8072289156626506,
+     "recall": 0.9436619718309859,
+     "f1": 0.8701298701298701,
+     "support": 71
+    },
+    "uncertain": {
+     "precision": 0.7777777777777778,
+     "recall": 0.3684210526315789,
+     "f1": 0.5,
+     "support": 38
+    }
+   },
+   "confusion_matrix": {
+    "irrelevant": {
+     "irrelevant": 13,
+     "relevant": 1,
+     "uncertain": 1
+    },
+    "relevant": {
+     "irrelevant": 1,
+     "relevant": 67,
+     "uncertain": 3
+    },
+    "uncertain": {
+     "irrelevant": 9,
+     "relevant": 15,
+     "uncertain": 14
+    }
+   },
+   "gold_distribution": {
+    "uncertain": 38,
+    "relevant": 71,
+    "irrelevant": 15
+   },
+   "pred_distribution": {
+    "uncertain": 18,
+    "relevant": 83,
+    "irrelevant": 23
+   },
+   "predicted_neutral_share": 0.0
+  },
+  "relevance_binary": {
+   "n": 124,
+   "accuracy": 0.8387096774193549,
+   "macro_f1": 0.8286819563415307,
+   "per_class": {
+    "not_relevant": {
+     "precision": 0.9024390243902439,
+     "recall": 0.6981132075471698,
+     "f1": 0.7872340425531914,
+     "support": 53
+    },
+    "relevant": {
+     "precision": 0.8072289156626506,
+     "recall": 0.9436619718309859,
+     "f1": 0.8701298701298701,
+     "support": 71
+    }
+   },
+   "confusion_matrix": {
+    "not_relevant": {
+     "not_relevant": 37,
+     "relevant": 16
+    },
+    "relevant": {
+     "not_relevant": 4,
+     "relevant": 67
+    }
+   },
+   "gold_distribution": {
+    "not_relevant": 53,
+    "relevant": 71
+   },
+   "pred_distribution": {
+    "not_relevant": 41,
+    "relevant": 83
+   },
+   "predicted_neutral_share": 0.0
+  },
+  "article_type": {
+   "n": 124,
+   "accuracy": 0.5161290322580645,
+   "macro_f1": 0.4282911825017088,
+   "per_class": {
+    "banking_monetary_policy": {
+     "precision": 0.7272727272727273,
+     "recall": 0.7272727272727273,
+     "f1": 0.7272727272727273,
+     "support": 11
+    },
+    "company_specific": {
+     "precision": 0.5714285714285714,
+     "recall": 0.5,
+     "f1": 0.5333333333333333,
+     "support": 16
+    },
+    "corporate_announcement": {
+     "precision": 0.5,
+     "recall": 0.2,
+     "f1": 0.28571428571428575,
+     "support": 15
+    },
+    "earnings_financial_results": {
+     "precision": 0.2857142857142857,
+     "recall": 0.6666666666666666,
+     "f1": 0.4,
+     "support": 3
+    },
+    "industry_sector": {
+     "precision": 0.3333333333333333,
+     "recall": 0.14285714285714285,
+     "f1": 0.2,
+     "support": 7
+    },
+    "irrelevant_general": {
+     "precision": 0.5652173913043478,
+     "recall": 0.8666666666666667,
+     "f1": 0.6842105263157895,
+     "support": 15
+    },
+    "macroeconomic": {
+     "precision": 0.75,
+     "recall": 0.375,
+     "f1": 0.5,
+     "support": 24
+    },
+    "other_financial": {
+     "precision": 0.0,
+     "recall": null,
+     "f1": null,
+     "support": 0
+    },
+    "regulatory_government": {
+     "precision": 0.20833333333333334,
+     "recall": 0.45454545454545453,
+     "f1": 0.28571428571428575,
+     "support": 11
+    },
+    "stock_market_trading": {
+     "precision": 0.6521739130434783,
+     "recall": 0.6818181818181818,
+     "f1": 0.6666666666666666,
+     "support": 22
+    }
+   },
+   "confusion_matrix": {
+    "banking_monetary_policy": {
+     "banking_monetary_policy": 8,
+     "company_specific": 0,
+     "corporate_announcement": 0,
+     "earnings_financial_results": 0,
+     "industry_sector": 0,
+     "irrelevant_general": 0,
+     "macroeconomic": 2,
+     "other_financial": 0,
+     "regulatory_government": 1,
+     "stock_market_trading": 0
+    },
+    "company_specific": {
+     "banking_monetary_policy": 1,
+     "company_specific": 8,
+     "corporate_announcement": 2,
+     "earnings_financial_results": 0,
+     "industry_sector": 2,
+     "irrelevant_general": 2,
+     "macroeconomic": 0,
+     "other_financial": 1,
+     "regulatory_government": 0,
+     "stock_market_trading": 0
+    },
+    "corporate_announcement": {
+     "banking_monetary_policy": 0,
+     "company_specific": 4,
+     "corporate_announcement": 3,
+     "earnings_financial_results": 1,
+     "industry_sector": 0,
+     "irrelevant_general": 1,
+     "macroeconomic": 0,
+     "other_financial": 0,
+     "regulatory_government": 2,
+     "stock_market_trading": 4
+    },
+    "earnings_financial_results": {
+     "banking_monetary_policy": 0,
+     "company_specific": 0,
+     "corporate_announcement": 0,
+     "earnings_financial_results": 2,
+     "industry_sector": 0,
+     "irrelevant_general": 0,
+     "macroeconomic": 0,
+     "other_financial": 0,
+     "regulatory_government": 0,
+     "stock_market_trading": 1
+    },
+    "industry_sector": {
+     "banking_monetary_policy": 1,
+     "company_specific": 0,
+     "corporate_announcement": 0,
+     "earnings_financial_results": 0,
+     "industry_sector": 1,
+     "irrelevant_general": 0,
+     "macroeconomic": 0,
+     "other_financial": 0,
+     "regulatory_government": 5,
+     "stock_market_trading": 0
+    },
+    "irrelevant_general": {
+     "banking_monetary_policy": 0,
+     "company_specific": 0,
+     "corporate_announcement": 0,
+     "earnings_financial_results": 0,
+     "industry_sector": 0,
+     "irrelevant_general": 13,
+     "macroeconomic": 0,
+     "other_financial": 0,
+     "regulatory_government": 2,
+     "stock_market_trading": 0
+    },
+    "macroeconomic": {
+     "banking_monetary_policy": 1,
+     "company_specific": 1,
+     "corporate_announcement": 0,
+     "earnings_financial_results": 0,
+     "industry_sector": 0,
+     "irrelevant_general": 5,
+     "macroeconomic": 9,
+     "other_financial": 0,
+     "regulatory_government": 8,
+     "stock_market_trading": 0
+    },
+    "other_financial": {
+     "banking_monetary_policy": 0,
+     "company_specific": 0,
+     "corporate_announcement": 0,
+     "earnings_financial_results": 0,
+     "industry_sector": 0,
+     "irrelevant_general": 0,
+     "macroeconomic": 0,
+     "other_financial": 0,
+     "regulatory_government": 0,
+     "stock_market_trading": 0
+    },
+    "regulatory_government": {
+     "banking_monetary_policy": 0,
+     "company_specific": 1,
+     "corporate_announcement": 0,
+     "earnings_financial_results": 0,
+     "industry_sector": 0,
+     "irrelevant_general": 2,
+     "macroeconomic": 0,
+     "other_financial": 0,
+     "regulatory_government": 5,
+     "stock_market_trading": 3
+    },
+    "stock_market_trading": {
+     "banking_monetary_policy": 0,
+     "company_specific": 0,
+     "corporate_announcement": 1,
+     "earnings_financial_results": 4,
+     "industry_sector": 0,
+     "irrelevant_general": 0,
+     "macroeconomic": 1,
+     "other_financial": 0,
+     "regulatory_government": 1,
+     "stock_market_trading": 15
+    }
+   },
+   "gold_distribution": {
+    "macroeconomic": 24,
+    "banking_monetary_policy": 11,
+    "stock_market_trading": 22,
+    "company_specific": 16,
+    "regulatory_government": 11,
+    "irrelevant_general": 15,
+    "corporate_announcement": 15,
+    "industry_sector": 7,
+    "earnings_financial_results": 3
+   },
+   "pred_distribution": {
+    "regulatory_government": 24,
+    "banking_monetary_policy": 11,
+    "macroeconomic": 12,
+    "company_specific": 14,
+    "earnings_financial_results": 7,
+    "stock_market_trading": 23,
+    "irrelevant_general": 23,
+    "corporate_announcement": 6,
+    "industry_sector": 3,
+    "other_financial": 1
+   },
+   "predicted_neutral_share": 0.0
+  }
+ },
+ "final_distributions": {
+  "relevance": {
+   "relevant": 71,
+   "uncertain": 38,
+   "irrelevant": 15
+  },
+  "article_type": {
+   "macroeconomic": 24,
+   "stock_market_trading": 22,
+   "company_specific": 16,
+   "irrelevant_general": 15,
+   "corporate_announcement": 15,
+   "banking_monetary_policy": 11,
+   "regulatory_government": 11,
+   "industry_sector": 7,
+   "earnings_financial_results": 3
+  },
+  "sentiment": {
+   "neutral": 46,
+   "positive": 41,
+   "negative": 36,
+   "mixed": 1
+  },
+  "market_wide": {
+   "no": 102,
+   "yes": 22
+  }
+ },
+ "sentiment": {
+  "lm": {
+   "n": 124,
+   "accuracy": 0.5080645161290323,
+   "macro_f1": 0.48801028608164576,
+   "per_class": {
+    "positive": {
+     "precision": 0.6,
+     "recall": 0.2926829268292683,
+     "f1": 0.39344262295081966,
+     "support": 41
+    },
+    "negative": {
+     "precision": 0.5,
+     "recall": 0.9166666666666666,
+     "f1": 0.6470588235294118,
+     "support": 36
+    },
+    "neutral": {
+     "precision": 0.47368421052631576,
+     "recall": 0.3829787234042553,
+     "f1": 0.4235294117647058,
+     "support": 47
+    }
+   },
+   "confusion_matrix": {
+    "positive": {
+     "positive": 12,
+     "negative": 12,
+     "neutral": 17
+    },
+    "negative": {
+     "positive": 0,
+     "negative": 33,
+     "neutral": 3
+    },
+    "neutral": {
+     "positive": 8,
+     "negative": 21,
+     "neutral": 18
+    }
+   },
+   "gold_distribution": {
+    "neutral": 47,
+    "negative": 36,
+    "positive": 41
+   },
+   "pred_distribution": {
+    "negative": 66,
+    "positive": 20,
+    "neutral": 38
+   },
+   "predicted_neutral_share": 0.3064516129032258
+  },
+  "lm_relevant_only": {
+   "n": 71,
+   "accuracy": 0.5352112676056338,
+   "macro_f1": 0.5069055617767824,
+   "per_class": {
+    "positive": {
+     "precision": 0.6666666666666666,
+     "recall": 0.20689655172413793,
+     "f1": 0.31578947368421056,
+     "support": 29
+    },
+    "negative": {
+     "precision": 0.6,
+     "recall": 0.9545454545454546,
+     "f1": 0.7368421052631579,
+     "support": 22
+    },
+    "neutral": {
+     "precision": 0.4074074074074074,
+     "recall": 0.55,
+     "f1": 0.46808510638297873,
+     "support": 20
+    }
+   },
+   "confusion_matrix": {
+    "positive": {
+     "positive": 6,
+     "negative": 8,
+     "neutral": 15
+    },
+    "negative": {
+     "positive": 0,
+     "negative": 21,
+     "neutral": 1
+    },
+    "neutral": {
+     "positive": 3,
+     "negative": 6,
+     "neutral": 11
+    }
+   },
+   "gold_distribution": {
+    "neutral": 20,
+    "positive": 29,
+    "negative": 22
+   },
+   "pred_distribution": {
+    "positive": 9,
+    "negative": 35,
+    "neutral": 27
+   },
+   "predicted_neutral_share": 0.38028169014084506
+  },
+  "finbert": {
+   "n": 124,
+   "accuracy": 0.5725806451612904,
+   "macro_f1": 0.5636048842719155,
+   "per_class": {
+    "positive": {
+     "precision": 0.6296296296296297,
+     "recall": 0.4146341463414634,
+     "f1": 0.5,
+     "support": 41
+    },
+    "negative": {
+     "precision": 0.6923076923076923,
+     "recall": 0.5,
+     "f1": 0.5806451612903226,
+     "support": 36
+    },
+    "neutral": {
+     "precision": 0.5070422535211268,
+     "recall": 0.7659574468085106,
+     "f1": 0.6101694915254238,
+     "support": 47
+    }
+   },
+   "confusion_matrix": {
+    "positive": {
+     "positive": 17,
+     "negative": 2,
+     "neutral": 22
+    },
+    "negative": {
+     "positive": 5,
+     "negative": 18,
+     "neutral": 13
+    },
+    "neutral": {
+     "positive": 5,
+     "negative": 6,
+     "neutral": 36
+    }
+   },
+   "gold_distribution": {
+    "neutral": 47,
+    "negative": 36,
+    "positive": 41
+   },
+   "pred_distribution": {
+    "neutral": 71,
+    "negative": 26,
+    "positive": 27
+   },
+   "predicted_neutral_share": 0.5725806451612904
+  },
+  "finbert_relevant_only": {
+   "n": 71,
+   "accuracy": 0.5633802816901409,
+   "macro_f1": 0.5672738312082575,
+   "per_class": {
+    "positive": {
+     "precision": 0.75,
+     "recall": 0.41379310344827586,
+     "f1": 0.5333333333333333,
+     "support": 29
+    },
+    "negative": {
+     "precision": 0.7857142857142857,
+     "recall": 0.5,
+     "f1": 0.6111111111111112,
+     "support": 22
+    },
+    "neutral": {
+     "precision": 0.4146341463414634,
+     "recall": 0.85,
+     "f1": 0.5573770491803278,
+     "support": 20
+    }
+   },
+   "confusion_matrix": {
+    "positive": {
+     "positive": 12,
+     "negative": 1,
+     "neutral": 16
+    },
+    "negative": {
+     "positive": 3,
+     "negative": 11,
+     "neutral": 8
+    },
+    "neutral": {
+     "positive": 1,
+     "negative": 2,
+     "neutral": 17
+    }
+   },
+   "gold_distribution": {
+    "neutral": 20,
+    "positive": 29,
+    "negative": 22
+   },
+   "pred_distribution": {
+    "neutral": 41,
+    "positive": 16,
+    "negative": 14
+   },
+   "predicted_neutral_share": 0.5774647887323944
+  },
+  "majority_baseline": {
+   "n": 124,
+   "accuracy": 0.3790322580645161,
+   "macro_f1": 0.18323586744639378,
+   "per_class": {
+    "positive": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": null,
+     "support": 41
+    },
+    "negative": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": null,
+     "support": 36
+    },
+    "neutral": {
+     "precision": 0.3790322580645161,
+     "recall": 1.0,
+     "f1": 0.5497076023391814,
+     "support": 47
+    }
+   },
+   "confusion_matrix": {
+    "positive": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 41
+    },
+    "negative": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 36
+    },
+    "neutral": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 47
+    }
+   },
+   "gold_distribution": {
+    "neutral": 47,
+    "negative": 36,
+    "positive": 41
+   },
+   "pred_distribution": {
+    "neutral": 124
+   },
+   "predicted_neutral_share": 1.0
+  }
+ }
+}

@@ -1,0 +1,5 @@
+﻿host_key,canonical_article_urls,duplicate_url_rate,fetch_failed,fetched_ok,first_year,last_year,page_publication_dates_available,unique_article_keys,unknown_year,url_families,with_fe_listing_date,with_legacy_path_date,with_url_epoch
+legacy,11761,0.078,0,22,2007,2013,17,10842,784,legacy_php_article:4043; legacy_ref_article:3415; legacy_article:3400; legacy_ref_print:617; legacy_php_print:281; legacy_old_query:4; legacy_numeric_uncertain:1,0,10977,0
+online,4,0.0,0,4,2026,2026,4,4,0,online_article:4,0,0,0
+today,72627,0.162,0,232,2008,2026,120,60843,1291,today_section_article:57667; today_print:11495; today_public_section:2372; today_public_print:580; today_special_issue:499; today_deep_path:14,4709,0,69953
+CDX_QUERY:thefinancialexpress-bd.com,,,,,,,,,,batches_done=18; rows=57231,,,

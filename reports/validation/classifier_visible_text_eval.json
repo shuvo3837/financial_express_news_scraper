@@ -1,0 +1,74 @@
+{
+ "development": {
+  "company": {
+   "label": "ALL",
+   "tp": 20,
+   "fp": 0,
+   "fn": 11,
+   "precision": 1.0,
+   "recall": 0.645,
+   "f1": 0.784
+  },
+  "sector": {
+   "label": "ALL",
+   "tp": 40,
+   "fp": 2,
+   "fn": 18,
+   "precision": 0.952,
+   "recall": 0.69,
+   "f1": 0.8
+  },
+  "market_wide": {
+   "accuracy": 0.854,
+   "macro_f1": 0.782
+  },
+  "relevance": {
+   "accuracy": 0.602,
+   "macro_f1": 0.544
+  },
+  "relevance_binary": {
+   "accuracy": 0.854,
+   "macro_f1": 0.853
+  },
+  "article_type": {
+   "accuracy": 0.433,
+   "macro_f1": 0.285
+  }
+ },
+ "holdout": {
+  "company": {
+   "label": "ALL",
+   "tp": 21,
+   "fp": 2,
+   "fn": 5,
+   "precision": 0.913,
+   "recall": 0.808,
+   "f1": 0.857
+  },
+  "sector": {
+   "label": "ALL",
+   "tp": 45,
+   "fp": 7,
+   "fn": 20,
+   "precision": 0.865,
+   "recall": 0.692,
+   "f1": 0.769
+  },
+  "market_wide": {
+   "accuracy": 0.911,
+   "macro_f1": 0.868
+  },
+  "relevance": {
+   "accuracy": 0.758,
+   "macro_f1": 0.693
+  },
+  "relevance_binary": {
+   "accuracy": 0.847,
+   "macro_f1": 0.841
+  },
+  "article_type": {
+   "accuracy": 0.5,
+   "macro_f1": 0.391
+  }
+ }
+}

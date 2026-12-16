@@ -1,0 +1,23 @@
+field,n,exact_agreement,cohen_kappa,note
+company_tags,171,1.0,1.0,kappa over the exact tag set
+company_tags:ACI,171,1.0,1.0,binary per label
+company_tags:AFTABAUTO,171,1.0,1.0,binary per label
+company_tags:BDWELDING,171,1.0,1.0,binary per label
+company_tags:BRACBANK,171,1.0,1.0,binary per label
+company_tags:BSRMSTEEL,171,1.0,1.0,binary per label
+company_tags:CITYBANK,171,1.0,1.0,binary per label
+company_tags:PADMAOIL,171,1.0,1.0,binary per label
+company_tags:PRIMEBANK,171,1.0,1.0,binary per label
+company_tags:RENATA,171,1.0,1.0,binary per label
+company_tags:SQURPHARMA,171,1.0,1.0,binary per label
+company_tags:TITASGAS,171,1.0,1.0,binary per label
+sector_tags,171,0.982,0.965,kappa over the exact tag set
+sector_tags:Banking,171,0.994,0.975,binary per label
+sector_tags:Pharmaceuticals,171,1.0,1.0,binary per label
+sector_tags:Fuel & Power,171,0.994,0.966,binary per label
+sector_tags:Engineering,171,0.994,0.92,binary per label
+market_wide,171,1.0,1.0,
+relevance,171,0.883,0.812,
+article_type,171,0.848,0.823,
+sentiment_4class,171,0.865,0.806,
+sentiment_3class,171,0.912,0.863,mixed->neutral

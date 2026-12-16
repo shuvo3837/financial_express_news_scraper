@@ -1,0 +1,271 @@
+{
+  "_comment": "Context groups used by context-required aliases in company_aliases.json, plus the documented audit of the ambiguous terms named in the research plan (Section 5.3). Terms are matched case-insensitively with word boundaries unless listed under *_cs.",
+  "_version": "universe12-2.1",
+  "context_groups": {
+    "market": [
+      "DSE",
+      "CSE",
+      "DSEX",
+      "DS30",
+      "BSEC",
+      "stock",
+      "stocks",
+      "share",
+      "shares",
+      "share price",
+      "shareholders",
+      "dividend",
+      "IPO",
+      "listed",
+      "bourse",
+      "turnover",
+      "price",
+      "prices",
+      "investors",
+      "EPS",
+      "earnings per share",
+      "trading",
+      "securities",
+      "market capitalisation",
+      "market capitalization",
+      "record date",
+      "AGM",
+      "block trade",
+      "gainers",
+      "losers",
+      "traded",
+      "sponsors",
+      "stake"
+    ],
+    "business": [
+      "company",
+      "companies",
+      "firm",
+      "Limited",
+      "Ltd",
+      "PLC",
+      "profit",
+      "profits",
+      "revenue",
+      "sales",
+      "earnings",
+      "dividend",
+      "shares",
+      "investment",
+      "factory",
+      "plant",
+      "chairman",
+      "managing director",
+      "CEO",
+      "board",
+      "subsidiary",
+      "listed",
+      "operations",
+      "production",
+      "export",
+      "exports",
+      "contract",
+      "agreement",
+      "deal",
+      "loan",
+      "loans",
+      "bank",
+      "banking",
+      "branch",
+      "branches",
+      "deposit",
+      "deposits",
+      "customers",
+      "MoU",
+      "launch",
+      "launched",
+      "brand",
+      "products",
+      "income",
+      "Tk"
+    ],
+    "telecom": [
+      "telecom",
+      "telecommunication",
+      "telecommunications",
+      "operator",
+      "operators",
+      "mobile",
+      "subscriber",
+      "subscribers",
+      "network",
+      "4G",
+      "5G",
+      "spectrum",
+      "BTRC",
+      "SIM",
+      "internet",
+      "data",
+      "tower",
+      "towers",
+      "Axiata",
+      "Airtel",
+      "Teletalk",
+      "Banglalink",
+      "Grameenphone",
+      "call",
+      "calls",
+      "connectivity",
+      "digital"
+    ],
+    "pharma": [
+      "pharmaceutical",
+      "pharmaceuticals",
+      "pharma",
+      "medicine",
+      "medicines",
+      "drug",
+      "drugs",
+      "drugmaker",
+      "drug maker",
+      "generic",
+      "API",
+      "healthcare",
+      "FDA",
+      "MHRA",
+      "vaccine",
+      "vaccines",
+      "formulation",
+      "formulations",
+      "oncology",
+      "animal health"
+    ],
+    "gas_utility": [
+      "distribution",
+      "transmission",
+      "connection",
+      "connections",
+      "disconnect",
+      "disconnected",
+      "disconnection",
+      "customer",
+      "customers",
+      "bill",
+      "bills",
+      "tariff",
+      "Petrobangla",
+      "meter",
+      "meters",
+      "illegal connections"
+    ]
+  },
+  "composite_groups": {
+    "business_or_market": [
+      "business",
+      "market"
+    ],
+    "telecom_or_market": [
+      "telecom",
+      "market"
+    ],
+    "pharma_or_market": [
+      "pharma",
+      "market",
+      "business"
+    ]
+  },
+  "ambiguity_audit": [
+    {
+      "term": "GP",
+      "risk": "Two-letter token: Grand Prix, MotoGP, general practitioner, GPH Ispat prefix.",
+      "rule": "Upper-case token only, word-bounded, requires telecom or stock-market context within the window; GPH/Grand Prix/MotoGP vetoed.",
+      "status": "context_required",
+      "status_universe12": "excluded_company: not tagged in the 12-stock universe; unambiguous mentions are recorded as non_panel_entities only"
+    },
+    {
+      "term": "Robi",
+      "risk": "Rabi crop season ('Robi crops'), personal name.",
+      "rule": "Robi Axiata matches directly; bare Robi/ROBI needs telecom or market context; crop/season vetoed.",
+      "status": "context_required",
+      "status_universe12": "excluded_company: not tagged in the 12-stock universe; unambiguous mentions are recorded as non_panel_entities only"
+    },
+    {
+      "term": "Square",
+      "risk": "Square Group, Square Hospitals, Square Textiles (SQUARETEXT), square feet, Times Square.",
+      "rule": "Only 'Square Pharmaceuticals' / 'Square Pharma' / SQURPHARMA match. Other Square entities are masked as non-panel and flagged.",
+      "status": "never_bare"
+    },
+    {
+      "term": "ACI",
+      "risk": "ACI Formulations (ACIFORMULA, separately listed), Airports Council International, ACI Worldwide.",
+      "rule": "Upper-case ACI with business or market context; non-panel ACI entities masked first; subsidiaries (ACI Motors, ACI Logistics) tagged ACI at medium confidence.",
+      "status": "context_required"
+    },
+    {
+      "term": "City Bank",
+      "risk": "Citibank N.A., foreign 'city bank' phrases.",
+      "rule": "'The City Bank' direct; 'City Bank' needs business/market context; Citibank masked.",
+      "status": "context_required"
+    },
+    {
+      "term": "Prime Bank",
+      "risk": "Prime Bank Cricket Club in sports reports ('Prime Bank clinch title').",
+      "rule": "Club patterns masked; sports verbs immediately after the name veto the match; sports sections are not financially relevant.",
+      "status": "veto_rules"
+    },
+    {
+      "term": "Summit",
+      "risk": "Ordinary word 'summit'; Summit Group, Summit Power International (parent), Summit Alliance Port, Summit Communications, Summit LNG.",
+      "rule": "Only 'Summit Power' (not followed by International) or SUMITPOWER. Other Summit entities masked and flagged for review.",
+      "status": "never_bare",
+      "status_universe12": "excluded_company: not tagged in the 12-stock universe; unambiguous mentions are recorded as non_panel_entities only"
+    },
+    {
+      "term": "BSRM",
+      "risk": "BSRM Ltd (BSRMLTD) and BSRM Steels (BSRMSTEEL) are two separately listed companies; BSRM Group.",
+      "rule": "Only 'BSRM Steel(s)' or BSRMSTEEL tag BSRMSTEEL. Bare BSRM / BSRM Ltd / Bangladesh Steel Re-Rolling Mills are flagged bsrm_ambiguous and not tagged.",
+      "status": "never_bare"
+    },
+    {
+      "term": "Beximco",
+      "risk": "Beximco Ltd (BEXIMCO, diversified) vs Beximco Pharmaceuticals (BXPHARMA, not in panel) vs Beximco Synthetics vs Beximco Group.",
+      "rule": "Legal names tag BEXIMCO; bare 'Beximco' tags BEXIMCO only with stock-market context; Beximco Pharma/BXPHARMA/Synthetics masked as non-panel; Beximco Group flagged for review.",
+      "status": "context_required",
+      "status_universe12": "excluded_company: not tagged in the 12-stock universe; unambiguous mentions are recorded as non_panel_entities only"
+    },
+    {
+      "term": "Beximco Pharmaceuticals",
+      "risk": "Not a panel stock; the plan documents the identity confusion.",
+      "rule": "Always non-panel (BXPHARMA). Never tags BEXIMCO. Its articles can still receive the Pharmaceuticals SECTOR tag through sector keywords.",
+      "status": "non_panel",
+      "status_universe12": "excluded_company: not tagged in the 12-stock universe; unambiguous mentions are recorded as non_panel_entities only"
+    },
+    {
+      "term": "Renata",
+      "risk": "Personal name, notably Renata Lok-Dessallien (UN Resident Coordinator in Bangladesh, 2012-2016).",
+      "rule": "Legal names direct; bare 'Renata' needs pharma/business/market context and is vetoed when followed by a capitalised surname.",
+      "status": "context_required"
+    },
+    {
+      "term": "EXIM Bank",
+      "risk": "China Exim Bank, India Exim Bank, US Exim, KEXIM lend to Bangladesh frequently.",
+      "rule": "Foreign Exim patterns masked; preceding/following country qualifiers veto.",
+      "status": "veto_rules",
+      "status_universe12": "excluded_company: not tagged in the 12-stock universe; unambiguous mentions are recorded as non_panel_entities only"
+    },
+    {
+      "term": "Titas",
+      "risk": "Titas gas field (BGFCL), Titas river.",
+      "rule": "'Titas Gas' direct unless followed by field; bare 'Titas' needs gas-utility context.",
+      "status": "context_required"
+    },
+    {
+      "term": "Jamuna / Padma",
+      "risk": "Rivers, Jamuna Bank, Padma Bridge, Padma Bank.",
+      "rule": "Only 'Jamuna Oil' / 'Padma Oil' / tickers match.",
+      "status": "never_bare"
+    },
+    {
+      "term": "power / gas / credit / bank / oil / steel",
+      "risk": "Generic sector words (purchasing power, tear gas, tax credit, river bank, edible oil, iron fist).",
+      "rule": "Never sufficient alone: sector tag requires a second signal (see sector_keywords.json); listed collocations are masked before counting.",
+      "status": "generic_two_signal_rule"
+    }
+  ],
+  "_gas_utility_note": "2026-12-16: generic \"gas\", \"supply\", \"pressure\", \"pipeline(s)\" removed from gas_utility: they occur in every gas-field story (e.g. Gazprom drilling at Titas field) and made bare \"Titas\" fire."
+}

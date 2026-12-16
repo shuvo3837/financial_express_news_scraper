@@ -1,0 +1,198 @@
+{
+  "_comment": "Authoritative pipeline configuration for Model 2 Steps 11-16. Dates are inclusive ISO dates. Paths are relative to the project root.",
+  "collection": {
+    "target_start_date": "2012-01-01",
+    "target_end_date": "latest",
+    "evaluation_start_date": "2016-01-01",
+    "evaluation_end_date": "2025-12-31",
+    "test_dates": [
+      "2012-03-15",
+      "2014-01-29",
+      "2016-01-16",
+      "2019-08-08",
+      "2022-11-26",
+      "2025-06-15"
+    ],
+    "priority_sections": [
+      "stock-corporate",
+      "trade-market",
+      "first-page",
+      "last-page",
+      "editorial",
+      "views-opinion",
+      "views-reviews",
+      "special-issues",
+      "detailed-dse-trading",
+      "trade-commodities",
+      "features-analysis"
+    ],
+    "always_query_sections": [
+      "trade-commodities",
+      "features-analysis"
+    ],
+    "_always_query_sections_note": "Sections whose dated listing (/<section>?date=DD-MM-YYYY) is queried on every discovered day even though the /archive page does not expose them. Added after Step 13 recall check (live listing vs CDX): these were the main uncovered non-special-issue sections."
+  },
+  "timing": {
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "market_close_local": "14:30",
+    "_market_close_note": "Plan v3: prediction time = close of day t. The plan gives no clock time; 14:30 is the DSE continuous-session end and must be confirmed by the researcher. Configurable; change here only, not in code.",
+    "date_only_primary_rule": "previous_day",
+    "date_only_sensitivity_rule": "same_day",
+    "trading_calendar_source": "C:/projects/DSE_Project/DSE_Selected_18_Stocks/selected_stocks/*.csv (Model 1 price files, read-only; only the Date column is used)",
+    "calendar_extension": {
+      "start": "2012-01-01",
+      "end": "2026-12-31",
+      "rule": "sun_thu_unverified",
+      "_note": "2026-12-16: price files cover 2012-10-01..2026-01-22 only. Outside that range Sunday-Thursday days are added and flagged feature_day_calendar_verified=False (public holidays unknown). Replace with an official DSE calendar when available."
+    }
+  },
+  "hosts": {
+    "today": {
+      "canonical_host": "today.thefinancialexpress.com.bd",
+      "aliases": [
+        "today.thefinancialexpress.com.bd",
+        "www.today.thefinancialexpress.com.bd"
+      ],
+      "role": "Print edition (daily newspaper), 2012-present. Live archive + dated section listings available.",
+      "live": true
+    },
+    "online": {
+      "canonical_host": "thefinancialexpress.com.bd",
+      "aliases": [
+        "thefinancialexpress.com.bd",
+        "www.thefinancialexpress.com.bd"
+      ],
+      "role": "Online edition (real-time news), Next.js site. JSON-LD datePublished with UTC time.",
+      "live": true
+    },
+    "legacy": {
+      "canonical_host": "www.thefinancialexpress-bd.com",
+      "aliases": [
+        "www.thefinancialexpress-bd.com",
+        "thefinancialexpress-bd.com"
+      ],
+      "role": "Legacy domain (2012-2016): /YYYY/MM/DD/<id> URLs. Live domain now redirects to the online homepage, so articles are reachable only via the Wayback Machine.",
+      "live": false
+    },
+    "legacy_print": {
+      "canonical_host": "print.thefinancialexpress-bd.com",
+      "aliases": [
+        "print.thefinancialexpress-bd.com"
+      ],
+      "role": "Legacy print subdomain (seen 2016 in CDX). Wayback only.",
+      "live": false
+    },
+    "epaper": {
+      "canonical_host": "epaper.thefinancialexpress.com.bd",
+      "aliases": [
+        "epaper.thefinancialexpress.com.bd"
+      ],
+      "role": "E-paper page images; not article text. Excluded from article inventory, recorded only.",
+      "live": true
+    }
+  },
+  "http": {
+    "user_agent_template": "Mozilla/5.0 (compatible; FE-academic-research-crawler/1.0; non-commercial academic study of DSE financial news{contact})",
+    "contact_email_env": "FE_CONTACT_EMAIL",
+    "timeout_seconds": 45,
+    "max_retries": 5,
+    "backoff_base_seconds": 4,
+    "backoff_max_seconds": 180,
+    "retry_statuses": [
+      429,
+      500,
+      502,
+      503,
+      504
+    ],
+    "live_site_delay_seconds": [
+      2.5,
+      4.0
+    ],
+    "crawl_live_delay_seconds": [
+      1.0,
+      2.0
+    ],
+    "_crawl_delay_note": "Full-scale crawl (fe_news.crawl), 2026-12-16: per-worker pause between requests on the live site. Measured server latency is ~1.4 s per article page and ~3 s per archive page, so one worker issues at most ~1 request per 2.5-4.5 s; three workers stay at or below ~1 request/second in aggregate. robots.txt (checked 2026-12-16): 'User-agent: * Allow: /', no Crawl-delay.",
+    "wayback_delay_seconds": [
+      3.0,
+      5.0
+    ],
+    "cdx_delay_seconds": [
+      5.0,
+      8.0
+    ],
+    "cdx_timeout_seconds": 240
+  },
+  "cdx": {
+    "endpoint": "https://web.archive.org/cdx/search/cdx",
+    "fields": [
+      "urlkey",
+      "timestamp",
+      "original",
+      "mimetype",
+      "statuscode",
+      "digest",
+      "length"
+    ],
+    "batch_granularity": "month",
+    "page_limit": 25000,
+    "server_side_filters": [
+      "mimetype:text/html"
+    ],
+    "_filter_rationale": "Assets (images, css, js, fonts) cannot be articles. Filtering mimetype server-side is documented in every batch-log row; status codes are NOT filtered so redirects/404s stay visible.",
+    "_targets_note": "Legacy domain uses matchType=domain so www., bare and print. subdomains are all covered. The two online hosts use matchType=host so the today. subdomain (queried separately) and epaper. are not double-counted. today. 2017-2026 is already covered by the pre-existing year-level inventory (no limit hit per its batch log); re-query it month-by-month with --hosts today.thefinancialexpress.com.bd --start 2017-01 if a fresh inventory is required.",
+    "targets": [
+      {
+        "host": "thefinancialexpress-bd.com",
+        "match_type": "domain",
+        "from": "2012-01",
+        "to": "2017-12"
+      },
+      {
+        "host": "today.thefinancialexpress.com.bd",
+        "match_type": "host",
+        "from": "2016-01",
+        "to": "2016-12"
+      },
+      {
+        "host": "thefinancialexpress.com.bd",
+        "match_type": "host",
+        "from": "2012-01",
+        "to": "latest"
+      },
+      {
+        "host": "www.thefinancialexpress.com.bd",
+        "match_type": "host",
+        "from": "2012-01",
+        "to": "latest"
+      }
+    ]
+  },
+  "paths": {
+    "registry_db": "data/interim/checkpoints/fe_registry.sqlite",
+    "raw_html": "data/raw/html",
+    "raw_cdx": "data/raw/cdx",
+    "discovered_urls": "data/raw/discovered_urls",
+    "normalized_urls": "data/interim/normalized_urls",
+    "pilot": "data/interim/pilot",
+    "processed_articles": "data/processed/articles",
+    "deduplicated": "data/processed/deduplicated",
+    "annotations": "data/annotations",
+    "logs": "data/logs",
+    "reports": "reports",
+    "legacy_cdx_inventory": "data/interim/cdx_inventory_2012_2026.csv"
+  },
+  "sentiment": {
+    "selected_method": "finbert",
+    "finbert_model": "ProsusAI/finbert",
+    "lm_threshold": 0.2,
+    "lm_min_hits": 2,
+    "_note": "Selected 2026-12-16 (DECISION_LOG D-11): FinBERT macro-F1 0.636 vs LM 0.488 vs majority baseline 0.212 on 171 articles with AI-adjudicated labels (NOT human). LM scores are kept alongside as sentiment_lm_* columns. Inference only; no fine-tuning on FE text (robots.txt ai-train=no).",
+    "finbert_scope": [
+      "relevant",
+      "uncertain"
+    ],
+    "_finbert_scope_note": "FinBERT is run only for articles whose financial_relevance is in this list (features use 'relevant' only). Irrelevant articles get the LM lexicon output only and an EMPTY sentiment_label/score (selected method not run). Reason: ~65% of collected articles are irrelevant; FinBERT costs ~1.6 s/article on CPU. Set to [\"relevant\",\"uncertain\",\"irrelevant\"] to score everything."
+  }
+}

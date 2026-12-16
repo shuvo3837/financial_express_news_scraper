@@ -1,0 +1,825 @@
+{
+  "_comment": "AUTHORITATIVE company dictionary for the 18-stock panel (DSE_Refined_Final_Plan_v3, Section 5.1). Single source of truth; loaded by src/fe_news/tagging.py and config/stock_keywords.py. Do not add companies without research-owner approval.",
+  "_version": "step11-1.1",
+  "_match_rules": {
+    "ci": "Case-insensitive; alphanumeric word boundaries on both sides; internal whitespace/hyphen flexible.",
+    "cs": "Case-sensitive exact token with alphanumeric word boundaries (used for tickers and short abbreviations)."
+  },
+  "_context_rule": "If context is non-null, at least one term from each listed context group (config/ambiguous_terms.json) must occur within +/- context_window characters of the match, or in the headline. neg_before / neg_after are regexes tested against the 60 characters immediately before / after the match; a hit vetoes the match.",
+  "context_window": 350,
+  "companies": [
+    {
+      "ticker": "EXIMBANK",
+      "name": "Export Import Bank of Bangladesh PLC",
+      "panel_sector": "Banking",
+      "analysis_sector": "Banking",
+      "in_sector_analysis": true
+    },
+    {
+      "ticker": "BRACBANK",
+      "name": "BRAC Bank PLC",
+      "panel_sector": "Banking",
+      "analysis_sector": "Banking",
+      "in_sector_analysis": true
+    },
+    {
+      "ticker": "CITYBANK",
+      "name": "The City Bank PLC",
+      "panel_sector": "Banking",
+      "analysis_sector": "Banking",
+      "in_sector_analysis": true
+    },
+    {
+      "ticker": "PRIMEBANK",
+      "name": "Prime Bank PLC",
+      "panel_sector": "Banking",
+      "analysis_sector": "Banking",
+      "in_sector_analysis": true
+    },
+    {
+      "ticker": "SQURPHARMA",
+      "name": "Square Pharmaceuticals PLC",
+      "panel_sector": "Pharmaceuticals",
+      "analysis_sector": "Pharmaceuticals",
+      "in_sector_analysis": true
+    },
+    {
+      "ticker": "BEXIMCO",
+      "name": "Bangladesh Export Import Company Ltd (Beximco Ltd)",
+      "panel_sector": "Pharmaceuticals",
+      "analysis_sector": "Diversified",
+      "in_sector_analysis": false,
+      "identity_note": "BEXIMCO is Bangladesh Export Import Company Ltd, a diversified conglomerate, NOT Beximco Pharmaceuticals (BXPHARMA). Per the project decision (no replacement), it stays in the 18-stock panel, is labelled Diversified, and is excluded from sector-level analysis. panel_sector records how the Model 1 data filed it."
+    },
+    {
+      "ticker": "RENATA",
+      "name": "Renata PLC",
+      "panel_sector": "Pharmaceuticals",
+      "analysis_sector": "Pharmaceuticals",
+      "in_sector_analysis": true
+    },
+    {
+      "ticker": "ACI",
+      "name": "Advanced Chemical Industries PLC",
+      "panel_sector": "Pharmaceuticals",
+      "analysis_sector": "Pharmaceuticals",
+      "in_sector_analysis": true
+    },
+    {
+      "ticker": "GP",
+      "name": "Grameenphone Ltd",
+      "panel_sector": "Telecommunication",
+      "analysis_sector": "Telecommunication",
+      "in_sector_analysis": true
+    },
+    {
+      "ticker": "ROBI",
+      "name": "Robi Axiata PLC",
+      "panel_sector": "Telecommunication",
+      "analysis_sector": "Telecommunication",
+      "in_sector_analysis": true
+    },
+    {
+      "ticker": "TITASGAS",
+      "name": "Titas Gas Transmission and Distribution PLC",
+      "panel_sector": "Fuel & Power",
+      "analysis_sector": "Fuel & Power",
+      "in_sector_analysis": true
+    },
+    {
+      "ticker": "SUMITPOWER",
+      "name": "Summit Power Ltd",
+      "panel_sector": "Fuel & Power",
+      "analysis_sector": "Fuel & Power",
+      "in_sector_analysis": true
+    },
+    {
+      "ticker": "JAMUNAOIL",
+      "name": "Jamuna Oil Company Ltd",
+      "panel_sector": "Fuel & Power",
+      "analysis_sector": "Fuel & Power",
+      "in_sector_analysis": true
+    },
+    {
+      "ticker": "PADMAOIL",
+      "name": "Padma Oil Company Ltd",
+      "panel_sector": "Fuel & Power",
+      "analysis_sector": "Fuel & Power",
+      "in_sector_analysis": true
+    },
+    {
+      "ticker": "BSRMSTEEL",
+      "name": "BSRM Steels Ltd",
+      "panel_sector": "Engineering",
+      "analysis_sector": "Engineering",
+      "in_sector_analysis": true
+    },
+    {
+      "ticker": "GPHISPAT",
+      "name": "GPH Ispat Ltd",
+      "panel_sector": "Engineering",
+      "analysis_sector": "Engineering",
+      "in_sector_analysis": true
+    },
+    {
+      "ticker": "AFTABAUTO",
+      "name": "Aftab Automobiles Ltd",
+      "panel_sector": "Engineering",
+      "analysis_sector": "Engineering",
+      "in_sector_analysis": true
+    },
+    {
+      "ticker": "BDWELDING",
+      "name": "Bangladesh Welding Electrodes Ltd",
+      "panel_sector": "Engineering",
+      "analysis_sector": "Engineering",
+      "in_sector_analysis": true
+    }
+  ],
+  "aliases": [
+    {
+      "ticker": "EXIMBANK",
+      "alias": "Export Import Bank of Bangladesh",
+      "alias_type": "legal_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "EXIMBANK",
+      "alias": "EXIM Bank",
+      "alias_type": "short_name",
+      "match": "ci",
+      "ambiguity": "ambiguous",
+      "context": null,
+      "confidence": "high",
+      "neg_before": "(?i)(china|chinese|india|indian|korea|korean|u\\.?s\\.?|united states|american|japan|japanese|thai|thailand|hungar\\w*|malaysia\\w*|kexim|african)\\W{0,3}$",
+      "neg_after": "(?i)^\\W{0,2}(of\\s+(china|india|korea|the\\s+united\\s+states|thailand|malaysia|hungary|japan)|bank\\s+of\\s+(china|india|korea))",
+      "notes": "Foreign Export-Import banks (China Exim, India Exim, US Exim, KEXIM) are frequent lenders to Bangladesh; vetoed by neg_before/neg_after and by non_panel_entities."
+    },
+    {
+      "ticker": "EXIMBANK",
+      "alias": "Exim Bank Bangladesh",
+      "alias_type": "short_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "EXIMBANK",
+      "alias": "EXIMBANK",
+      "alias_type": "ticker",
+      "match": "cs",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "BRACBANK",
+      "alias": "BRAC Bank",
+      "alias_type": "company_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high",
+      "notes": "Bare 'BRAC' is the NGO and is never matched."
+    },
+    {
+      "ticker": "BRACBANK",
+      "alias": "BRACBANK",
+      "alias_type": "ticker",
+      "match": "cs",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "CITYBANK",
+      "alias": "The City Bank",
+      "alias_type": "legal_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "CITYBANK",
+      "alias": "City Bank",
+      "alias_type": "short_name",
+      "match": "ci",
+      "ambiguity": "ambiguous",
+      "context": [
+        "business_or_market"
+      ],
+      "confidence": "high",
+      "neg_before": "(?i)(new\\s+york|national|commercial|union|first|kansas|hong\\s+kong|sylhet)\\W{0,3}$",
+      "notes": "Word boundaries stop 'Citibank'; 'Citi Bank' is a different spelling and never matches."
+    },
+    {
+      "ticker": "CITYBANK",
+      "alias": "CITYBANK",
+      "alias_type": "ticker",
+      "match": "cs",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "PRIMEBANK",
+      "alias": "Prime Bank",
+      "alias_type": "company_name",
+      "match": "ci",
+      "ambiguity": "ambiguous",
+      "context": null,
+      "confidence": "high",
+      "neg_after": "(?i)^\\W{0,2}(cricket|cc\\b|club|clinch|sporting|xi\\b|beat|won\\b|win\\b|lost\\b|lose\\b)",
+      "notes": "Prime Bank Cricket Club and sports reports are vetoed (non_panel_entities + neg_after)."
+    },
+    {
+      "ticker": "PRIMEBANK",
+      "alias": "PRIMEBANK",
+      "alias_type": "ticker",
+      "match": "cs",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "SQURPHARMA",
+      "alias": "Square Pharmaceuticals",
+      "alias_type": "company_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "SQURPHARMA",
+      "alias": "Square Pharma",
+      "alias_type": "short_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "SQURPHARMA",
+      "alias": "SQURPHARMA",
+      "alias_type": "ticker",
+      "match": "cs",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high",
+      "notes": "Bare 'Square' (Square Group, Square Hospital, square feet, Times Square) is never matched."
+    },
+    {
+      "ticker": "BEXIMCO",
+      "alias": "Bangladesh Export Import Company",
+      "alias_type": "legal_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "BEXIMCO",
+      "alias": "Beximco Ltd",
+      "alias_type": "legal_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "BEXIMCO",
+      "alias": "Beximco Limited",
+      "alias_type": "legal_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "BEXIMCO",
+      "alias": "BEXIMCO",
+      "alias_type": "ticker",
+      "match": "cs",
+      "ambiguity": "ambiguous",
+      "context": [
+        "market"
+      ],
+      "confidence": "high",
+      "notes": "Upper-case ticker; still requires market context because some headlines are set in capitals."
+    },
+    {
+      "ticker": "BEXIMCO",
+      "alias": "Beximco",
+      "alias_type": "bare_name",
+      "match": "cs",
+      "ambiguity": "ambiguous",
+      "context": [
+        "market"
+      ],
+      "confidence": "medium",
+      "neg_after": "^\\W{0,2}(Group|group|Pharma\\w*|Synthetics|Industrial\\s+Park|Health\\w*)",
+      "notes": "Bare 'Beximco' is tagged BEXIMCO only with stock-market context (shares, DSE, price, turnover...). Beximco Pharma/BXPHARMA and Beximco Synthetics are masked as non-panel first. 'Beximco Group' is a group reference: flagged for review, not tagged."
+    },
+    {
+      "ticker": "RENATA",
+      "alias": "Renata Limited",
+      "alias_type": "legal_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "RENATA",
+      "alias": "Renata Ltd",
+      "alias_type": "legal_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "RENATA",
+      "alias": "Renata PLC",
+      "alias_type": "legal_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "RENATA",
+      "alias": "Renata",
+      "alias_type": "bare_name",
+      "match": "cs",
+      "ambiguity": "ambiguous",
+      "context": [
+        "pharma_or_market"
+      ],
+      "confidence": "medium",
+      "neg_after": "^\\s+(?!Limited|Ltd|PLC|Pharma|Agro|Oncology|Animal|Health)[A-Z][a-z]",
+      "notes": "'Renata' is also a personal name (e.g. Renata Lok-Dessallien, UN Resident Coordinator in Bangladesh 2012-2016). A following capitalised surname vetoes the match."
+    },
+    {
+      "ticker": "RENATA",
+      "alias": "RENATA",
+      "alias_type": "ticker",
+      "match": "cs",
+      "ambiguity": "ambiguous",
+      "context": [
+        "market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "ticker": "ACI",
+      "alias": "Advanced Chemical Industries",
+      "alias_type": "legal_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "ACI",
+      "alias": "ACI Limited",
+      "alias_type": "legal_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "ACI",
+      "alias": "ACI Ltd",
+      "alias_type": "legal_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "ACI",
+      "alias": "ACI PLC",
+      "alias_type": "legal_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "ACI",
+      "alias": "ACI",
+      "alias_type": "abbreviation_or_ticker",
+      "match": "cs",
+      "ambiguity": "ambiguous",
+      "context": [
+        "business_or_market"
+      ],
+      "confidence": "medium",
+      "neg_after": "^\\W{0,2}(Formulations|Worldwide|Airports)",
+      "notes": "Upper-case only. ACI Formulations (ACIFORMULA, separately listed) and Airports Council International are masked as non-panel. ACI subsidiaries (ACI Motors, ACI Logistics, ACI Agribusiness) are tagged ACI at medium confidence via this alias."
+    },
+    {
+      "ticker": "GP",
+      "alias": "Grameenphone",
+      "alias_type": "company_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "GP",
+      "alias": "Grameen Phone",
+      "alias_type": "company_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "GP",
+      "alias": "GP",
+      "alias_type": "abbreviation_or_ticker",
+      "match": "cs",
+      "ambiguity": "ambiguous",
+      "context": [
+        "telecom_or_market"
+      ],
+      "confidence": "medium",
+      "neg_before": "(?i)(?:\\b(?:moto|formula|grand)\\W{0,2}|\\be-)$",
+      "neg_after": "(?i)^\\W{0,2}(ispat|house\\s+of\\s+commons|practitioner)",
+      "notes": "Upper-case token only, so 'GPH', 'MotoGP', 'gp' never match. Needs telecom or stock-market context nearby. Step 14 pilot: 'e-GP' (electronic Government Procurement) vetoed."
+    },
+    {
+      "ticker": "ROBI",
+      "alias": "Robi Axiata",
+      "alias_type": "company_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "ROBI",
+      "alias": "Robi",
+      "alias_type": "bare_name",
+      "match": "cs",
+      "ambiguity": "ambiguous",
+      "context": [
+        "telecom_or_market"
+      ],
+      "confidence": "medium",
+      "neg_after": "(?i)^\\W{0,2}(crop|season|harvest|paddy|cultivation)",
+      "notes": "'Robi' is also the rabi crop season ('Robi crops') and a personal name; requires telecom/market context."
+    },
+    {
+      "ticker": "ROBI",
+      "alias": "ROBI",
+      "alias_type": "ticker",
+      "match": "cs",
+      "ambiguity": "ambiguous",
+      "context": [
+        "telecom_or_market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "ticker": "TITASGAS",
+      "alias": "Titas Gas Transmission and Distribution",
+      "alias_type": "legal_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "TITASGAS",
+      "alias": "Titas Gas Transmission & Distribution",
+      "alias_type": "legal_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "TITASGAS",
+      "alias": "Titas Gas T&D",
+      "alias_type": "short_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "TITASGAS",
+      "alias": "Titas Gas",
+      "alias_type": "short_name",
+      "match": "ci",
+      "ambiguity": "ambiguous",
+      "context": null,
+      "confidence": "high",
+      "neg_after": "(?i)^\\W{0,2}(field|fields|well|wells|gas\\s+field)",
+      "notes": "'Titas gas field' is operated by Bangladesh Gas Fields Company, not Titas Gas T&D: vetoed."
+    },
+    {
+      "ticker": "TITASGAS",
+      "alias": "Titas",
+      "alias_type": "bare_name",
+      "match": "cs",
+      "ambiguity": "ambiguous",
+      "context": [
+        "gas_utility"
+      ],
+      "confidence": "medium",
+      "neg_after": "(?i)^\\W{0,2}(river|field|fields|gas\\s+field|well|wells|express|bridge)",
+      "notes": "Bare 'Titas' (river, gas field, train) needs gas-utility context (connections, bills, distribution...)."
+    },
+    {
+      "ticker": "TITASGAS",
+      "alias": "TITASGAS",
+      "alias_type": "ticker",
+      "match": "cs",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "SUMITPOWER",
+      "alias": "Summit Power",
+      "alias_type": "company_name",
+      "match": "ci",
+      "ambiguity": "ambiguous",
+      "context": null,
+      "confidence": "high",
+      "neg_after": "(?i)^\\W{0,2}international",
+      "notes": "Summit Power International (the Singapore-based parent) is a group reference: flagged for review, not tagged. Bare 'Summit' is never matched."
+    },
+    {
+      "ticker": "SUMITPOWER",
+      "alias": "SUMITPOWER",
+      "alias_type": "ticker",
+      "match": "cs",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "JAMUNAOIL",
+      "alias": "Jamuna Oil",
+      "alias_type": "company_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high",
+      "notes": "Bare 'Jamuna' (river, Jamuna Bank, Jamuna Group, Jamuna TV) is never matched."
+    },
+    {
+      "ticker": "JAMUNAOIL",
+      "alias": "JAMUNAOIL",
+      "alias_type": "ticker",
+      "match": "cs",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "PADMAOIL",
+      "alias": "Padma Oil",
+      "alias_type": "company_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high",
+      "notes": "Bare 'Padma' (Padma Bridge, Padma Bank, river) is never matched."
+    },
+    {
+      "ticker": "PADMAOIL",
+      "alias": "PADMAOIL",
+      "alias_type": "ticker",
+      "match": "cs",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "BSRMSTEEL",
+      "alias": "BSRM Steels",
+      "alias_type": "company_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "BSRMSTEEL",
+      "alias": "BSRM Steel",
+      "alias_type": "company_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high",
+      "neg_after": "(?i)^\\W{0,2}mills",
+      "notes": "Bare 'BSRM' may mean BSRM Ltd (BSRMLTD, separately listed) or the BSRM Group, so it is flagged for review, not tagged."
+    },
+    {
+      "ticker": "BSRMSTEEL",
+      "alias": "BSRMSTEEL",
+      "alias_type": "ticker",
+      "match": "cs",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "GPHISPAT",
+      "alias": "GPH Ispat",
+      "alias_type": "company_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "GPHISPAT",
+      "alias": "GPHISPAT",
+      "alias_type": "ticker",
+      "match": "cs",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "AFTABAUTO",
+      "alias": "Aftab Automobiles",
+      "alias_type": "company_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high",
+      "notes": "Bare 'Aftab' is a common personal name and is never matched."
+    },
+    {
+      "ticker": "AFTABAUTO",
+      "alias": "AFTABAUTO",
+      "alias_type": "ticker",
+      "match": "cs",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "BDWELDING",
+      "alias": "Bangladesh Welding Electrodes",
+      "alias_type": "legal_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "BDWELDING",
+      "alias": "BD Welding Electrodes",
+      "alias_type": "short_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "BDWELDING",
+      "alias": "BD Welding",
+      "alias_type": "short_name",
+      "match": "ci",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    },
+    {
+      "ticker": "BDWELDING",
+      "alias": "BDWELDING",
+      "alias_type": "ticker",
+      "match": "cs",
+      "ambiguity": "unambiguous",
+      "context": null,
+      "confidence": "high"
+    }
+  ],
+  "non_panel_entities": [
+    {
+      "entity": "BXPHARMA",
+      "label": "Beximco Pharmaceuticals (not in panel)",
+      "pattern": "(?i)\\bBeximco\\s+Pharma(?:ceuticals?)?\\b|\\bBXPHARMA\\b",
+      "review_flag": "beximco_pharma_not_panel"
+    },
+    {
+      "entity": "BXSYNTH",
+      "label": "Beximco Synthetics (not in panel)",
+      "pattern": "(?i)\\bBeximco\\s+Synthetics\\b|\\bBXSYNTH\\b",
+      "review_flag": null
+    },
+    {
+      "entity": "BEXIMCO_GROUP",
+      "label": "Beximco Group (group reference)",
+      "pattern": "(?i)\\bBeximco\\s+Group\\b",
+      "review_flag": "beximco_group_reference"
+    },
+    {
+      "entity": "ACIFORMULA",
+      "label": "ACI Formulations (not in panel)",
+      "pattern": "(?i)\\bACI\\s+Formulations?\\b|\\bACIFORMULA\\b",
+      "review_flag": null
+    },
+    {
+      "entity": "AIRPORTS_COUNCIL",
+      "label": "Airports Council International",
+      "pattern": "(?i)\\bAirports?\\s+Council\\s+International\\b|\\bACI\\s+(?:World|Asia|Europe)\\b",
+      "review_flag": null
+    },
+    {
+      "entity": "BSRMLTD",
+      "label": "BSRM Ltd / BSRM Group (not BSRMSTEEL)",
+      "pattern": "(?i)\\bBSRM\\s+(?:Ltd|Limited|Group)\\b|\\bBSRMLTD\\b|\\bBangladesh\\s+Steel\\s+Re-?\\s?Rolling\\s+Mills\\b",
+      "review_flag": "bsrm_ambiguous"
+    },
+    {
+      "entity": "BSRM_BARE",
+      "label": "Bare BSRM (ambiguous between BSRMSTEEL and BSRMLTD)",
+      "pattern": "\\bBSRM\\b(?!\\s+Steels?\\b)",
+      "review_flag": "bsrm_ambiguous"
+    },
+    {
+      "entity": "SQUARE_OTHER",
+      "label": "Square Group companies other than Square Pharmaceuticals",
+      "pattern": "(?i)\\bSquare\\s+(?:Group|Textiles?|Hospitals?|Food\\s*(?:&|and)\\s*Beverage|Toiletries|Denims|Fashions|Knit\\w*)\\b|\\bSQUARETEXT\\b",
+      "review_flag": "square_other_entity"
+    },
+    {
+      "entity": "SUMMIT_OTHER",
+      "label": "Summit Group entities other than Summit Power Ltd",
+      "pattern": "(?i)\\bSummit\\s+(?:Power\\s+International|Group|Alliance\\s+Port|Communications|LNG|Oil\\s*(?:&|and)\\s*Shipping|Holdings)\\b|\\bSAPORTL\\b",
+      "review_flag": "summit_group_reference"
+    },
+    {
+      "entity": "JAMUNA_OTHER",
+      "label": "Jamuna Bank / Jamuna Group (not Jamuna Oil)",
+      "pattern": "(?i)\\bJamuna\\s+(?:Bank|Group|Television|TV|Future\\s+Park|Bridge|Resort)\\b|\\bJAMUNABANK\\b",
+      "review_flag": null
+    },
+    {
+      "entity": "PADMA_OTHER",
+      "label": "Padma Bank / Padma Bridge (not Padma Oil)",
+      "pattern": "(?i)\\bPadma\\s+(?:Bank|Bridge|Islami\\s+Life|Multipurpose)\\b",
+      "review_flag": null
+    },
+    {
+      "entity": "FOREIGN_EXIM",
+      "label": "Foreign export-import banks",
+      "pattern": "(?i)\\b(?:China|Chinese|India|Indian|Korea|Korean|US|U\\.S\\.|American|Japan|Thai|Hungarian|Malaysia)\\s+Exim\\s*bank\\b|\\bExport-?\\s?Import\\s+Bank\\s+of\\s+(?:China|India|Korea|the\\s+United\\s+States|Thailand|Malaysia|Hungary)\\b|\\bExim\\s*bank\\s+of\\s+(?:China|India|Korea|the\\s+United\\s+States|Thailand|Malaysia|Hungary)\\b|\\bAfreximbank\\b|\\bKEXIM\\b",
+      "review_flag": null
+    },
+    {
+      "entity": "PRIME_BANK_CLUB",
+      "label": "Prime Bank Cricket Club (sports)",
+      "pattern": "(?i)\\bPrime\\s+Bank\\s+(?:Cricket\\s+Club|CC|Sporting\\s+Club)\\b|\\bPrime\\s+Bankers?\\s+XI\\b",
+      "review_flag": null
+    },
+    {
+      "entity": "ROBI_CROP",
+      "label": "Robi (rabi) crop season",
+      "pattern": "(?i)\\bRobi\\s+(?:crops?|season|harvest|paddy|cultivation)\\b",
+      "review_flag": null
+    },
+    {
+      "entity": "TITAS_FIELD",
+      "label": "Titas gas field / river",
+      "pattern": "(?i)\\bTitas\\s+(?:gas\\s+)?(?:field|fields|well|wells)\\b|\\bTitas\\s+river\\b|\\briver\\s+Titas\\b",
+      "review_flag": null
+    },
+    {
+      "entity": "RENATA_PERSON",
+      "label": "Persons named Renata",
+      "pattern": "\\bRenata\\s+(?:Lok|Dwan|[A-Z][a-z]+-[A-Z])\\w*(?:-Dessallien)?",
+      "review_flag": null
+    },
+    {
+      "entity": "GRAND_PRIX",
+      "label": "Grand Prix / MotoGP",
+      "pattern": "(?i)\\bGrand\\s+Prix\\b|\\bMoto\\s?GP\\b|\\bF1\\s+GP\\b",
+      "review_flag": null
+    },
+    {
+      "entity": "CITIBANK",
+      "label": "Citibank N.A. (not The City Bank)",
+      "pattern": "(?i)\\bCiti\\s?bank\\b|\\bCitigroup\\b",
+      "review_flag": null
+    }
+  ]
+}

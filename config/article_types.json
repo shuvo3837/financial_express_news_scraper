@@ -1,0 +1,45 @@
+{
+  "_comment": "Article-type vocabulary for src/fe_news/classify.py (added 2026-12-16). Terms are matched with word boundaries; short all-caps terms are case-sensitive. A type needs evidence in the HEADLINE, or at least min_body_hits distinct terms in the first lead_chars characters of the body. The primary type is chosen by the priority order below. Types never create company tags; company/sector/market levels come from tagging.py.",
+  "_version": "article-types-1.0",
+  "lead_chars": 1500,
+  "min_body_hits": 2,
+  "types": {
+    "earnings_financial_results": {
+      "label": "Earnings and financial results",
+      "needs_company_or_market_context": true,
+      "terms": ["net profit", "profit after tax", "operating profit", "earnings per share", "EPS", "net asset value", "NAV per share", "net operating cash flow", "NOCF", "quarterly", "half-yearly", "first quarter", "second quarter", "third quarter", "nine months", "January-March", "July-September", "October-December", "April-June", "financial results", "financial statements", "audited", "unaudited", "profit rose", "profit fell", "profit declined", "profit grew", "profit jumped", "profit dropped", "losses", "net loss", "revenue rose", "revenue fell", "turnover rose", "sales grew", "sales fell", "consolidated profit", "year-on-year", "posts profit", "profit surges", "profit slumps"]
+    },
+    "corporate_announcement": {
+      "label": "Corporate announcements",
+      "needs_company_or_market_context": true,
+      "terms": ["dividend", "cash dividend", "stock dividend", "bonus share", "bonus shares", "rights share", "rights shares", "rights issue", "record date", "AGM", "EGM", "annual general meeting", "extraordinary general meeting", "board meeting", "board of directors", "price sensitive information", "PSI", "credit rating", "rating", "appointed", "appoints", "new managing director", "new chairman", "new CEO", "takes charge", "joins as", "MoU", "memorandum of understanding", "signs agreement", "signed an agreement", "inks", "launches", "launched", "opens branch", "opened its", "new branch", "sub-branch", "acquisition", "acquire", "merger", "subsidiary", "capital raising", "bond issue", "subordinated bond", "perpetual bond", "IPO", "listing", "debut", "trading suspension", "spot market", "category"]
+    },
+    "stock_market_trading": {
+      "label": "Stock market and trading news",
+      "terms": ["DSEX", "DS30", "DSES", "CASPI", "turnover", "benchmark index", "key index", "broad index", "prime index", "gainers", "losers", "gainer", "loser", "market capitalisation", "market capitalization", "block trade", "block trades", "stocks", "shares", "share prices", "bourse", "bourses", "trading", "investors", "sell-off", "selloff", "profit-taking", "bullish", "bearish", "floor price", "circuit breaker", "margin loan", "mutual fund", "mutual funds", "top gainer", "top loser", "index rises", "index falls", "index gains", "index drops"]
+    },
+    "banking_monetary_policy": {
+      "label": "Banking and monetary policy",
+      "terms": ["Bangladesh Bank", "central bank", "monetary policy", "policy rate", "repo rate", "reverse repo", "interest rate", "lending rate", "deposit rate", "interest rate cap", "non-performing loan", "non-performing loans", "NPL", "NPLs", "defaulted loans", "default loans", "classified loans", "loan rescheduling", "liquidity", "call money", "interbank", "treasury bills", "treasury bonds", "T-bills", "capital adequacy", "provision shortfall", "money supply", "credit growth", "private sector credit", "exchange rate", "dollar rate", "forex reserves", "foreign exchange reserves", "reserves", "banking sector", "banking industry", "bank merger", "Islamic banks", "scheduled banks", "commercial banks"]
+    },
+    "regulatory_government": {
+      "label": "Regulatory and government decisions",
+      "terms": ["BSEC", "Securities and Exchange Commission", "securities regulator", "market regulator", "regulator", "regulatory", "directive", "directives", "circular", "notification", "gazette", "ordinance", "act", "law", "rules", "guideline", "guidelines", "cabinet", "ministry", "ministry of", "finance ministry", "finance minister", "government", "govt", "ECNEC", "NBR", "National Board of Revenue", "tax", "VAT", "duty", "tariff", "budget", "BERC", "Bangladesh Energy Regulatory Commission", "DGDA", "approval", "approves", "approved", "bans", "ban", "fine", "fined", "penalty", "probe", "investigation", "Anti-Corruption Commission", "ACC", "High Court", "court"]
+    },
+    "macroeconomic": {
+      "label": "Macroeconomic news",
+      "terms": ["inflation", "GDP", "gross domestic product", "economic growth", "economy", "remittance", "remittances", "export earnings", "exports", "imports", "import payments", "balance of payments", "BoP", "current account", "trade deficit", "fiscal deficit", "budget deficit", "IMF", "International Monetary Fund", "World Bank", "Asian Development Bank", "ADB", "FDI", "foreign direct investment", "ADP", "Annual Development Programme", "revenue collection", "external debt", "sovereign rating", "per capita income", "BBS", "Bangladesh Bureau of Statistics", "recession", "stagflation", "dollar crisis", "LC opening", "letters of credit"]
+    },
+    "industry_sector": {
+      "label": "Industry and sector news",
+      "terms": []
+    }
+  },
+  "priority_with_company": ["earnings_financial_results", "corporate_announcement", "stock_market_trading", "company_specific"],
+  "priority_without_company": ["stock_market_trading", "banking_monetary_policy", "regulatory_government", "macroeconomic", "industry_sector", "corporate_announcement", "earnings_financial_results"],
+  "labels": {
+    "company_specific": "Company-specific news",
+    "other_financial": "Other financial news (weak evidence)",
+    "irrelevant_general": "Irrelevant general news"
+  }
+}

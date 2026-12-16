@@ -1,0 +1,34 @@
+# Python / environment
+.venv/
+__pycache__/
+*.pyc
+*.bak
+
+# Large or live state (GitHub limit 100 MB; registry is the running crawl checkpoint)
+data/interim/checkpoints/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+data (2).zip
+*.zip
+
+# Raw pages and bulk FE article text: NOT redistributed (FE robots.txt: ai-train=no, use=reference;
+# DECISION_LOG D-06). Rebuild locally with `fe_pipeline.py build-dataset`.
+data/raw/html/
+data/raw/cdx/
+data/raw/all_news_raw.csv
+data/clean/
+data/pilot/
+data/interim/build/
+data/interim/snapshots/
+data/interim/pilot/
+data/annotated/work/
+data/processed/article_sentiment.csv
+data/processed/articles/
+data/processed/deduplicated/
+
+# Logs and run manifests (regenerated)
+data/logs/
+logs/
+data/interim/*.html
+data/processed/pilot_articles.csv

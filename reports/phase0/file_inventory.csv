@@ -1,0 +1,123 @@
+﻿path,bytes,git,classification,notes,md5
+audit_date_param.py,2379,untracked,exploratory (superseded),?date= listing audit; folds every path to today host.,eaa2d15121a25b70999ed17510fc507c
+audit_other_sections.py,1032,untracked,exploratory (superseded),Non-print URL shape audit.,7ea4ed3fc363ae282181f202b4607185
+audit_url_generations.py,1359,untracked,exploratory (superseded),URL generation audit; :80/http folding only; epoch+10h edition hypothesis (now tested in Step 12).,b341800ed6c3ab632812e9d6652e9bad
+config.py,0,tracked,obsolete,Empty file (0 bytes).,d41d8cd98f00b204e9800998ecf8427e
+data/audit/financial_express_v9_3_audit_20261108_013844.txt,60692,tracked,historical log,v9.3 audit log.,f4bf79f43ce09d13ab1d16539f041989
+data/checkpoint/.gitkeep,0,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,d41d8cd98f00b204e9800998ecf8427e
+data/checkpoint/articles_checkpoint.csv,31342,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,3f975310e0a9b5f89620b8ab07e69314
+data/checkpoint/financial_express_v3_checkpoint.csv,10180,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,1a944400d12f3bf87825de2d2dd191aa
+data/checkpoint/financial_express_v4_checkpoint.csv,23427,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,df8dbf548b575d1859b5575427f8d49a
+data/checkpoint/financial_express_v5_checkpoint.csv,26016,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,16a19cc2b0f71aa9c5e32fb9b2db3599
+data/checkpoint/financial_express_v6_checkpoint.csv,38152,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,530c339050160524c6a7e0207576d953
+data/checkpoint/financial_express_v6_state.csv,23689,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,abd1aa841b769aa9b7cb86eb3cb920f1
+data/checkpoint/financial_express_v7_checkpoint.csv,53174,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,7be5ab0671481cbf3e0eb4a2015fa9e3
+data/checkpoint/financial_express_v7_state.csv,24263,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,c6b6cddae54413d5b3d96d47b8c4231d
+data/checkpoint/financial_express_v8_checkpoint.csv,46247,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,a8be93a6176401d68e8db4b6868fd88e
+data/checkpoint/financial_express_v8_state.csv,24385,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,5f0432dae28d08060e6c952f2efb6681
+data/checkpoint/financial_express_v9_1_checkpoint.csv,475858,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,9c9a5fba6d79031cae54b417e66ea137
+data/checkpoint/financial_express_v9_1_state.csv,32245,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,634b0715ca5343a0f748d219c628dccf
+data/checkpoint/financial_express_v9_2_checkpoint.csv,519849,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,1259681c83f9173eaa83820172e147d6
+data/checkpoint/financial_express_v9_2_state.csv,33155,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,9763cde0ecbd6fdc428eefc278eaba8a
+data/checkpoint/financial_express_v9_3_checkpoint.csv,522911,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,6bb9c3d18ead22f5271d33c123e6d5b4
+data/checkpoint/financial_express_v9_3_state.csv,32817,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,5680f5860a98eb58140c9314042c6cb6
+data/checkpoint/financial_express_v9_4_checkpoint.csv,637862,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,ad37d8063e1cb38038f7ceadc7e33157
+data/checkpoint/financial_express_v9_4_state.csv,53346,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,cbfd4e3a1d8495574214c0352439d345
+data/interim/archive_2016-01-16_response.html,61421,untracked,historical evidence,Saved 2016-01-16 live archive page.,c3b226a95628d544ebf5463c5f464945
+data/interim/cdx_inventory_2012_2026.csv,29216597,untracked,authoritative input (read-only),"155,391 CDX capture records, today host only, capture years 2017-2026; 2016 batch failed (HTTP 503); 2012-2015 never queried; legacy domain never queried. Imported read-only into the registry.",a21a3ee1f639d4eef499a9ec1f0447b8
+data/interim/cdx_inventory_batch_log.csv,1152,untracked,historical log,Year-level CDX batch log (2016 = request_failed 503).,4b3422d450987d96a06efd0e36ce455a
+data/interim/print_url_probe_2016_audit.csv,10818,untracked,historical experiment,60-URL print probe; capture years 2017-2026.,8842dd4e9964a884bb97a6114127b7e2
+data/processed/.gitkeep,0,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,d41d8cd98f00b204e9800998ecf8427e
+data/processed/financial_express_news.csv,31342,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,ecfeccbdc650bca1cf68d9f48c1813af
+data/processed/financial_express_v3.csv,10180,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,1a944400d12f3bf87825de2d2dd191aa
+data/processed/financial_express_v4.csv,23427,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,df8dbf548b575d1859b5575427f8d49a
+data/processed/financial_express_v5.csv,26016,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,16a19cc2b0f71aa9c5e32fb9b2db3599
+data/processed/financial_express_v5_errors.csv,15,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,0032b8780328ab21603f4cca8b940052
+data/processed/financial_express_v5_rejected.csv,19122,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,6fbc4080e39f886ca6ef0adfa26cd03c
+data/processed/financial_express_v6.csv,38152,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,530c339050160524c6a7e0207576d953
+data/processed/financial_express_v6_errors.csv,2943,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,a7febfd030a3a3b5e1f3c7157a524d2a
+data/processed/financial_express_v6_rejected.csv,33763,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,ecd9ac739526d6b071070b7c908620b1
+data/processed/financial_express_v6_review.csv,154137,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,3cb2ffdb43158c7e65a43875f48d7e41
+data/processed/financial_express_v7.csv,53174,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,7be5ab0671481cbf3e0eb4a2015fa9e3
+data/processed/financial_express_v7_errors.csv,1616,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,6735c3e87369592f7f7b8a3ebda32c01
+data/processed/financial_express_v7_rejected.csv,71590,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,6326160efe9c98806fe4877bdbc5da3f
+data/processed/financial_express_v7_review.csv,73173,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,238a9c9dcd61faa9d427ed7444ab4579
+data/processed/financial_express_v8.csv,46247,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,a8be93a6176401d68e8db4b6868fd88e
+data/processed/financial_express_v8_errors.csv,1616,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,f3e1baa5d1f4a760171db483df23edc4
+data/processed/financial_express_v8_rejected.csv,82539,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,7fa980fa183a7dbd83d4ad2803c5dcf9
+data/processed/financial_express_v8_review.csv,88856,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,311217ef26d5ed9906096bb005e1bca7
+data/processed/financial_express_v9_1.csv,160184,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,03cff0d9753d7e04e97cd482c8c78ce0
+data/processed/financial_express_v9_1_category_test.csv,6717,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,659b422559d6826b7116c164202c2abc
+data/processed/financial_express_v9_1_errors.csv,250,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,9f7f033de8555fc62cb50863fa49b543
+data/processed/financial_express_v9_1_extraction_test.csv,50934,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,edfa02e1b587b16aed01ecd1fd7cf1da
+data/processed/financial_express_v9_1_extraction_validation.csv,50219,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,8e146e1718791ad0e75d158bd083fd69
+data/processed/financial_express_v9_1_rejected.csv,274822,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,ae98aa72ed3fa477ccdced9d85488911
+data/processed/financial_express_v9_1_review.csv,48878,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,4b320f636e2cf49cea2a16e81a21878e
+data/processed/financial_express_v9_1_validation.csv,39376,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,e8d606819765769944ac3194f9170b02
+data/processed/financial_express_v9_2.csv,176136,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,b88a251cacc70a2621c07022592556db
+data/processed/financial_express_v9_2_errors.csv,28072,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,a9ab29c39d48afd4669ab8fc47293b9a
+data/processed/financial_express_v9_2_rejected.csv,128568,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,43edf0cae9b7290096328afda91f1bb0
+data/processed/financial_express_v9_2_review.csv,224329,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,a0019e7ee8893a43af50af469076ef28
+data/processed/financial_express_v9_2_validation.csv,45810,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,2f11f2f656f1fde94e0d2b9f5535a33b
+data/processed/financial_express_v9_3.csv,157101,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,a6111965c729c86c6e6f83b97aefe5e9
+data/processed/financial_express_v9_3_rejected.csv,175051,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,832915ceaacc3e65196c3e4298cae503
+data/processed/financial_express_v9_3_review.csv,199789,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,82f741e84550de04154c7d0a8b014dea
+data/processed/financial_express_v9_3_validation.csv,45472,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,7da7df4c89310dc3ff168b6ea02bb98c
+data/processed/financial_express_v9_4.csv,170255,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,d4338e8cf2de83ef069f12f9740891fc
+data/processed/financial_express_v9_4_2.csv,92123,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,8a466e7e4594608a1beef42daefc5a18
+data/processed/financial_express_v9_4_2_regression_report.csv,235,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,f8c957cdb01d63177fead31f9d608f95
+data/processed/financial_express_v9_4_2_rejected.csv,510826,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,024a5a94896843e309082ab2a8c4d303
+data/processed/financial_express_v9_4_2_review.csv,91506,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,a6837ca6af5061486895d58815ba925c
+data/processed/financial_express_v9_4_2_validation.csv,693385,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,2c070de998a633c4b29cd691d18375c6
+data/processed/financial_express_v9_4_3.csv,198173,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,9f2f1862162d11f00539f19ed3eb3452
+data/processed/financial_express_v9_4_3_regression_report.csv,234,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,a8b5ba833e5449dde1d02f79276ed45f
+data/processed/financial_express_v9_4_3_rejected.csv,456170,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,b0b7598703f2eadfc435e4cac831f283
+data/processed/financial_express_v9_4_3_review.csv,132725,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,aa6d59ed6556c0ff35a2403a1c5e2f44
+data/processed/financial_express_v9_4_3_validation.csv,785998,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,0c93c2a4ab49f546ed28ab338a7a2c08
+data/processed/financial_express_v9_4_4.csv,267970,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,ca4debfaf9812f8cc8f648a020ad28a9
+data/processed/financial_express_v9_4_4_regression_report.csv,1307,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,b0c64e4fb6bb9f9e39348cbede6d6461
+data/processed/financial_express_v9_4_4_rejected.csv,64212,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,bfe931c73187be259a2c099f79176990
+data/processed/financial_express_v9_4_4_review.csv,511853,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,dde032bd00a974c45b6c557936c71f8d
+data/processed/financial_express_v9_4_4_transitions.csv,202,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,c0030ee7dc51e3712609782a4fce5fee
+data/processed/financial_express_v9_4_4_validation.csv,842291,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,80bd8fd37a679a5fa9b1e5df3748bac3
+data/processed/financial_express_v9_4_5.csv,222155,tracked,historical experiment,v9.4.5 regression outputs (179-article sample).,a5218524a853687d62015bdd9d624729
+data/processed/financial_express_v9_4_5_regression_report.csv,110,tracked,historical experiment,v9.4.5 regression outputs (179-article sample).,af522a7e367f0823e65a716171843d4b
+data/processed/financial_express_v9_4_5_rejected.csv,162811,tracked,historical experiment,v9.4.5 regression outputs (179-article sample).,51e5243b931c6a7a61d3d54f847d129f
+data/processed/financial_express_v9_4_5_review.csv,469309,tracked,historical experiment,v9.4.5 regression outputs (179-article sample).,a7f9f25ffa3f092f6d8a02746e3bc7b0
+data/processed/financial_express_v9_4_5_transitions.csv,4302,tracked,historical experiment,v9.4.5 regression outputs (179-article sample).,1bb7be829c8a15633f29248d3d8d9a82
+data/processed/financial_express_v9_4_5_validation.csv,852423,tracked,historical experiment,v9.4.5 regression outputs (179-article sample).,1639b948eb0726bcbdbb4ae318ce2e1d
+data/processed/financial_express_v9_4_errors_attempt1_backup.csv,53988,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,4cf3928a4e3326642cabca9e7ca642a8
+data/processed/financial_express_v9_4_rejected.csv,315715,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,de967829663d9ebbf71a110209d91a64
+data/processed/financial_express_v9_4_review.csv,161972,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,8bc4c0647b5558f192a9e94045673769
+data/processed/financial_express_v9_4_validation.csv,150331,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,0a32a99722789f77f84036b4836f985c
+data/processed/financial_express_v9_errors.csv,430,tracked,historical experiment,Outputs of earlier scraper versions (test dates only). Kept unchanged.,1a0e66e9e8c38dc5c6caa14e3f4a3318
+data/raw/.gitkeep,0,tracked,other,,d41d8cd98f00b204e9800998ecf8427e
+data/raw/financial_express_v9_1_url_test.csv,30917,tracked,historical experiment,URL lists from 3 test dates (v9.x).,5ec94dde92aef4a7e2aa105f9058dba7
+data/raw/financial_express_v9_1_urls.csv,31433,tracked,historical experiment,URL lists from 3 test dates (v9.x).,9e89d9290603ab54c1a86cfa3ff4c846
+data/raw/financial_express_v9_2_urls.csv,31236,tracked,historical experiment,URL lists from 3 test dates (v9.x).,0741a740dc92d77af7b8ee8e63437ce7
+data/raw/financial_express_v9_3_urls.csv,31236,tracked,historical experiment,URL lists from 3 test dates (v9.x).,0741a740dc92d77af7b8ee8e63437ce7
+data/raw/financial_express_v9_4_urls.csv,31236,tracked,historical experiment,URL lists from 3 test dates (v9.x).,0741a740dc92d77af7b8ee8e63437ce7
+financial_express_scraper_v8.py,34743,tracked,obsolete,"Docstring says v9.1 (naming error). Same fixed 2014-2022 window, spoofed Chrome UA.",67860167b601c175f9eb0d5be5d3b79e
+financial_express_scraper_v9_1.py,34793,tracked,obsolete,Superseded by v9.2/v9.3.,7e2bf7ff9b28dadc3c570e6765b46c7a
+financial_express_scraper_v9_2.py,44955,tracked,obsolete,Superseded by v9.3.,ff872834c813cdf919f300eb6881fef6
+financial_express_scraper_v9_3.py,46609,tracked,retired (logic reused),"Archive POST discovery + print/section extraction. Defects: fixed 2014-01-01..2022-08-31 window; 3 TEST_DATES; URLs accumulated in RAM, saved at end; exact-netloc filter rejects :80/www hosts; /print stripped but /public/print/ -> section ""public""; date regex misses ""16 January 2016""; no time/epoch/capture provenance; spoofed Chrome UA; off-panel company list. Layout knowledge reused in src/fe_news/extract.py.",221058b5da52c27099b6e30d2550a276
+financial_express_scraper_v9_4.py,31509,tracked,retired,"Monkey-patches v9.3 at import time. Hard-coded 18-name taxonomy with only 12 panel stocks (adds Eastern Bank, Dutch-Bangla, Power Grid, Walton, Singer, bare BSRM; omits EXIMBANK, PRIMEBANK, JAMUNAOIL, AFTABAUTO, BDWELDING; BEXIMCO mapped to Beximco Pharmaceuticals).",1d40a0b40e3ba03ce635a50898443320
+financial_express_scraper_v9_4.py.bak,30699,tracked,obsolete,Backup of v9.4 before the v9.4.1 hotfix; differs only in hotfix lines.,0ce30fac269e185bf6a654dc457bbe83
+financial_express_step3_validation.json,23728,tracked,historical experiment,40-item validation record from an earlier step.,d61ae50a1201da9c4812fc6543a794c4
+financial_express_v9_4_2_regression.py,22787,tracked,historical experiment,Offline regression over a 179-article validation sample. Not a scraper.,3a0c9df7163d0a57a5c0e12c52cbbc8a
+financial_express_v9_4_3_regression.py,30666,tracked,historical experiment,Offline regression classifier. Not a scraper.,7801cf6c483912a8a6f4d3ddf2665aef
+financial_express_v9_4_4_regression.py,21013,tracked,historical experiment,Offline regression classifier. Not a scraper.,ef5f6375fb58c4964e8f1a266fe55abf
+financial_express_v9_4_5_regression.py,9886,tracked,historical experiment,"Offline correction layer over v9.4.4 validation CSV (179 rows: 30 accepted / 105 review / 44 rejected). Uses headline-specific overrides. Its accepted rows are NOT a corpus; financial_score is an evidence count, not sentiment.",644409e2cce4de860789b5eb18e973b6
+logs/.gitkeep,0,tracked,historical log,Old scraper logs.,d41d8cd98f00b204e9800998ecf8427e
+logs/scraper.log,569,tracked,historical log,Old scraper logs.,6869e7a53e2cabf214bf1fcf222a89f9
+logs/scraper_v3.log,266,tracked,historical log,Old scraper logs.,38f4e3405599c98694ae11903ef74d92
+probe_completeness.py,1465,untracked,exploratory (superseded),Section pagination / search probe; asserts FE_CONTACT_EMAIL.,7c241cb721e3589955759cd9d1f58052
+probe_print.py,6336,untracked,exploratory (superseded),Print URL date probe; output file name says 2016 but samples capture years 2017-2026.,bb699a303e950369ba6a22831d041f66
+requirements.txt,61,tracked,authoritative (kept),Environment spec; still valid. No new dependencies added.,faa20ee6643305ba405be16c5c5dc031
+scraper.py,35260,tracked,obsolete,Earliest scraper (pre-v3). Superseded; not reproducible against current plan.,2c138200bf65b7e4e1fb13c497678e35
+stock_keywords.py,2971,tracked,retired,"Original keyword dict. Never imported by any scraper; generic sector words (power, gas, bank) and bare GP/ACI/Robi/Renata/Beximco matched blindly; BEXIMCO aliases include Beximco Pharmaceuticals. Superseded by config/company_aliases.json + config/stock_keywords.py.",4e543b65f0fa8c33544e3c9259d13272
+test_archive_cross_year.py,2906,untracked,exploratory (superseded),POST archive test for 2014 / 2017 ground truth.,f5101f0bda879e6dcbd300ae4dfcc747
+test_archive_discovery.py,2289,tracked,exploratory (superseded),Early archive discovery test.,c5b9f21d2281970e2c46d2a706131d2c
+test_live_archive_2016.py,4557,untracked,exploratory (superseded),2016-01-16 live archive ground-truth test (target found).,2b93f520bdf8e8b66e4f7129cd466230
+test_v9_1_article_extraction.py,8535,tracked,exploratory (superseded),v9.1 extraction test.,0a581198e3f796e417fba71182c9b4a5
+test_v9_1_byline_diagnostic.py,1960,tracked,exploratory (superseded),v9.1 byline diagnostic.,d63861d0d411b2876df056d0ca1f8c42

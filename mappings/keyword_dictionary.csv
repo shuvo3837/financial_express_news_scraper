@@ -1,0 +1,662 @@
+﻿term,term_type,maps_to,level,match_rule,ambiguity,context_required,neg_before,neg_after,confidence,notes,dictionary_version
+BRAC Bank,company_alias:company_name,BRACBANK,stock,case-insensitive,unambiguous,,,,high,sector=Banking. Bare 'BRAC' is the NGO and is never matched.,universe12-2.1
+BRACBANK,company_alias:ticker,BRACBANK,stock,case-sensitive,unambiguous,,,,high,sector=Banking. ,universe12-2.1
+The City Bank,company_alias:legal_name,CITYBANK,stock,case-insensitive,unambiguous,,,,high,sector=Banking. ,universe12-2.1
+City Bank,company_alias:short_name,CITYBANK,stock,case-insensitive,ambiguous,business_or_market,"(?i)(new\s+york|national|commercial|union|first|kansas|hong\s+kong|sylhet)\W{0,3}$",,high,sector=Banking. Word boundaries stop 'Citibank'; 'Citi Bank' is a different spelling and never matches.,universe12-2.1
+CITYBANK,company_alias:ticker,CITYBANK,stock,case-sensitive,unambiguous,,,,high,sector=Banking. ,universe12-2.1
+Prime Bank,company_alias:company_name,PRIMEBANK,stock,case-insensitive,ambiguous,,,"(?i)^\W{0,2}(cricket|cc\b|club|clinch|sporting|xi\b|beat|won\b|win\b|lost\b|lose\b)",high,sector=Banking. Prime Bank Cricket Club and sports reports are vetoed (non_panel_entities + neg_after).,universe12-2.1
+PRIMEBANK,company_alias:ticker,PRIMEBANK,stock,case-sensitive,unambiguous,,,,high,sector=Banking. ,universe12-2.1
+Square Pharmaceuticals,company_alias:company_name,SQURPHARMA,stock,case-insensitive,unambiguous,,,,high,sector=Pharmaceuticals. ,universe12-2.1
+Square Pharma,company_alias:short_name,SQURPHARMA,stock,case-insensitive,unambiguous,,,,high,sector=Pharmaceuticals. ,universe12-2.1
+SQURPHARMA,company_alias:ticker,SQURPHARMA,stock,case-sensitive,unambiguous,,,,high,"sector=Pharmaceuticals. Bare 'Square' (Square Group, Square Hospital, square feet, Times Square) is never matched.",universe12-2.1
+Renata Limited,company_alias:legal_name,RENATA,stock,case-insensitive,unambiguous,,,,high,sector=Pharmaceuticals. ,universe12-2.1
+Renata Ltd,company_alias:legal_name,RENATA,stock,case-insensitive,unambiguous,,,,high,sector=Pharmaceuticals. ,universe12-2.1
+Renata PLC,company_alias:legal_name,RENATA,stock,case-insensitive,unambiguous,,,,high,sector=Pharmaceuticals. ,universe12-2.1
+Renata,company_alias:bare_name,RENATA,stock,case-sensitive,ambiguous,pharma_or_market,,^\s+(?!Limited|Ltd|PLC|Pharma|Agro|Oncology|Animal|Health)[A-Z][a-z],medium,"sector=Pharmaceuticals. 'Renata' is also a personal name (e.g. Renata Lok-Dessallien, UN Resident Coordinator in Bangladesh 2012-2016). A following capitalised surname vetoes the match.",universe12-2.1
+RENATA,company_alias:ticker,RENATA,stock,case-sensitive,ambiguous,market,,,high,sector=Pharmaceuticals. ,universe12-2.1
+Advanced Chemical Industries,company_alias:legal_name,ACI,stock,case-insensitive,unambiguous,,,,high,sector=Pharmaceuticals. ,universe12-2.1
+ACI Limited,company_alias:legal_name,ACI,stock,case-insensitive,unambiguous,,,,high,sector=Pharmaceuticals. ,universe12-2.1
+ACI Ltd,company_alias:legal_name,ACI,stock,case-insensitive,unambiguous,,,,high,sector=Pharmaceuticals. ,universe12-2.1
+ACI PLC,company_alias:legal_name,ACI,stock,case-insensitive,unambiguous,,,,high,sector=Pharmaceuticals. ,universe12-2.1
+ACI,company_alias:abbreviation_or_ticker,ACI,stock,case-sensitive,ambiguous,business_or_market,,"^\W{0,2}(Formulations|Worldwide|Airports)",medium,"sector=Pharmaceuticals. Upper-case only. ACI Formulations (ACIFORMULA, separately listed) and Airports Council International are masked as non-panel. ACI subsidiaries (ACI Motors, ACI Logistics, ACI Agribusiness) are tagged ACI at medium confidence via this alias.",universe12-2.1
+Titas Gas Transmission and Distribution,company_alias:legal_name,TITASGAS,stock,case-insensitive,unambiguous,,,,high,sector=Fuel & Power. ,universe12-2.1
+Titas Gas Transmission & Distribution,company_alias:legal_name,TITASGAS,stock,case-insensitive,unambiguous,,,,high,sector=Fuel & Power. ,universe12-2.1
+Titas Gas T&D,company_alias:short_name,TITASGAS,stock,case-insensitive,unambiguous,,,,high,sector=Fuel & Power. ,universe12-2.1
+Titas Gas,company_alias:short_name,TITASGAS,stock,case-insensitive,ambiguous,,,"(?i)^\W{0,2}(field|fields|well|wells|gas\s+field)|^[\w\s,&'-]{0,60}?\bgas\s*fields?\b",high,"sector=Fuel & Power. 'Titas gas field' is operated by Bangladesh Gas Fields Company, not Titas Gas T&D: vetoed. universe12-2.1: also vetoed when ""gas field(s)"" follows within 60 characters (list of gas fields).",universe12-2.1
+Titas,company_alias:bare_name,TITASGAS,stock,case-sensitive,ambiguous,gas_utility,,"(?i)^\W{0,2}(river|field|fields|gas\s+field|well|wells|express|bridge)|^[\w\s,&'-]{0,60}?\bgas\s*fields?\b",medium,"sector=Fuel & Power. Bare 'Titas' (river, gas field, train) needs gas-utility context (connections, bills, distribution...). universe12-2.1: also vetoed when ""gas field(s)"" follows within 60 characters (list of gas fields).",universe12-2.1
+TITASGAS,company_alias:ticker,TITASGAS,stock,case-sensitive,unambiguous,,,,high,sector=Fuel & Power. ,universe12-2.1
+Jamuna Oil,company_alias:company_name,JAMUNAOIL,stock,case-insensitive,unambiguous,,,,high,"sector=Fuel & Power. Bare 'Jamuna' (river, Jamuna Bank, Jamuna Group, Jamuna TV) is never matched.",universe12-2.1
+JAMUNAOIL,company_alias:ticker,JAMUNAOIL,stock,case-sensitive,unambiguous,,,,high,sector=Fuel & Power. ,universe12-2.1
+Padma Oil,company_alias:company_name,PADMAOIL,stock,case-insensitive,unambiguous,,,,high,"sector=Fuel & Power. Bare 'Padma' (Padma Bridge, Padma Bank, river) is never matched.",universe12-2.1
+PADMAOIL,company_alias:ticker,PADMAOIL,stock,case-sensitive,unambiguous,,,,high,sector=Fuel & Power. ,universe12-2.1
+BSRM Steels,company_alias:company_name,BSRMSTEEL,stock,case-insensitive,unambiguous,,,,high,sector=Engineering. ,universe12-2.1
+BSRM Steel,company_alias:company_name,BSRMSTEEL,stock,case-insensitive,unambiguous,,,"(?i)^\W{0,2}mills",high,"sector=Engineering. Bare 'BSRM' may mean BSRM Ltd (BSRMLTD, separately listed) or the BSRM Group, so it is flagged for review, not tagged.",universe12-2.1
+BSRMSTEEL,company_alias:ticker,BSRMSTEEL,stock,case-sensitive,unambiguous,,,,high,sector=Engineering. ,universe12-2.1
+Aftab Automobiles,company_alias:company_name,AFTABAUTO,stock,case-insensitive,unambiguous,,,,high,sector=Engineering. Bare 'Aftab' is a common personal name and is never matched.,universe12-2.1
+AFTABAUTO,company_alias:ticker,AFTABAUTO,stock,case-sensitive,unambiguous,,,,high,sector=Engineering. ,universe12-2.1
+Bangladesh Welding Electrodes,company_alias:legal_name,BDWELDING,stock,case-insensitive,unambiguous,,,,high,sector=Engineering. ,universe12-2.1
+BD Welding Electrodes,company_alias:short_name,BDWELDING,stock,case-insensitive,unambiguous,,,,high,sector=Engineering. ,universe12-2.1
+BD Welding,company_alias:short_name,BDWELDING,stock,case-insensitive,unambiguous,,,,high,sector=Engineering. ,universe12-2.1
+BDWELDING,company_alias:ticker,BDWELDING,stock,case-sensitive,unambiguous,,,,high,sector=Engineering. ,universe12-2.1
+(?i)\bBeximco\s+Pharma(?:ceuticals?)?\b|\bBXPHARMA\b,non_panel_entity_regex,BXPHARMA,veto_mask+sector_peer:Pharmaceuticals,regex,,,,,,Beximco Pharmaceuticals (not in panel); review_flag=beximco_pharma_not_panel,universe12-2.1
+(?i)\bBeximco\s+Synthetics\b|\bBXSYNTH\b,non_panel_entity_regex,BXSYNTH,veto_mask,regex,,,,,,Beximco Synthetics (not in panel),universe12-2.1
+(?i)\bACI\s+Formulations?\b|\bACIFORMULA\b,non_panel_entity_regex,ACIFORMULA,veto_mask+sector_peer:Pharmaceuticals,regex,,,,,,ACI Formulations (not in panel),universe12-2.1
+(?i)\bAirports?\s+Council\s+International\b|\bACI\s+(?:World|Asia|Europe)\b,non_panel_entity_regex,AIRPORTS_COUNCIL,veto_mask,regex,,,,,,Airports Council International,universe12-2.1
+(?i)\bBSRM\s+(?:Ltd|Limited|Group)\b|\bBSRMLTD\b|\bBangladesh\s+Steel\s+Re-?\s?Rolling\s+Mills\b,non_panel_entity_regex,BSRMLTD,veto_mask+sector_peer:Engineering,regex,,,,,,BSRM Ltd / BSRM Group (not BSRMSTEEL); review_flag=bsrm_ambiguous,universe12-2.1
+\bBSRM\b(?!\s+Steels?\b),non_panel_entity_regex,BSRM_BARE,veto_mask,regex,,,,,,Bare BSRM (ambiguous between BSRMSTEEL and BSRMLTD); review_flag=bsrm_ambiguous,universe12-2.1
+(?i)\bSquare\s+(?:Group|Textiles?|Hospitals?|Food\s*(?:&|and)\s*Beverage|Toiletries|Denims|Fashions|Knit\w*)\b|\bSQUARETEXT\b,non_panel_entity_regex,SQUARE_OTHER,veto_mask,regex,,,,,,Square Group companies other than Square Pharmaceuticals; review_flag=square_other_entity,universe12-2.1
+(?i)\bSummit\s+(?:Power\s+International|Group|Alliance\s+Port|Communications|LNG|Oil\s*(?:&|and)\s*Shipping|Holdings)\b|\bSAPORTL\b,non_panel_entity_regex,SUMMIT_OTHER,veto_mask,regex,,,,,,Summit Group entities other than Summit Power Ltd; review_flag=summit_group_reference,universe12-2.1
+(?i)\bJamuna\s+(?:Bank|Group|Television|TV|Future\s+Park|Bridge|Resort)\b|\bJAMUNABANK\b,non_panel_entity_regex,JAMUNA_OTHER,veto_mask,regex,,,,,,Jamuna Bank / Jamuna Group (not Jamuna Oil),universe12-2.1
+(?i)\bPadma\s+(?:Bank|Bridge|Islami\s+Life|Multipurpose)\b,non_panel_entity_regex,PADMA_OTHER,veto_mask,regex,,,,,,Padma Bank / Padma Bridge (not Padma Oil),universe12-2.1
+(?i)\b(?:China|Chinese|India|Indian|Korea|Korean|US|U\.S\.|American|Japan|Thai|Hungarian|Malaysia)\s+Exim\s*bank\b|\bExport-?\s?Import\s+Bank\s+of\s+(?:China|India|Korea|the\s+United\s+States|Thailand|Malaysia|Hungary)\b|\bExim\s*bank\s+of\s+(?:China|India|Korea|the\s+United\s+States|Thailand|Malaysia|Hungary)\b|\bAfreximbank\b|\bKEXIM\b,non_panel_entity_regex,FOREIGN_EXIM,veto_mask,regex,,,,,,Foreign export-import banks,universe12-2.1
+(?i)\bPrime\s+Bank\s+(?:Cricket\s+Club|CC|Sporting\s+Club)\b|\bPrime\s+Bankers?\s+XI\b,non_panel_entity_regex,PRIME_BANK_CLUB,veto_mask,regex,,,,,,Prime Bank Cricket Club (sports),universe12-2.1
+(?i)\bRobi\s+(?:crops?|season|harvest|paddy|cultivation)\b,non_panel_entity_regex,ROBI_CROP,veto_mask,regex,,,,,,Robi (rabi) crop season,universe12-2.1
+(?i)\bTitas\s+(?:gas\s+)?(?:field|fields|well|wells)\b|\bTitas\s+river\b|\briver\s+Titas\b,non_panel_entity_regex,TITAS_FIELD,veto_mask,regex,,,,,,Titas gas field / river,universe12-2.1
+\bRenata\s+(?:Lok|Dwan|[A-Z][a-z]+-[A-Z])\w*(?:-Dessallien)?,non_panel_entity_regex,RENATA_PERSON,veto_mask,regex,,,,,,Persons named Renata,universe12-2.1
+(?i)\bGrand\s+Prix\b|\bMoto\s?GP\b|\bF1\s+GP\b,non_panel_entity_regex,GRAND_PRIX,veto_mask,regex,,,,,,Grand Prix / MotoGP,universe12-2.1
+(?i)\bCiti\s?bank\b|\bCitigroup\b,non_panel_entity_regex,CITIBANK,veto_mask,regex,,,,,,Citibank N.A. (not The City Bank),universe12-2.1
+(?i)\bExport\s+Import\s+Bank\s+of\s+Bangladesh\b|\bEXIM\s*Bank(?:\s+Bangladesh)?\b|\bEXIMBANK\b,non_panel_entity_regex,EXCLUDED_EXIMBANK,veto_mask+sector_peer:Banking,regex,,,,,,Export Import Bank of Bangladesh (EXIMBANK; excluded from the 12-stock universe),universe12-2.1
+(?i)\bBangladesh\s+Export\s+Import\s+Company\b|\bBeximco\s+(?:Ltd|Limited|Group)\b|\bBEXIMCO\b,non_panel_entity_regex,EXCLUDED_BEXIMCO,veto_mask,regex,,,,,,Beximco Ltd / Beximco Group (BEXIMCO; excluded),universe12-2.1
+(?i)\bSummit\s+Power\b|\bSUMITPOWER\b,non_panel_entity_regex,EXCLUDED_SUMITPOWER,veto_mask+sector_peer:Fuel & Power,regex,,,,,,Summit Power (SUMITPOWER; excluded),universe12-2.1
+(?i)\bGPH\s+Ispat\b|\bGPHISPAT\b,non_panel_entity_regex,EXCLUDED_GPHISPAT,veto_mask+sector_peer:Engineering,regex,,,,,,GPH Ispat (GPHISPAT; excluded),universe12-2.1
+(?i)\bGrameen\s?phone\b,non_panel_entity_regex,EXCLUDED_GP,veto_mask,regex,,,,,,Grameenphone (GP; excluded),universe12-2.1
+(?i)\bRobi\s+Axiata\b,non_panel_entity_regex,EXCLUDED_ROBI,veto_mask,regex,,,,,,Robi Axiata (ROBI; excluded),universe12-2.1
+banking sector,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+banking industry,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+commercial bank,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+commercial banks,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+private commercial bank,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+private commercial banks,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+state-owned bank,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+state-owned banks,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+state-owned commercial banks,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+scheduled bank,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+scheduled banks,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+non-performing loan,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+non-performing loans,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+defaulted loan,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+defaulted loans,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+default loan,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+default loans,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+classified loan,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+classified loans,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+bank deposit,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+bank deposits,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+bank lending,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+lending rate,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+deposit rate,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+interest rate cap,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+capital adequacy,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+provision shortfall,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+provisioning shortfall,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+bank merger,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+bank mergers,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+Islamic bank,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+Islamic banks,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+Shariah-based bank,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+Shariah-based banks,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+Association of Bankers,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+Bangladesh Association of Banks,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+call money,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+interbank,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+loan rescheduling,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+bank branches,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+bank's profit,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+banks' profit,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+operating profit,sector_strong,Banking,sector,case-insensitive,,,,,,,universe12-2.1
+NPL,sector_strong,Banking,sector,case-sensitive,,,,,,,universe12-2.1
+NPLs,sector_strong,Banking,sector,case-sensitive,,,,,,,universe12-2.1
+ABB,sector_strong,Banking,sector,case-sensitive,,,,,,,universe12-2.1
+BAB,sector_strong,Banking,sector,case-sensitive,,,,,,,universe12-2.1
+PCBs,sector_strong,Banking,sector,case-sensitive,,,,,,,universe12-2.1
+SOCBs,sector_strong,Banking,sector,case-sensitive,,,,,,,universe12-2.1
+SCBs,sector_strong,Banking,sector,case-sensitive,,,,,,,universe12-2.1
+bank,sector_generic,Banking,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+banks,sector_generic,Banking,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+banking,sector_generic,Banking,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+banker,sector_generic,Banking,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+bankers,sector_generic,Banking,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+loan,sector_generic,Banking,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+loans,sector_generic,Banking,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+deposit,sector_generic,Banking,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+deposits,sector_generic,Banking,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+credit,sector_generic,Banking,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+lender,sector_generic,Banking,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+lenders,sector_generic,Banking,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+borrower,sector_generic,Banking,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+borrowers,sector_generic,Banking,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+liquidity,sector_generic,Banking,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+Bangladesh Bank,sector_generic,Banking,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+central bank,sector_generic,Banking,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+World Bank,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+Asian Development Bank,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+Islamic Development Bank,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+Asian Infrastructure Investment Bank,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+New Development Bank,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+European Central Bank,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+European Investment Bank,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+Federal Reserve,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+Bank of England,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+Bank of Japan,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+Reserve Bank of India,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+State Bank of India,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+State Bank of Pakistan,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+People's Bank of China,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+river bank,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+riverbank,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+river banks,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+West Bank,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+food bank,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+blood bank,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+data bank,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+eye bank,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+seed bank,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+milk bank,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+tax credit,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+carbon credit,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+credit rating,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+credit ratings,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+credit to the,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+gave credit,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+take credit,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+deserve credit,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+bank of the river,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+Prime Bank Cricket Club,sector_exclusion_phrase,Banking,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+pharmaceutical industry,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+pharmaceutical sector,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+pharmaceutical company,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+pharmaceutical companies,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+pharma industry,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+pharma sector,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+pharma company,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+pharma companies,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+drug maker,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+drug makers,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+drugmaker,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+drugmakers,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+drug manufacturer,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+drug manufacturers,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+medicine manufacturer,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+medicine manufacturers,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+medicine export,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+medicine exports,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+drug export,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+drug exports,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+pharmaceutical export,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+pharmaceutical exports,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+active pharmaceutical ingredient,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+active pharmaceutical ingredients,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+API park,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+Directorate General of Drug Administration,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+Bangladesh Association of Pharmaceutical Industries,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+TRIPS waiver,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+drug administration,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+medicine prices,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+drug prices,sector_strong,Pharmaceuticals,sector,case-insensitive,,,,,,,universe12-2.1
+DGDA,sector_strong,Pharmaceuticals,sector,case-sensitive,,,,,,,universe12-2.1
+BAPI,sector_strong,Pharmaceuticals,sector,case-sensitive,,,,,,,universe12-2.1
+pharmaceutical,sector_generic,Pharmaceuticals,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+pharmaceuticals,sector_generic,Pharmaceuticals,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+pharma,sector_generic,Pharmaceuticals,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+medicine,sector_generic,Pharmaceuticals,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+medicines,sector_generic,Pharmaceuticals,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+drug,sector_generic,Pharmaceuticals,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+drugs,sector_generic,Pharmaceuticals,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+vaccine,sector_generic,Pharmaceuticals,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+vaccines,sector_generic,Pharmaceuticals,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+healthcare,sector_generic,Pharmaceuticals,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+generic,sector_generic,Pharmaceuticals,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+generics,sector_generic,Pharmaceuticals,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+antibiotic,sector_generic,Pharmaceuticals,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+antibiotics,sector_generic,Pharmaceuticals,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+patent,sector_generic,Pharmaceuticals,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+patents,sector_generic,Pharmaceuticals,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+API,sector_generic,Pharmaceuticals,sector,case-sensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+APIs,sector_generic,Pharmaceuticals,sector,case-sensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+drug trafficking,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug trafficker,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug traffickers,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug peddler,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug peddlers,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug addict,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug addicts,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug addiction,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug abuse,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug dealer,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug dealers,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug dealing,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug smuggling,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug smuggler,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug smugglers,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+anti-drug,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drugs worth,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug haul,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug racket,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug case,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug cases,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug-related,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+Department of Narcotics Control,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+narcotics,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+yaba,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+phensedyl,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+heroin,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug war,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug drive,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug drives,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drugs seized,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+seized drugs,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug syndicate,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug baron,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+drug lord,sector_exclusion_phrase,Pharmaceuticals,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+power plant,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+power plants,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+power sector,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+energy sector,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+power generation,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+electricity generation,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+power tariff,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+electricity tariff,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+electricity price,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+electricity prices,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+gas tariff,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+gas price,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+gas prices,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+fuel price,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+fuel prices,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+fuel oil,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+furnace oil,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+diesel,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+octane,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+petrol,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+liquefied natural gas,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+liquefied petroleum gas,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+Petrobangla,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+Bangladesh Power Development Board,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+Power Development Board,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+Bangladesh Petroleum Corporation,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+Bangladesh Energy Regulatory Commission,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+capacity charge,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+capacity charges,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+load-shedding,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+loadshedding,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+load shedding,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+independent power producer,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+independent power producers,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+rental power,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+quick rental,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+megawatt,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+megawatts,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+gas field,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+gas fields,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+gas transmission,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+gas distribution,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+gas supply,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+gas crisis,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+power crisis,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+energy crisis,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+fuel crisis,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+national grid,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+Rooppur,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+coal-fired,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+coal-based,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+power purchase agreement,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+power division,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+energy division,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+Ministry of Power,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+fuel import,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+oil import,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+crude oil,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+oil marketing company,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+oil marketing companies,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+power and energy,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+energy and mineral resources,sector_strong,Fuel & Power,sector,case-insensitive,,,,,,,universe12-2.1
+LNG,sector_strong,Fuel & Power,sector,case-sensitive,,,,,,,universe12-2.1
+LPG,sector_strong,Fuel & Power,sector,case-sensitive,,,,,,,universe12-2.1
+BPDB,sector_strong,Fuel & Power,sector,case-sensitive,,,,,,,universe12-2.1
+PDB,sector_strong,Fuel & Power,sector,case-sensitive,,,,,,,universe12-2.1
+BPC,sector_strong,Fuel & Power,sector,case-sensitive,,,,,,,universe12-2.1
+BERC,sector_strong,Fuel & Power,sector,case-sensitive,,,,,,,universe12-2.1
+IPP,sector_strong,Fuel & Power,sector,case-sensitive,,,,,,,universe12-2.1
+IPPs,sector_strong,Fuel & Power,sector,case-sensitive,,,,,,,universe12-2.1
+MW,sector_strong,Fuel & Power,sector,case-sensitive,,,,,,,universe12-2.1
+PPA,sector_strong,Fuel & Power,sector,case-sensitive,,,,,,,universe12-2.1
+BGFCL,sector_strong,Fuel & Power,sector,case-sensitive,,,,,,,universe12-2.1
+RPGCL,sector_strong,Fuel & Power,sector,case-sensitive,,,,,,,universe12-2.1
+FSRU,sector_strong,Fuel & Power,sector,case-sensitive,,,,,,,universe12-2.1
+OMC,sector_strong,Fuel & Power,sector,case-sensitive,,,,,,,universe12-2.1
+OMCs,sector_strong,Fuel & Power,sector,case-sensitive,,,,,,,universe12-2.1
+power,sector_generic,Fuel & Power,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+electricity,sector_generic,Fuel & Power,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+energy,sector_generic,Fuel & Power,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+fuel,sector_generic,Fuel & Power,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+fuels,sector_generic,Fuel & Power,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+gas,sector_generic,Fuel & Power,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+oil,sector_generic,Fuel & Power,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+petroleum,sector_generic,Fuel & Power,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+coal,sector_generic,Fuel & Power,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+grid,sector_generic,Fuel & Power,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+generation,sector_generic,Fuel & Power,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+kerosene,sector_generic,Fuel & Power,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+solar,sector_generic,Fuel & Power,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+renewable,sector_generic,Fuel & Power,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+utility,sector_generic,Fuel & Power,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+purchasing power,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+political power,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+power of attorney,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+superpower,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+super power,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+superpowers,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+willpower,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+manpower,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+man power,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+horsepower,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+soft power,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+power struggle,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+in power,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+come to power,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+came to power,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+comes to power,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+coming to power,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+seize power,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+seized power,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+abuse of power,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+power play,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+power base,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+power broker,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+power brokers,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+power politics,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+power-sharing,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+power sharing,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+balance of power,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+power of the people,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+edible oil,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+edible oils,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+soybean oil,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+soyabean oil,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+palm oil,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+mustard oil,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+rice bran oil,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+vegetable oil,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+cooking oil,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+olive oil,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+tear gas,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+greenhouse gas,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+greenhouse gases,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+oil painting,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+oil paintings,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+energy drink,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+energy drinks,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+energetic,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+nerve gas,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+poison gas,sector_exclusion_phrase,Fuel & Power,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+steel industry,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+steel sector,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+steel manufacturer,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+steel manufacturers,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+steel mill,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+steel mills,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+steel maker,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+steel makers,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+steelmaker,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+steelmakers,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+re-rolling mill,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+re-rolling mills,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+MS rod,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+MS rods,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+billet,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+billets,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+scrap import,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+scrap imports,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+scrap vessels,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+rod price,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+rod prices,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+steel price,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+steel prices,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+cement industry,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+cement manufacturer,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+cement manufacturers,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+cement price,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+cement prices,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+engineering sector,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+engineering industry,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+light engineering,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+automobile industry,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+automobile sector,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+auto industry,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+automobile assembling,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+automobile assembly,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+vehicle assembly,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+vehicle assembling,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+welding electrode,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+welding electrodes,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+Steel Manufacturers Association,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+shipbuilding,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+ship building,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+electrical goods,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+electronics manufacturing,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+motorcycle manufacturing,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+motorcycle manufacturers,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+induction furnace,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+construction materials,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+iron ore,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+galvanised,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+galvanized,sector_strong,Engineering,sector,case-insensitive,,,,,,,universe12-2.1
+BSMA,sector_strong,Engineering,sector,case-sensitive,,,,,,,universe12-2.1
+BACI,sector_strong,Engineering,sector,case-sensitive,,,,,,,universe12-2.1
+steel,sector_generic,Engineering,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+iron,sector_generic,Engineering,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+rod,sector_generic,Engineering,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+rods,sector_generic,Engineering,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+cement,sector_generic,Engineering,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+engineering,sector_generic,Engineering,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+automobile,sector_generic,Engineering,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+automobiles,sector_generic,Engineering,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+vehicle,sector_generic,Engineering,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+vehicles,sector_generic,Engineering,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+machinery,sector_generic,Engineering,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+manufacturing,sector_generic,Engineering,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+welding,sector_generic,Engineering,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+electrode,sector_generic,Engineering,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+electrodes,sector_generic,Engineering,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+motorcycle,sector_generic,Engineering,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+motorcycles,sector_generic,Engineering,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+scrap,sector_generic,Engineering,sector,case-insensitive,generic,,,,,generic terms never suffice alone (two-signal rule),universe12-2.1
+iron fist,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+iron lady,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+Iron Dome,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+iron hand,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+nerves of steel,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+steel nerves,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+Bangladesh University of Engineering and Technology,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+University of Engineering,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+engineering university,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+engineering universities,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+engineering student,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+engineering students,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+engineering college,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+social engineering,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+financial engineering,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+Local Government Engineering Department,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+Engineering Department,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+vehicle movement,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+vehicles movement,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+vehicular movement,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+vehicle collided,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+vehicle crash,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+vehicles were,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+road accident,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+road accidents,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+iron rod,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+iron rods,sector_exclusion_phrase,Engineering,sector,case-insensitive (masked before counting),,,,,,,universe12-2.1
+Dhaka Stock Exchange,market_anchor,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Chittagong Stock Exchange,market_anchor,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Chattogram Stock Exchange,market_anchor,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Bangladesh Securities and Exchange Commission,market_anchor,MARKET,market,case-insensitive,,,,,,,step11-1.0
+premier bourse,market_anchor,MARKET,market,case-insensitive,,,,,,,step11-1.0
+port city bourse,market_anchor,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Dhaka bourse,market_anchor,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Chattogram bourse,market_anchor,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Chittagong bourse,market_anchor,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Investment Corporation of Bangladesh,market_anchor,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Central Depository Bangladesh,market_anchor,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Dhaka stocks,market_anchor,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Dhaka shares,market_anchor,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Bangladesh stocks,market_anchor,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Bangladesh's stock market,market_anchor,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Bangladesh stock market,market_anchor,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Bangladesh capital market,market_anchor,MARKET,market,case-insensitive,,,,,,,step11-1.0
+country's capital market,market_anchor,MARKET,market,case-insensitive,,,,,,,step11-1.0
+country's stock market,market_anchor,MARKET,market,case-insensitive,,,,,,,step11-1.0
+local stock market,market_anchor,MARKET,market,case-insensitive,,,,,,,step11-1.0
+local capital market,market_anchor,MARKET,market,case-insensitive,,,,,,,step11-1.0
+DSE,market_anchor,MARKET,market,case-sensitive,,,,,,,step11-1.0
+CSE,market_anchor,MARKET,market,case-sensitive,,,,,,,step11-1.0
+DSEX,market_anchor,MARKET,market,case-sensitive,,,,,,,step11-1.0
+DS30,market_anchor,MARKET,market,case-sensitive,,,,,,,step11-1.0
+DSES,market_anchor,MARKET,market,case-sensitive,,,,,,,step11-1.0
+CASPI,market_anchor,MARKET,market,case-sensitive,,,,,,,step11-1.0
+CSCX,market_anchor,MARKET,market,case-sensitive,,,,,,,step11-1.0
+CSE30,market_anchor,MARKET,market,case-sensitive,,,,,,,step11-1.0
+BSEC,market_anchor,MARKET,market,case-sensitive,,,,,,,step11-1.0
+CDBL,market_anchor,MARKET,market,case-sensitive,,,,,,,step11-1.0
+ICB,market_anchor,MARKET,market,case-sensitive,,,,,,,step11-1.0
+stock market,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+stock markets,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+capital market,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+share market,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+stocks,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+shares,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+share prices,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+bourse,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+bourses,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+benchmark index,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+broad index,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+key index,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+prime index,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+index,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+turnover,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+market capitalisation,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+market capitalization,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+investors,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+investor,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+initial public offering,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+IPO,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+IPOs,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+listed companies,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+mutual fund,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+mutual funds,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+margin loan,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+margin loans,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+floor price,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+floor prices,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+circuit breaker,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+block trade,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+block trades,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+brokerage,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+brokerage houses,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+merchant bank,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+merchant banks,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+gainers,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+losers,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+bullish,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+bearish,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+sell-off,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+selloff,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+profit-taking,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+profit taking,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+market sentiment,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+securities regulator,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+stock exchange,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+stock exchanges,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+trading floor,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+price-earnings,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+P/E ratio,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+market regulator,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+market intermediaries,market_core,MARKET,market,case-insensitive,,,,,,,step11-1.0
+DSEX,market_core,MARKET,market,case-sensitive,,,,,,,step11-1.0
+DS30,market_core,MARKET,market,case-sensitive,,,,,,,step11-1.0
+DSES,market_core,MARKET,market,case-sensitive,,,,,,,step11-1.0
+CASPI,market_core,MARKET,market,case-sensitive,,,,,,,step11-1.0
+BSEC,market_core,MARKET,market,case-sensitive,,,,,,,step11-1.0
+IPO,market_core,MARKET,market,case-sensitive,,,,,,,step11-1.0
+P/E,market_core,MARKET,market,case-sensitive,,,,,,,step11-1.0
+Wall Street,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Dow Jones,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Nasdaq,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+S&P 500,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Nikkei,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Hang Seng,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Sensex,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Nifty,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+FTSE,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+CAC 40,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+DAX,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Shanghai Composite,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Asian stocks,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Asian shares,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Asian markets,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+European stocks,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+European shares,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+global stocks,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+global markets,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+world stocks,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+US stocks,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+U.S. stocks,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Karachi Stock Exchange,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Pakistan Stock Exchange,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Colombo Stock Exchange,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Bombay Stock Exchange,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+National Stock Exchange of India,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Tokyo Stock Exchange,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+London Stock Exchange,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+New York Stock Exchange,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Hong Kong Stock Exchange,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Shanghai Stock Exchange,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Shenzhen,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Federal Reserve,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Treasury yields,foreign_market_veto,MARKET,market,case-insensitive,,,,,,,step11-1.0
+inflation,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+GDP,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+gross domestic product,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+exchange rate,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+taka,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+remittance,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+remittances,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+foreign exchange reserve,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+foreign exchange reserves,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+forex reserve,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+forex reserves,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+reserves,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+monetary policy,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+policy rate,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+repo rate,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+budget,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+budget deficit,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+revenue collection,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+National Board of Revenue,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+export earnings,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+import payments,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+balance of payments,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+current account,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+IMF,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+International Monetary Fund,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+Annual Development Programme,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+fiscal deficit,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+economic growth,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+dollar crisis,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+dollar rate,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+treasury bills,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+treasury bonds,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+sovereign rating,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+external debt,macro,MACRO,macro,case-insensitive,,,,,,,step11-1.0
+NBR,macro,MACRO,macro,case-sensitive,,,,,,,step11-1.0
+ADP,macro,MACRO,macro,case-sensitive,,,,,,,step11-1.0
+BoP,macro,MACRO,macro,case-sensitive,,,,,,,step11-1.0
+Bangladesh,bangladesh_cue,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Bangladeshi,bangladesh_cue,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Dhaka,bangladesh_cue,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Chattogram,bangladesh_cue,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Chittagong,bangladesh_cue,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Bangladesh Bank,bangladesh_cue,MARKET,market,case-insensitive,,,,,,,step11-1.0
+Tk,bangladesh_cue,MARKET,market,case-insensitive,,,,,,,step11-1.0
+taka,bangladesh_cue,MARKET,market,case-insensitive,,,,,,,step11-1.0

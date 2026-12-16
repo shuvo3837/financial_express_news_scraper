@@ -1,0 +1,14 @@
+﻿host,capture_year,returned_rows,matching_host_urls,limit,limit_hit,status,date_from,date_to,http_status,error
+today.thefinancialexpress.com.bd,2017,1782,1780,50000,False,success,,,,
+today.thefinancialexpress.com.bd,2018,8204,8172,50000,False,success,,,,
+today.thefinancialexpress.com.bd,2019,6071,5967,50000,False,success,,,,
+today.thefinancialexpress.com.bd,2020,3562,3514,50000,False,success,,,,
+today.thefinancialexpress.com.bd,2021,4881,4881,50000,False,success,,,,
+today.thefinancialexpress.com.bd,2022,5263,5263,50000,False,success,,,,
+today.thefinancialexpress.com.bd,2023,9839,9839,50000,False,success,,,,
+today.thefinancialexpress.com.bd,2024,38490,38490,50000,False,success,,,,
+today.thefinancialexpress.com.bd,2025,37576,37576,50000,False,success,,,,
+today.thefinancialexpress.com.bd,2026,39909,39909,50000,False,success,,,,
+today.thefinancialexpress.com.bd,2016,0,0,50000,False,request_failed,20160101,20160630,503.0,"<html><head><meta charset=""UTF-8""><title>Internet Archive: Temporarily Offline</title><style>p{font-size:24px;}img{margin-bottom:2rem;}</style></head>
+<body style=""padding:30px 0;"">
+<div style=""float:"
