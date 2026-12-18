@@ -2,6 +2,59 @@
 
 Code and pipeline changes. Version strings are written into every output row (`dictionary_version`, `extractor_version`, `classify_version`, `clean_version`, `features_version`, `sentiment_method`).
 
+## 2026-12-18 21:30: final rebuild verified (D-25)
+
+- Final build: 118,182 articles; leakage audit 12 / 12 PASS; 207 tests pass.
+- `data/model2/fe_news_features_model2.csv` exported (34,524 rows).
+- Reports: `reports/FINAL_DATASET_REPORT.md` (new), `PROJECT_STATUS.md`, HANDOVER §7, `REMAINING_TASKS.md`.
+- The rebuild-6 snapshot of 2026-12-16 is superseded.
+
+## 2026-12-18: final collection, Model 2 export, human-annotation round (DECISION_LOG D-21 … D-23)
+
+### Added
+- `fe_news/model2_export.py` and CLI `export-model2`: the frozen 15-feature news panel `data/model2/fe_news_features_model2.csv`, with a manifest. It requires an all-PASS leakage audit. Tests: `tests/test_model2_export.py`.
+- `annotation-merge --pass1 --pass2 --human-names`, for the human annotation round. `docs/HUMAN_ANNOTATION_ROUND.md` documents it; the blank sheets are in `data/annotated/work/human_{development,holdout}/`, which is git-ignored.
+
+### Changed
+- `process.process()`: ordered multiprocessing pool (D-22). The output is identical to the serial run.
+- FinBERT: length-sorted batching, one model instance per process, and the append-only `score-sentiment` command (D-24). The scores are identical; scoring is about 2.5× faster.
+- Crawl: 9 workers. The primary crawl 2014-01-01 → 2026-01-31 finished on 2026-12-17: 4,413 complete days, plus 2014-08-19 with 34 of 35 articles.
+
+## 2026-12-16 (late evening): leakage audit NaN rule; rebuild 6 passes (DECISION_LOG D-20)
+
+### Changed
+- `leakage.audit_features`: NaN volume and recency values are accepted only on `not_crawled` rows; NaN on a `complete` or `partial` row is a FAIL. Non-NaN values must still match the recount.
+- Rebuild 6 passes all 12 leakage-audit checks. The daily files in `data/processed/` were regenerated from it.
+
+### Added
+- `tests/test_leakage.py::TestFeatureAuditNaN`.
+
+## 2026-12-16 (evening): approved Model 2 methodology (DECISION_LOG D-14 … D-19)
+
+### Changed
+- `timing.feature_day`: the 14:30 Asia/Dhaka cutoff is approved. New outputs:
+  - `timestamp_status` (`verified_page_timestamp` / `date_only_no_time` / `missing_date`);
+  - `calendar_status` (`verified` / `unresolved`);
+  - `alignment_reason`.
+
+  A session outside the verified calendar is now **unresolved** (no session). Before this change, a date before the calendar mapped to its first day.
+- `config/settings.json`:
+  - `timing.calendar_extension.enabled = false`: no invented Sunday–Thursday sessions (D-16; the old rule is kept for the record);
+  - new `timing.prediction_cutoff_confirmed`;
+  - new `model2.primary_start = 2014-01-01`.
+- `clean.py`: articles with a missing or conflicting publication date go to `review_news.csv` with `date_unreliable`, `in_final=False`. Before, they went to `rejected_news.csv`. `FINAL_COLUMNS` gains `timestamp_status`, `calendar_status`, `alignment_reason` and `date_raw`.
+- `features.py`: `primary_period` on every daily row. Feature rows exist only for verified sessions.
+- `build.py`: features span the verified calendar. A leakage audit runs on every build and **fails the build** on any violation.
+- Live crawl workers restarted on the primary period, 2014-01 → 2026-01. Completed days are skipped. Other months stay queued.
+
+### Added
+- `leakage.audit_features`, `leakage.contributing_articles`: feature-level reproducibility and cutoff audit → `data/processed/leakage_audit.csv`.
+- `docs/MODEL_2_METHODOLOGY.md`.
+- Tests: `TestCutoffMethodology` (10 tests in `test_timing.py`: ±1 s boundary in Dhaka and UTC, weekend, holiday, missing time or date, unresolved before and after the calendar) and `TestFeatureAudit` (3 tests in `test_leakage.py`). 202 tests in total.
+
+### Docs
+- Updated: `DECISION_LOG.md` (D-14 … D-19 appended; D-07 superseded by D-16, kept), `HANDOVER_TO_MODEL_2.md`, `REMAINING_TASKS.md`, `docs/NEWS_FEATURE_ENGINEERING.md`, `reports/ARCHIVE_FEASIBILITY_REPORT.md` (§5 appended).
+
 ## 2026-12-16: 12-stock universe, full-scale collection, classification, sentiment and features
 
 ### Changed

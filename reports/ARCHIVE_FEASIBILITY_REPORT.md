@@ -55,3 +55,11 @@ Therefore the dataset at any snapshot covers a **known subset of days**. Every d
 1. Test years 2016–2025 are all VERIFIED. No shortening of the evaluation window is required by archive availability.
 2. 2012 and Jan–Oct 2013 are training-period years whose business news is a Wayback sample. Training rows there have systematically lower `news_volume`. Use `coverage_status` (it is at best `partial` for these days) as a mask, or run a sensitivity check that starts training at 2013-11-01 or 2014-01-01. Model 1 was **not** modified. If the window changes, Model 1 must be re-run on the same window by the researcher.
 3. Re-run this gate after the CDX queue finishes. The 2014–2016 legacy months and the today-host 2016 query are the open items.
+
+## 5. Update 2026-12-16: approved methodology
+
+The researcher has decided the open question in §4 (DECISION_LOG D-14). The **primary Model 2 training period starts 2014-01-01**.
+- 2013 (PARTIAL) is used only for labelled exploratory or robustness analysis.
+- 2012 (LIMITED) is for historical reference only.
+
+The prediction cutoff is confirmed at 14:30 Asia/Dhaka (D-15). Dates outside the verified price calendar are `unresolved` (D-16). §1–§4 above are kept unchanged as the record of the evidence.

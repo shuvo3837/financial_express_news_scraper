@@ -177,10 +177,10 @@ def _annotation_merge(args):
     from .annotation_merge import run, write_disagreements
     w = project_path(args.work)
     if args.disagreements_only:
-        n = write_disagreements(w)
+        n = write_disagreements(w, args.pass1, args.pass2)
         return {"disagreements": n}, [args.work], [args.work + "/disagreements.csv"]
     r = run(w, project_path(args.key), project_path(args.labels_out), project_path(args.json_out),
-            args.date, args.sample_name)
+            args.date, args.sample_name, args.pass1, args.pass2, args.human_names)
     short = {"n": r["n"], "n_adjudicated": r["n_adjudicated"],
              "agreement": {a["field"]: a["cohen_kappa"] for a in r["agreement"] if ":" not in a["field"]}}
     return short, [args.work, args.key], [args.labels_out, args.json_out]
@@ -192,6 +192,19 @@ def _build_dataset(args):
     r = build(date.fromisoformat(args.end) if args.end else None, use_finbert=not args.no_finbert,
               skip_process=args.skip_process)
     return r, [str(registry.db_path()), settings()["paths"]["raw_html"]],         ["data/raw", "data/clean", "data/processed", "data/interim/build"]
+
+
+def _export_model2(args):
+    from pathlib import Path
+    from .model2_export import export
+    r = export(Path(args.out) if args.out else None)
+    return r, ["data/processed"], ["data/model2"]
+
+
+def _score_sentiment(args):
+    from .sentiment_parallel import run
+    return run(procs=args.procs, threads=args.threads), ["data/clean/final_news_2012_2026.csv"], \
+        ["data/interim/build/sentiment_cache.csv", "data/interim/build/sentiment_shards"]
 
 
 def register(sub):
@@ -216,12 +229,20 @@ def register(sub):
     s.add_argument("--work", required=True); s.add_argument("--key"); s.add_argument("--labels-out")
     s.add_argument("--json-out"); s.add_argument("--date", default="2026-12-16"); s.add_argument("--sample-name", default="")
     s.add_argument("--disagreements-only", action="store_true")
+    s.add_argument("--pass1", default="ai_annotator_1.csv"); s.add_argument("--pass2", default="ai_annotator_2.csv")
+    s.add_argument("--human-names", default="", help="set for HUMAN passes, e.g. 'annotator A; annotator B'")
     s.set_defaults(func=_annotation_merge)
     s = sub.add_parser("build-dataset", help="end-to-end: process -> clean -> sentiment -> raw/clean/processed files + daily features")
     s.add_argument("--end", help="last publication date to keep (default today)")
     s.add_argument("--no-finbert", action="store_true", help="LM only (fast smoke run; selected method then has no labels)")
     s.add_argument("--skip-process", action="store_true", help="reuse data/interim/build/all_extracted.csv")
     s.set_defaults(func=_build_dataset)
+    s = sub.add_parser("score-sentiment", help="fill the sentiment cache for the current final file (resumable; D-24)")
+    s.add_argument("--procs", type=int, default=1); s.add_argument("--threads", type=int, default=10)
+    s.set_defaults(func=_score_sentiment)
+    s = sub.add_parser("export-model2", help="frozen 15-feature news panel for Model 2 (requires an all-PASS leakage audit)")
+    s.add_argument("--out", help="output folder (default data/model2)")
+    s.set_defaults(func=_export_model2)
     s = sub.add_parser("refetch-alt", help="fetch an alternate Wayback capture for URLs whose capture held no article")
     s.add_argument("--input", required=True, help="extracted article CSV (process output)")
     s.add_argument("--only-failed", action="store_true")

@@ -1,0 +1,887 @@
+{
+ "written_at_utc": "2026-12-17T18:37:55+00:00",
+ "build_version": "build-1.0",
+ "note": "Snapshot of crawl state. The registry data/interim/checkpoints/fe_registry.sqlite is the authoritative, resumable checkpoint (tables crawl_days, fetch_state, cdx_batches); re-running `crawl` / `crawl-legacy` / `cdx` resumes from it.",
+ "coverage": {
+  "live_complete_days": 4505,
+  "legacy_terminal_days": 375,
+  "crawled_days": 4828,
+  "limited_days": 385
+ },
+ "fetch_state": {
+  "done": 125309,
+  "failed": 587
+ },
+ "crawl_days_by_status": {
+  "complete": 4505,
+  "incomplete": 1
+ },
+ "crawl_months": [
+  {
+   "month": "2012-01",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2012-12",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2013-11",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2014-01",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2014-02",
+   "days": 28,
+   "complete": 28
+  },
+  {
+   "month": "2014-03",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2014-04",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2014-05",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2014-06",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2014-07",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2014-08",
+   "days": 31,
+   "complete": 30
+  },
+  {
+   "month": "2014-09",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2014-10",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2014-11",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2014-12",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2015-01",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2015-02",
+   "days": 28,
+   "complete": 28
+  },
+  {
+   "month": "2015-03",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2015-04",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2015-05",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2015-06",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2015-07",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2015-08",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2015-09",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2015-10",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2015-11",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2015-12",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2016-01",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2016-02",
+   "days": 29,
+   "complete": 29
+  },
+  {
+   "month": "2016-03",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2016-04",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2016-05",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2016-06",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2016-07",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2016-08",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2016-09",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2016-10",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2016-11",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2016-12",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2017-01",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2017-02",
+   "days": 28,
+   "complete": 28
+  },
+  {
+   "month": "2017-03",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2017-04",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2017-05",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2017-06",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2017-07",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2017-08",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2017-09",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2017-10",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2017-11",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2017-12",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2018-01",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2018-02",
+   "days": 28,
+   "complete": 28
+  },
+  {
+   "month": "2018-03",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2018-04",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2018-05",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2018-06",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2018-07",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2018-08",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2018-09",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2018-10",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2018-11",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2018-12",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2019-01",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2019-02",
+   "days": 28,
+   "complete": 28
+  },
+  {
+   "month": "2019-03",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2019-04",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2019-05",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2019-06",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2019-07",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2019-08",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2019-09",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2019-10",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2019-11",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2019-12",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2020-01",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2020-02",
+   "days": 29,
+   "complete": 29
+  },
+  {
+   "month": "2020-03",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2020-04",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2020-05",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2020-06",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2020-07",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2020-08",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2020-09",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2020-10",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2020-11",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2020-12",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2021-01",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2021-02",
+   "days": 28,
+   "complete": 28
+  },
+  {
+   "month": "2021-03",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2021-04",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2021-05",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2021-06",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2021-07",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2021-08",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2021-09",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2021-10",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2021-11",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2021-12",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2022-01",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2022-02",
+   "days": 28,
+   "complete": 28
+  },
+  {
+   "month": "2022-03",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2022-04",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2022-05",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2022-06",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2022-07",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2022-08",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2022-09",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2022-10",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2022-11",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2022-12",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2023-01",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2023-02",
+   "days": 28,
+   "complete": 28
+  },
+  {
+   "month": "2023-03",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2023-04",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2023-05",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2023-06",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2023-07",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2023-08",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2023-09",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2023-10",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2023-11",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2023-12",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2024-01",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2024-02",
+   "days": 29,
+   "complete": 29
+  },
+  {
+   "month": "2024-03",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2024-04",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2024-05",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2024-06",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2024-07",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2024-08",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2024-09",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2024-10",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2024-11",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2024-12",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2025-01",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2025-02",
+   "days": 28,
+   "complete": 28
+  },
+  {
+   "month": "2025-03",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2025-04",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2025-05",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2025-06",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2025-07",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2025-08",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2025-09",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2025-10",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2025-11",
+   "days": 30,
+   "complete": 30
+  },
+  {
+   "month": "2025-12",
+   "days": 31,
+   "complete": 31
+  },
+  {
+   "month": "2026-01",
+   "days": 31,
+   "complete": 31
+  }
+ ],
+ "legacy_months": [
+  {
+   "month": "2012-01",
+   "urls": 680,
+   "terminal": 668
+  },
+  {
+   "month": "2012-02",
+   "urls": 696,
+   "terminal": 684
+  },
+  {
+   "month": "2012-03",
+   "urls": 279,
+   "terminal": 57
+  },
+  {
+   "month": "2012-04",
+   "urls": 197,
+   "terminal": 169
+  },
+  {
+   "month": "2012-05",
+   "urls": 353,
+   "terminal": 352
+  },
+  {
+   "month": "2012-06",
+   "urls": 163,
+   "terminal": 0
+  },
+  {
+   "month": "2012-07",
+   "urls": 281,
+   "terminal": 271
+  },
+  {
+   "month": "2012-08",
+   "urls": 194,
+   "terminal": 181
+  },
+  {
+   "month": "2012-09",
+   "urls": 491,
+   "terminal": 1
+  },
+  {
+   "month": "2012-10",
+   "urls": 331,
+   "terminal": 319
+  },
+  {
+   "month": "2012-11",
+   "urls": 274,
+   "terminal": 266
+  },
+  {
+   "month": "2012-12",
+   "urls": 391,
+   "terminal": 1
+  },
+  {
+   "month": "2013-01",
+   "urls": 896,
+   "terminal": 756
+  },
+  {
+   "month": "2013-02",
+   "urls": 466,
+   "terminal": 463
+  },
+  {
+   "month": "2013-03",
+   "urls": 402,
+   "terminal": 1
+  },
+  {
+   "month": "2013-04",
+   "urls": 915,
+   "terminal": 666
+  },
+  {
+   "month": "2013-05",
+   "urls": 273,
+   "terminal": 236
+  },
+  {
+   "month": "2013-06",
+   "urls": 199,
+   "terminal": 0
+  },
+  {
+   "month": "2013-07",
+   "urls": 271,
+   "terminal": 265
+  },
+  {
+   "month": "2013-08",
+   "urls": 787,
+   "terminal": 693
+  },
+  {
+   "month": "2013-09",
+   "urls": 674,
+   "terminal": 0
+  },
+  {
+   "month": "2013-10",
+   "urls": 584,
+   "terminal": 568
+  },
+  {
+   "month": "2013-11",
+   "urls": 1076,
+   "terminal": 1076
+  },
+  {
+   "month": "2013-12",
+   "urls": 1478,
+   "terminal": 0
+  }
+ ],
+ "cdx_batches_by_status": {
+  "done": 136,
+  "failed": 170
+ }
+}

@@ -70,3 +70,32 @@ These checks are verified in `reports/FINAL_DATASET_QUALITY_REPORT.md`:
 - It does not fix wrong dates. Conflicting records are rejected, never re-dated.
 - It does not translate, summarise or rewrite text.
 - It does not impute missing articles or days.
+
+## Addendum: final rebuild, 2026-12-18 (D-17, D-25)
+
+The numbers above are from an earlier build and are kept for the record. Final rebuild:
+
+| | |
+|---|---|
+| Input records | 125,306 |
+| Final | 118,182 |
+| Rejected | 6,860 |
+| Review | 4,188 |
+
+**Reject reasons:**
+
+| Reason | Records |
+|---|---|
+| Partial extraction | 5,257 |
+| No page publication date | 1,183 |
+| Extraction failed | 941 |
+| Listing vs page date conflict | 564 |
+| Duplicate | 352 |
+| Body too short | 205 |
+| Outside the period | 109 |
+
+**Review:** 2,247 entity flags, 1,603 unresolved duplicate candidates, 74 with both. The 264 date-unreliable records are kept **out of final** (D-17).
+
+**Deduplication:** 349 groups; 352 merged.
+
+Full details are in `reports/FINAL_DATASET_REPORT.md`.

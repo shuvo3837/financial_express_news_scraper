@@ -126,7 +126,27 @@ def build_row(r: sqlite3.Row, originals: list[str]) -> dict:
     return row
 
 
-def process(con: sqlite3.Connection, out_csv: Path, log_csv: Path, where: str = "", params: tuple = ()) -> dict:
+def _safe_build(item: tuple) -> tuple[dict, str]:
+    """Worker for the parallel pool: (row-dict, originals) -> (row, error). Module-level so it pickles on Windows."""
+    r, originals = item
+    try:
+        return build_row(r, originals), ""
+    except Exception as exc:  # noqa: BLE001 - recorded in the row, as in the serial path
+        row = {c: "" for c in ARTICLE_COLUMNS}
+        row.update({"article_id": article_id(r["canonical_url"]), "canonical_url": r["canonical_url"],
+                    "raw_html_path": r["raw_path"], "extraction_status": "failed",
+                    "extraction_error": f"exception:{type(exc).__name__}:{exc}", "review_status": "needs_review",
+                    "pipeline_version": PIPELINE_VERSION})
+        return row, f"{type(exc).__name__}: {exc}"
+
+
+def process(con: sqlite3.Connection, out_csv: Path, log_csv: Path, where: str = "", params: tuple = (),
+            workers: int | None = None) -> dict:
+    """Extract every fetched page. workers > 1 uses an ORDERED process pool (imap), so the output rows and their
+    order are identical to the serial run; only wall-clock time changes. Default: cpu_count - 2."""
+    import os
+    if workers is None:
+        workers = max(1, (os.cpu_count() or 2) - 2)
     sql = f"""SELECT u.*, f.fetch_url, f.via, f.capture_timestamp, f.http_status, f.final_url, f.content_type,
                      f.raw_path, f.content_sha1, f.fetched_at
               FROM fetch_state s JOIN fetches f ON f.fetch_id = s.last_fetch_id
@@ -143,21 +163,27 @@ def process(con: sqlite3.Connection, out_csv: Path, log_csv: Path, where: str = 
         lw = csv.writer(fl)
         lw.writerow(["article_id", "canonical_url", "raw_html_path", "layout", "extraction_status", "extraction_error",
                      "publication_date", "date_source", "time_source", "article_text_length", "logged_at"])
-        for r in con.execute(sql, params).fetchall():
+        def items():
+            for r in con.execute(sql, params).fetchall():
+                originals = [x[0] for x in con.execute(
+                    "SELECT original_url FROM url_sightings WHERE canonical_url=? ORDER BY seen_at, original_url",
+                    (r["canonical_url"],))]
+                yield dict(r), originals
+
+        if workers > 1:
+            import multiprocessing as mp
+            pool = mp.get_context("spawn").Pool(workers)
+            results = pool.imap(_safe_build, list(items()), chunksize=32)  # list: sqlite must stay on this thread
+        else:
+            pool, results = None, map(_safe_build, items())
+        try:
+          for row, err in results:
             stats["rows_read"] += 1
-            originals = [x[0] for x in con.execute(
-                "SELECT original_url FROM url_sightings WHERE canonical_url=? ORDER BY seen_at, original_url",
-                (r["canonical_url"],))]
-            try:
-                row = build_row(r, originals)
-            except Exception as exc:
-                log.exception("processing failed for %s", r["canonical_url"])
+            if err:
+                log.error("processing failed for %s: %s", row["canonical_url"], err)
                 stats["exceptions"] += 1
-                row = {c: "" for c in ARTICLE_COLUMNS}
-                row.update({"article_id": article_id(r["canonical_url"]), "canonical_url": r["canonical_url"],
-                            "raw_html_path": r["raw_path"], "extraction_status": "failed",
-                            "extraction_error": f"exception:{type(exc).__name__}:{exc}", "review_status": "needs_review",
-                            "pipeline_version": PIPELINE_VERSION})
+            if stats["rows_read"] % 5000 == 0:
+                log.info("process: %d rows", stats["rows_read"])
             w.writerow(row)
             stats["rows_written"] += 1
             stats[f"extraction_{row['extraction_status'] or 'failed'}"] = stats.get(f"extraction_{row['extraction_status'] or 'failed'}", 0) + 1
@@ -165,4 +191,8 @@ def process(con: sqlite3.Connection, out_csv: Path, log_csv: Path, where: str = 
                          row["extraction_status"], row["extraction_error"], row["publication_date"],
                          row["date_source"], row["time_source"], row["article_text_length"],
                          datetime.now().isoformat(timespec="seconds")])
+        finally:
+            if pool is not None:
+                pool.close()
+                pool.join()
     return stats

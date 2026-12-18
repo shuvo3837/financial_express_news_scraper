@@ -46,15 +46,21 @@ def merge(a1: pd.DataFrame, a2: pd.DataFrame, adj: pd.DataFrame | None) -> pd.Da
     return final
 
 
-def write_disagreements(work: Path) -> int:
-    a1, a2 = load(work / "ai_annotator_1.csv"), load(work / "ai_annotator_2.csv")
+def write_disagreements(work: Path, pass1: str = "ai_annotator_1.csv", pass2: str = "ai_annotator_2.csv") -> int:
+    a1, a2 = load(work / pass1), load(work / pass2)
     d = disagreements(a1, a2)
     d.to_csv(work / "disagreements.csv", index=False, encoding="utf-8-sig")
     return len(d)
 
 
-def run(work: Path, key_csv: Path, labels_out: Path, json_out: Path, date: str, sample_name: str) -> dict:
-    a1, a2 = load(work / "ai_annotator_1.csv"), load(work / "ai_annotator_2.csv")
+HUMAN_LABEL_SOURCE = ("HUMAN annotation: two independent blind annotators ({names}) + adjudication ({date}). "
+                      "Annotators did not see each other's labels or any model output.")
+
+
+def run(work: Path, key_csv: Path, labels_out: Path, json_out: Path, date: str, sample_name: str,
+        pass1: str = "ai_annotator_1.csv", pass2: str = "ai_annotator_2.csv", human_names: str = "") -> dict:
+    """human_names non-empty => the passes are HUMAN files and label_source says so (plan v4 §4.5)."""
+    a1, a2 = load(work / pass1), load(work / pass2)
     adj_p = work / "adjudication.csv"
     adj = pd.read_csv(adj_p, dtype=str, keep_default_na=False).set_index("ann_id") if adj_p.exists() else None
     key = pd.read_csv(key_csv, dtype=str, keep_default_na=False)
@@ -73,7 +79,7 @@ def run(work: Path, key_csv: Path, labels_out: Path, json_out: Path, date: str, 
     out["adjudicated"] = final["adjudicated"].reindex(out.ann_id).values
     out["adjudication_note"] = final["adjudication_note"].reindex(out.ann_id).values
     out["sample"] = sample_name
-    out["label_source"] = LABEL_SOURCE.format(date=date)
+    out["label_source"] = (HUMAN_LABEL_SOURCE.format(names=human_names, date=date) if human_names else LABEL_SOURCE.format(date=date))
     for f in FIELDS:
         out[f"human_reviewer_{f}"] = ""
     out["human_reviewer_id"] = ""
@@ -81,7 +87,7 @@ def run(work: Path, key_csv: Path, labels_out: Path, json_out: Path, date: str, 
     out.to_csv(labels_out, index=False, encoding="utf-8-sig")
 
     res = {"sample": sample_name, "n": len(final), "n_adjudicated": int(final.adjudicated.sum()),
-           "label_source": LABEL_SOURCE.format(date=date),
+           "label_source": (HUMAN_LABEL_SOURCE.format(names=human_names, date=date) if human_names else LABEL_SOURCE.format(date=date)),
            "agreement": agreement(a1, a2),
            "classifier_frozen_tags": evaluate_classifier(final, key),
            "classifier_current_tagger": evaluate_classifier(final, key, retag_current=True),

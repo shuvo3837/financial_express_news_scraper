@@ -104,17 +104,24 @@ class FinBert:
         self.labels = [self.model.config.id2label[i].lower() for i in range(self.model.config.num_labels)]
         self.batch_size = batch_size
         self.model_name = model_name
-        torch.set_num_threads(max(1, (os.cpu_count() or 2) - 1))
+        torch.set_num_threads(int(os.environ.get("FE_TORCH_THREADS", 0)) or max(1, (os.cpu_count() or 2) - 1))
 
     def probs(self, texts: list[str]) -> list[dict[str, float]]:
-        out = []
-        for i in range(0, len(texts), self.batch_size):
-            enc = self.tok(texts[i:i + self.batch_size], padding=True, truncation=True, max_length=128,
+        """Length-sorted batching (D-24): texts are batched by token length so padding is minimal, then the
+        results are returned in the original order. Padded positions are masked, so each text's probabilities
+        are the same as with unsorted batching (to float rounding); only the speed changes."""
+        lengths = [len(x) for x in self.tok(texts, truncation=True, max_length=128)["input_ids"]] if texts else []
+        order = sorted(range(len(texts)), key=lambda k: lengths[k])
+        res: list[dict[str, float] | None] = [None] * len(texts)
+        for i in range(0, len(order), self.batch_size):
+            idx = order[i:i + self.batch_size]
+            enc = self.tok([texts[k] for k in idx], padding=True, truncation=True, max_length=128,
                            return_tensors="pt")
             with self.torch.no_grad():
                 pr = self.torch.softmax(self.model(**enc).logits, dim=-1).tolist()
-            out.extend({self.labels[j]: row[j] for j in range(len(self.labels))} for row in pr)
-        return out
+            for k, row in zip(idx, pr):
+                res[k] = {self.labels[j]: row[j] for j in range(len(self.labels))}
+        return res
 
     def article(self, headline: str, body: str) -> dict:
         return self.articles([(headline, body)])[0]

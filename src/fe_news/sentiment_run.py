@@ -16,6 +16,17 @@ from . import settings
 from .sentiment import SENTIMENT_VERSION, FinBert, lm_sentiment
 
 
+_FB = None
+
+
+def _finbert():
+    """One FinBERT instance per process (loading it costs seconds; scores do not depend on the instance)."""
+    global _FB
+    if _FB is None:
+        _FB = FinBert()
+    return _FB
+
+
 def score_frame(df: pd.DataFrame, text_col: str, headline_col: str = "headline", use_finbert: bool = True,
                 batch: int = 64, progress=None) -> pd.DataFrame:
     out = df.copy()
@@ -25,7 +36,7 @@ def score_frame(df: pd.DataFrame, text_col: str, headline_col: str = "headline",
         out.loc[has, f"lm_{c}" if not c.startswith("lm_") else c] = lm[c]
     out = out.rename(columns={"lm_sentiment_label": "sentiment_lm_label", "lm_sentiment_score": "sentiment_lm_score"})
     if use_finbert:
-        fb = FinBert()
+        fb = _finbert()
         idx = list(out[has].index)
         res = []
         for i in range(0, len(idx), batch):

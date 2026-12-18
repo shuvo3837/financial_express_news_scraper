@@ -43,8 +43,11 @@
       "start": "2012-01-01",
       "end": "2026-12-31",
       "rule": "sun_thu_unverified",
-      "_note": "2026-12-16: price files cover 2012-10-01..2026-01-22 only. Outside that range Sunday-Thursday days are added and flagged feature_day_calendar_verified=False (public holidays unknown). Replace with an official DSE calendar when available."
-    }
+      "_note": "2026-12-16: price files cover 2012-10-01..2026-01-22 only. Outside that range Sunday-Thursday days are added and flagged feature_day_calendar_verified=False (public holidays unknown). Replace with an official DSE calendar when available.",
+      "enabled": false,
+      "_note_2026_12_16_methodology": "DISABLED 2026-12-16 (DECISION_LOG D-16, Model 2 methodology update): dates outside the verified price calendar are NOT given invented Sun-Thu sessions; articles there get calendar_status='unresolved' and no session. The previous rule is kept above for the record."
+    },
+    "prediction_cutoff_confirmed": "14:30 Asia/Dhaka, approved 2026-12-16 (DECISION_LOG D-15)"
   },
   "hosts": {
     "today": {
@@ -113,7 +116,7 @@
       1.0,
       2.0
     ],
-    "_crawl_delay_note": "Full-scale crawl (fe_news.crawl), 2026-12-16: per-worker pause between requests on the live site. Measured server latency is ~1.4 s per article page and ~3 s per archive page, so one worker issues at most ~1 request per 2.5-4.5 s; three workers stay at or below ~1 request/second in aggregate. robots.txt (checked 2026-12-16): 'User-agent: * Allow: /', no Crawl-delay.",
+    "_crawl_delay_note": "Full-scale crawl (fe_news.crawl), 2026-12-16: per-worker pause between requests on the live site. Measured server latency is ~1.4 s per article page and ~3 s per archive page, so one worker issues at most ~1 request per 2.5-4.5 s; three workers stay at or below ~1 request/second in aggregate. robots.txt (checked 2026-12-16): 'User-agent: * Allow: /', no Crawl-delay. 2026-12-16 23:25: raised from 3 to 6 workers (same per-worker delay) after 184 crawled days with 0 errors; aggregate at or below ~2 requests/second; 429/5xx trigger exponential backoff with Retry-After; drop back to 3 workers if throttling appears. 2026-12-17 00:35: raised to 9 workers (ceiling; aggregate at or below ~3 requests/second) after 444 more days with 0 HTTP errors.",
     "wayback_delay_seconds": [
       3.0,
       5.0
@@ -194,5 +197,9 @@
       "uncertain"
     ],
     "_finbert_scope_note": "FinBERT is run only for articles whose financial_relevance is in this list (features use 'relevant' only). Irrelevant articles get the LM lexicon output only and an EMPTY sentiment_label/score (selected method not run). Reason: ~65% of collected articles are irrelevant; FinBERT costs ~1.6 s/article on CPU. Set to [\"relevant\",\"uncertain\",\"irrelevant\"] to score everything."
+  },
+  "model2": {
+    "primary_start": "2014-01-01",
+    "_note": "Approved 2026-12-16 (DECISION_LOG D-14). primary_end = last verified calendar day (market data end, 2026-01-22). 2012-2013 news is kept in the archive but flagged primary_period=False."
   }
 }

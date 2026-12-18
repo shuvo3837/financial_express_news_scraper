@@ -26,7 +26,7 @@ def load_calendar(extend: bool = True) -> TradingCalendar:
     files = [Path(p) for p in glob.glob(src.split(" (")[0])]
     cal = TradingCalendar.from_price_csvs(files, time(hh, mm))
     ext = t.get("calendar_extension")
-    if extend and ext:
+    if extend and ext and ext.get("enabled", True):
         cal = cal.extended(date.fromisoformat(ext["start"]), date.fromisoformat(ext["end"]))
     return cal
 

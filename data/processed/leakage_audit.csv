@@ -1,0 +1,13 @@
+﻿check,description,violations,examples,result
+contributing_timed_article_after_cutoff,publication_datetime later than close of its feature day,0,,PASS
+contributing_date_only_not_previous_day,date-only article mapped to its own publication day under the primary rule,0,,PASS
+contributing_feature_day_without_page_date,feature day assigned without a page publication date (capture/epoch leak),0,,PASS
+contributing_feature_day_not_trading_day,feature day absent from the trading calendar,0,,PASS
+contributing_sensitivity_later_than_primary,same-day sensitivity day later than primary day,0,,PASS
+feature_row_outside_verified_calendar,daily feature row on a date that is not a verified DSE trading day,0,,PASS
+stock_volume_not_reproducible,stock news_volume differs from a recount of articles assigned to that session,0,,PASS
+stock_recency_uses_other_than_past_window,recency_window_volume differs from a recount over the 7 sessions ending at t (future or wrong days),0,,PASS
+sector_volume_not_reproducible,sector news_volume differs from recount,0,,PASS
+sector_recency_uses_other_than_past_window,sector recency window differs from recount,0,,PASS
+market_volume_not_reproducible,market_news_volume differs from recount,0,,PASS
+market_recency_uses_other_than_past_window,market recency window differs from recount,0,,PASS

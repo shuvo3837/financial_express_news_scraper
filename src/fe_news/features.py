@@ -34,7 +34,8 @@ RECENCY_HALFLIFE = 3.0      # trading days; fixed a priori
 STOCK_COLS = ["date", "ticker", "sector", "news_volume", "positive_count", "negative_count", "neutral_count",
               "avg_sentiment", "net_sentiment", "pos_neg_balance", "sentiment_intensity",
               "recency_weighted_sentiment", "recency_window_volume", "has_news",
-              "source_days_total", "source_days_crawled", "coverage_status", "calendar_verified", "features_version"]
+              "source_days_total", "source_days_crawled", "coverage_status", "calendar_verified", "primary_period",
+              "features_version"]
 
 
 def _split(v) -> list[str]:
@@ -48,7 +49,7 @@ def _truthy(v) -> bool:
 
 
 def coverage_table(cal: TradingCalendar, crawled_dates: set[date], start: date, end: date,
-                   limited_dates: set[date] | None = None) -> pd.DataFrame:
+                   limited_dates: set[date] | None = None, primary_start: date | None = None) -> pd.DataFrame:
     """limited_dates: dates that were collected but whose SOURCE is known to be incomplete
     (2012-2013 legacy domain: only what the Wayback Machine captured). They count as crawled,
     but a day that depends on one can be at best `partial`, never `complete`."""
@@ -68,7 +69,8 @@ def coverage_table(cal: TradingCalendar, crawled_dates: set[date], start: date, 
         if status == "complete" and any(x in limited_dates for x in src):
             status = "partial"
         rows.append({"date": t.isoformat(), "source_days_total": len(src), "source_days_crawled": n_c,
-                     "coverage_status": status, "calendar_verified": cal.is_verified(t)})
+                     "coverage_status": status, "calendar_verified": cal.is_verified(t),
+                     "primary_period": bool(primary_start is not None and t >= primary_start)})
         prev = t
     return pd.DataFrame(rows)
 
@@ -123,6 +125,7 @@ def _panel(arts: pd.DataFrame, keys: list[str], key_name: str, cov: pd.DataFrame
             r["has_news"] = int(r["news_volume"] > 0)
             r.update({"source_days_total": c.source_days_total, "source_days_crawled": c.source_days_crawled,
                       "coverage_status": c.coverage_status, "calendar_verified": c.calendar_verified,
+                      "primary_period": c.primary_period,
                       "features_version": FEATURES_VERSION})
             if c.coverage_status == "not_crawled" and r["news_volume"] == 0:
                 for f in ("news_volume", "positive_count", "negative_count", "neutral_count", "has_news",
@@ -133,12 +136,13 @@ def _panel(arts: pd.DataFrame, keys: list[str], key_name: str, cov: pd.DataFrame
 
 
 def build_features(articles: pd.DataFrame, cal: TradingCalendar, crawled_dates: set[date], start: date, end: date,
-                   tickers: dict[str, str], limited_dates: set[date] | None = None) -> dict[str, pd.DataFrame]:
+                   tickers: dict[str, str], limited_dates: set[date] | None = None,
+                   primary_start: date | None = None) -> dict[str, pd.DataFrame]:
     """articles: included, de-duplicated rows with sentiment. tickers: ticker -> sector."""
     a = articles.copy()
     a = a[(a["feature_day_primary"].astype(str) != "") & (a["financial_relevance"] == "relevant")]
     a = a[a["sentiment_label"].isin(["positive", "negative", "neutral"])]
-    cov = coverage_table(cal, crawled_dates, start, end, limited_dates)
+    cov = coverage_table(cal, crawled_dates, start, end, limited_dates, primary_start)
     a = a[a["feature_day_primary"].isin(set(cov["date"]))]
 
     st = a.assign(_key=a["tickers"].apply(_split)).explode("_key")
@@ -156,7 +160,8 @@ def build_features(articles: pd.DataFrame, cal: TradingCalendar, crawled_dates: 
     market = _panel(mk, ["MARKET"], "scope", cov).drop(columns=["scope"])
     market = market.rename(columns={c: f"market_{c}" for c in market.columns
                                     if c not in ("date", "source_days_total", "source_days_crawled",
-                                                 "coverage_status", "calendar_verified", "features_version")})
+                                                 "coverage_status", "calendar_verified", "primary_period",
+                                                 "features_version")})
     fin = _panel(a.assign(_key="ALL"), ["ALL"], "scope", cov).drop(columns=["scope"])
     mac = _panel(a[a["is_macro_news"].apply(_truthy)].assign(_key="MACRO"), ["MACRO"], "scope", cov).drop(columns=["scope"])
     keep = ["news_volume", "positive_count", "negative_count", "avg_sentiment", "pos_neg_balance"]

@@ -226,13 +226,30 @@ def build(end: date | None = None, use_finbert: bool = True, skip_process: bool 
     cal = load_calendar()
     from .tagging import get_tagger
     tickers = {t: c["panel_sector"] for t, c in get_tagger().companies.items()}
-    f = build_features(scored.assign(sectors=scored["sector"]), cal, crawled, date(2012, 1, 1),
-                       min(end, date(2026, 12, 31)), tickers, limited)   # final file names it `sector`
+    m2 = settings().get("model2", {})
+    primary_start = date.fromisoformat(m2["primary_start"]) if m2.get("primary_start") else None
+    feat_in = scored.assign(sectors=scored["sector"])            # final file names it `sector`
+    f = build_features(feat_in, cal, crawled, max(date(2012, 1, 1), cal.first),
+                       min(end, date(2026, 12, 31), cal.last), tickers, limited, primary_start)
+    # leakage audit (methodology 2026-12-16): every feature row must be reproducible from
+    # articles available by its session's 14:30 cutoff; the build FAILS on any violation
+    from .features import RECENCY_WINDOW
+    from .leakage import audit_features
+    audit = pd.DataFrame(audit_features(
+        feat_in.assign(publication_datetime=feat_in["publication_timestamp"],
+                       publication_time=feat_in["publication_timestamp"]), f, cal, RECENCY_WINDOW))
+    audit.to_csv(proc / "leakage_audit.csv", index=False, encoding="utf-8-sig")
+    res["leakage_audit"] = dict(zip(audit.check, audit.result))
+    if (audit.result != "PASS").any():
+        (work / "build_result.json").write_text(json.dumps(res, indent=1, default=str), encoding="utf-8")
+        raise RuntimeError("leakage audit FAILED: " + "; ".join(audit[audit.result != "PASS"].check))
     for name, fn in (("stock", "daily_stock_sentiment.csv"), ("sector", "daily_sector_sentiment.csv"),
                      ("market", "daily_market_sentiment.csv"), ("coverage", "daily_coverage.csv")):
         f[name].to_csv(proc / fn, index=False, encoding="utf-8-sig")
     cov = f["coverage"]
     res["features"] = {"version": FEATURES_VERSION, "trading_days": len(cov),
+                       "calendar": f"{cal.first}..{cal.last}", "primary_start": str(primary_start),
+                       "primary_coverage_status": cov[cov.primary_period].coverage_status.value_counts().to_dict(),
                        "coverage_status": cov.coverage_status.value_counts().to_dict(), **cstats,
                        "stock_days_with_news": int((f["stock"].news_volume.fillna(0) > 0).sum())}
     (work / "build_result.json").write_text(json.dumps(res, indent=1, default=str), encoding="utf-8")

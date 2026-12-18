@@ -1,0 +1,171 @@
+{
+ "export_version": "model2-export-1.0",
+ "created": "2026-12-18T21:08:30",
+ "file": "data/model2/fe_news_features_model2.csv",
+ "sha256": "c02bf128b6dbf65e1cb2b8b6fd5e5ae449970c406dc68fc8ec49af02582913ea",
+ "join_key": "date == Model 2 trading_date, ticker",
+ "primary_start": "2014-01-01",
+ "date_range": [
+  "2014-01-01",
+  "2026-01-22"
+ ],
+ "rows": 34524,
+ "tickers": [
+  "ACI",
+  "AFTABAUTO",
+  "BDWELDING",
+  "BRACBANK",
+  "BSRMSTEEL",
+  "CITYBANK",
+  "JAMUNAOIL",
+  "PADMAOIL",
+  "PRIMEBANK",
+  "RENATA",
+  "SQURPHARMA",
+  "TITASGAS"
+ ],
+ "features": [
+  "stock_news_volume",
+  "stock_has_news",
+  "stock_avg_sentiment",
+  "stock_recency_weighted_sentiment",
+  "stock_recency_window_volume",
+  "sector_news_volume",
+  "sector_has_news",
+  "sector_avg_sentiment",
+  "sector_recency_weighted_sentiment",
+  "sector_recency_window_volume",
+  "market_news_volume",
+  "market_has_news",
+  "market_avg_sentiment",
+  "market_recency_weighted_sentiment",
+  "market_recency_window_volume"
+ ],
+ "flags": [
+  "news_coverage_status",
+  "news_features_available"
+ ],
+ "coverage_rows": {
+  "complete": 34500,
+  "not_crawled": 24
+ },
+ "density_on_available_rows": {
+  "stock_has_news_share": 0.1072,
+  "sector_has_news_share": 0.6386,
+  "market_has_news_share": 0.9464,
+  "stock_has_news_by_ticker": {
+   "ACI": 0.103,
+   "AFTABAUTO": 0.0136,
+   "BDWELDING": 0.0087,
+   "BRACBANK": 0.3374,
+   "BSRMSTEEL": 0.0365,
+   "CITYBANK": 0.1913,
+   "JAMUNAOIL": 0.0261,
+   "PADMAOIL": 0.0264,
+   "PRIMEBANK": 0.2184,
+   "RENATA": 0.049,
+   "SQURPHARMA": 0.1687,
+   "TITASGAS": 0.1068
+  }
+ },
+ "by_year": [
+  {
+   "year": "2014",
+   "rows": 2856,
+   "available": 2832,
+   "stock_news_days": 133
+  },
+  {
+   "year": "2015",
+   "rows": 2928,
+   "available": 2928,
+   "stock_news_days": 169
+  },
+  {
+   "year": "2016",
+   "rows": 2892,
+   "available": 2892,
+   "stock_news_days": 302
+  },
+  {
+   "year": "2017",
+   "rows": 2976,
+   "available": 2976,
+   "stock_news_days": 359
+  },
+  {
+   "year": "2018",
+   "rows": 2904,
+   "available": 2904,
+   "stock_news_days": 374
+  },
+  {
+   "year": "2019",
+   "rows": 2844,
+   "available": 2844,
+   "stock_news_days": 337
+  },
+  {
+   "year": "2020",
+   "rows": 2496,
+   "available": 2496,
+   "stock_news_days": 309
+  },
+  {
+   "year": "2021",
+   "rows": 2880,
+   "available": 2880,
+   "stock_news_days": 278
+  },
+  {
+   "year": "2022",
+   "rows": 2928,
+   "available": 2928,
+   "stock_news_days": 292
+  },
+  {
+   "year": "2023",
+   "rows": 2928,
+   "available": 2928,
+   "stock_news_days": 321
+  },
+  {
+   "year": "2024",
+   "rows": 2820,
+   "available": 2820,
+   "stock_news_days": 362
+  },
+  {
+   "year": "2025",
+   "rows": 2880,
+   "available": 2880,
+   "stock_news_days": 432
+  },
+  {
+   "year": "2026",
+   "rows": 192,
+   "available": 192,
+   "stock_news_days": 29
+  }
+ ],
+ "sources": {
+  "stock": {
+   "file": "data/processed/daily_stock_sentiment.csv",
+   "sha256": "ee6153c9bc61d8da96e4256651974f1a8da35cf4775839d7d077531a0e897fa2"
+  },
+  "sector": {
+   "file": "data/processed/daily_sector_sentiment.csv",
+   "sha256": "cacd28b9f2c4a4d73d79730ad6de0c79142a11aec2e6c2490cf90c187b63ca91"
+  },
+  "market": {
+   "file": "data/processed/daily_market_sentiment.csv",
+   "sha256": "b89207c37512f6bce990d82c27c26b2611b50267d96e62745f8d16507e57a610"
+  }
+ },
+ "leakage_audit": {
+  "file": "data/processed/leakage_audit.csv",
+  "sha256": "6803291434a23cfd89673998bf053c236b836062ce90a31ae618eb8fa966c919",
+  "all_pass": true
+ },
+ "sentiment_validation": "AI-adjudicated labels only (no human annotators); see reports/SENTIMENT_VALIDATION_REPORT.md"
+}

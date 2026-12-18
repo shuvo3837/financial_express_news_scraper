@@ -50,6 +50,7 @@ FINAL_COLUMNS = [
     "financial_relevance", "relevance_confidence", "classification_reason",
     "sentiment_label", "sentiment_score", "sentiment_method", "extraction_status",
     "feature_day_primary", "feature_day_same_day_sensitivity", "feature_day_calendar_verified", "timing_rule",
+    "timestamp_status", "calendar_status", "alignment_reason", "date_raw",
     "source_host", "url_family", "fetch_via", "retrieval_timestamp", "later_edit_risk", "body_sha1",
     "article_text_length", "duplicate_group_id", "n_duplicates_merged", "review_flags", "non_panel_entities",
     "dictionary_version", "extractor_version", "classify_version", "clean_version",
@@ -113,6 +114,13 @@ def run(articles_csv: Path, work_dir: Path, out_dir: Path, end: date) -> dict:
         a[c] = a[c] if c in a.columns else ""
     a["clean_version"] = CLEAN_VERSION
     a["reject_reason"] = a.apply(lambda r: reject_reason(r, end), axis=1)
+    # Methodology 2026-12-16: an otherwise valid article whose publication date is missing or
+    # unreliable is kept in the REVIEW dataset (excluded from final / features), not rejected.
+    DATE_UNRELIABLE = {"no_page_publication_date", "listing_vs_page_date_conflict", "unparseable_publication_date"}
+    rs = a.reject_reason.str.split(";").map(lambda xs: {x.split(":")[0] for x in xs if x})
+    date_review = rs.map(lambda s: bool(s) and s <= DATE_UNRELIABLE) & (a.extraction_status == "ok")
+    a.loc[date_review, "reject_reason"] = ""
+    a["date_review_flag"] = date_review.map(lambda v: "date_unreliable" if v else "")
     rej = a[a.reject_reason != ""].copy()
     ok = a[a.reject_reason == ""].copy()
 
@@ -121,6 +129,9 @@ def run(articles_csv: Path, work_dir: Path, out_dir: Path, end: date) -> dict:
     review_rows = []
     for r in ok.itertuples(index=False):
         reasons, exclude = [], False
+        if r.date_review_flag:
+            reasons.append("date_unreliable:" + (str(getattr(r, "exclusion_reason", "")) or "date"))
+            exclude = True
         if str(getattr(r, "weekday_mismatch", "")).lower() in ("true", "1"):
             reasons.append("weekday_mismatch_in_page_date")
             exclude = True

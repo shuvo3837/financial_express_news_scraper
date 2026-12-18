@@ -94,30 +94,56 @@ def _parse_dt(s: str) -> datetime | None:
 
 def feature_day(cal: TradingCalendar, publication_date: str, publication_time: str = "",
                 publication_datetime: str = "") -> dict:
-    """Return the trading days an article may first be used on, with the rule applied.
+    """Assign the trading session whose 14:30 Asia/Dhaka cutoff an article is available for
+    (Model 2 methodology, DECISION_LOG D-14/D-15).
 
-    Output keys: feature_day_primary, feature_day_same_day_sensitivity,
-    timing_rule ('timed' | 'date_only' | 'no_date'), timing_note.
+    Output keys: feature_day_primary, feature_day_same_day_sensitivity, timing_rule
+    ('timed' | 'date_only' | 'no_date'), timing_note, timestamp_status
+    ('verified_page_timestamp' | 'date_only_no_time' | 'missing_date'), calendar_status
+    ('verified' | 'unresolved' | ''), alignment_reason.
+
+    Rules: a timed article published at or before 14:30 on a trading day belongs to that day;
+    after 14:30, or on a weekend/holiday, to the next trading day. A date-only article is never
+    assumed available before 14:30: it goes to the first trading day AFTER its date. If the
+    session cannot be determined from the VERIFIED calendar (publication date before its first
+    day, or no verified session after it), no session is assigned (calendar_status='unresolved').
     """
-    out = {"feature_day_primary": "", "feature_day_same_day_sensitivity": "", "timing_rule": "no_date", "timing_note": ""}
+    out = {"feature_day_primary": "", "feature_day_same_day_sensitivity": "", "timing_rule": "no_date",
+           "timing_note": "", "timestamp_status": "missing_date", "calendar_status": "", "alignment_reason": ""}
     if not publication_date:
         out["timing_note"] = "no publication date: article excluded from features"
+        out["alignment_reason"] = "missing publication date: excluded from timestamp-sensitive features"
         return out
     d = date.fromisoformat(publication_date[:10])
     dt = _parse_dt(publication_datetime) if (publication_time and publication_datetime) else None
     if dt is not None:
-        out["timing_rule"] = "timed"
+        out["timing_rule"], out["timestamp_status"] = "timed", "verified_page_timestamp"
         t = cal.first_on_or_after(dt.date())
-        if t is not None and dt > cal.close_dt(t):
+        if t is not None and t == dt.date() and dt <= cal.close_dt(t):
+            reason = "published at or before 14:30 Asia/Dhaka on a trading day: same session"
+        elif t is not None and t == dt.date():
             t = cal.first_after(t)
+            reason = "published after 14:30 Asia/Dhaka: next trading session"
+        else:
+            reason = "published on a non-trading day (weekend/holiday): next trading session"
         out["feature_day_primary"] = out["feature_day_same_day_sensitivity"] = t.isoformat() if t else ""
         if t and t != dt.date():
             out["timing_note"] = "after close or non-trading day -> next trading day"
+        day0 = dt.date()
     else:
-        out["timing_rule"] = "date_only"
-        p, s = cal.first_after(d), cal.first_on_or_after(d)
+        out["timing_rule"], out["timestamp_status"] = "date_only", "date_only_no_time"
+        p, s_ = cal.first_after(d), cal.first_on_or_after(d)
         out["feature_day_primary"] = p.isoformat() if p else ""
-        out["feature_day_same_day_sensitivity"] = s.isoformat() if s else ""
-    if d < cal.first or d > cal.last:
+        out["feature_day_same_day_sensitivity"] = s_.isoformat() if s_ else ""
+        reason = "date only, no reliable time: not assumed available before 14:30; first trading session after the publication date"
+        day0 = d
+    if day0 < cal.first or not out["feature_day_primary"]:
+        out["feature_day_primary"] = out["feature_day_same_day_sensitivity"] = ""
+        out["calendar_status"] = "unresolved"
+        out["alignment_reason"] = (f"{reason}; session UNRESOLVED: outside the verified DSE calendar "
+                                   f"({cal.first.isoformat()}..{cal.last.isoformat()})")
         out["timing_note"] = (out["timing_note"] + "; " if out["timing_note"] else "") + "outside price calendar"
+        return out
+    out["calendar_status"] = "verified" if cal.is_verified(date.fromisoformat(out["feature_day_primary"])) else "unresolved"
+    out["alignment_reason"] = reason
     return out

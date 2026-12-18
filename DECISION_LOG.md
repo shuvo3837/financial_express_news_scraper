@@ -95,3 +95,132 @@ Technical and research decisions for the Financial Express (FE) news dataset, ne
   - the sampled day 2013-10-17 and all earlier sampled days have none;
   - the four 2012-01 "stock-corporate" listings contain weekend feature pages.
 - **Consequence:** `build.LIVE_BUSINESS_SECTIONS_FROM = 2013-11-01`. Days fed by earlier source dates are at best `partial` coverage, because their business news comes from Wayback captures only.
+
+---
+
+## Approved Model 2 methodology (researcher decision, 16 December 2026)
+
+Source: "Research Methodology Update — Model 2", approved 2026-12-16. The entries below record approved decisions. Earlier entries are kept unchanged for the record; where an earlier entry is superseded, this is stated here.
+
+### D-14 · Primary Model 2 training period starts 2014-01-01 (APPROVED)
+- **Decision:** the primary Model 2 training dataset begins on or after **2014-01-01**. It ends at the last date common to the market data and the validated news data. The market data end on **2026-01-22**, so later news stays in the news archive only and is not part of the benchmark dataset.
+- **2012–2013:** kept in the standalone news archive but excluded from primary training.
+  - **2013:** a partial historical archive (Wayback-limited until October, live from 2013-11-01). It may be used only for clearly labelled exploratory or robustness analysis.
+  - **2012:** a sampled business-news archive, kept for historical reference only.
+  - Neither year is described as complete coverage.
+- **Implementation:** `config/settings.json` → `model2.primary_start`. Every daily feature row carries `primary_period` (True if the date is ≥ 2014-01-01 and on the verified calendar, which ends 2026-01-22).
+- **Rationale:** the archive feasibility gate (`reports/ARCHIVE_FEASIBILITY_REPORT.md`) classes 2014–2026 as VERIFIED COVERAGE, 2013 as PARTIAL and 2012 as LIMITED. A primary sample with uniform source coverage avoids a structural break in news volume.
+- **Model 1 comparison:** Model 1 is frozen. The comparison uses Model 1's exact common eligible dates, frozen target definition and walk-forward folds (`docs/MODEL_2_METHODOLOGY.md`). This resolves the open question in D-07 and `ARCHIVE_FEASIBILITY_REPORT.md` §4.
+
+### D-15 · Prediction information cutoff 14:30 Asia/Dhaka (APPROVED)
+- **Decision:** the cutoff for trading session T is **14:30 Asia/Dhaka**. All timestamps are normalised to Asia/Dhaka.
+- **Rules** (`fe_news.timing.feature_day`):
+  - Published ≤ 14:30 on session T, with a reliable timestamp → session T.
+  - Published after 14:30 → the next trading session.
+  - Published on a weekend or market holiday → the next trading session.
+  - **Date-only** publication (no reliable time) → never assumed available before 14:30, so it goes to the first trading session **after** the publication date. This was already the primary rule; it is now approved. The same-day variant remains a labelled sensitivity column only.
+  - Missing or unreliable publication date → excluded from features and kept in the review dataset (D-17).
+  - Archive capture timestamps are never used as publication timestamps.
+- Every article now carries `timestamp_status`, `calendar_status` and `alignment_reason`, alongside `publication_date`, `publication_timestamp` (Asia/Dhaka), `publication_timestamp_utc`, `date_raw` and `feature_day_primary` (the assigned session).
+- Settings note: `timing.prediction_cutoff_confirmed`. This replaces the "must be confirmed by the researcher" caveat in `_market_close_note`.
+
+### D-16 · Unverified calendar dates are UNRESOLVED (supersedes the extension in D-07)
+- **Decision:** the earlier rule (D-07) added invented Sunday–Thursday sessions outside the price calendar, flagged `calendar_verified=False`. That rule is **disabled** (`timing.calendar_extension.enabled = false`; the setting is kept for the record).
+- The trading calendar is now the verified DSE sessions in the Model 1 price files: **2012-10-01 → 2026-01-22**. Weekdays missing from the price files are treated as non-trading days (holidays or closures).
+- An article whose session cannot be determined from the verified calendar gets **no session**, with `calendar_status = unresolved`. That covers publication before 2012-10-01, or no verified session after the publication time. It does not feed features. Daily feature files contain verified trading days only.
+- **Still pending:** an authoritative DSE holiday calendar for dates outside the price calendar (`REMAINING_TASKS.md`).
+
+### D-17 · Unreliable publication dates go to the review dataset
+- An otherwise valid article whose publication date is missing (`no_page_publication_date`) or contradicts the FE edition listing (`listing_vs_page_date_conflict`, mostly slug collisions) is now written to `data/clean/review_news.csv`. It carries `review_reason = date_unreliable:…` and `in_final = False`. It is excluded from final and from all features.
+- Before this change, such articles were in `rejected_news.csv`. Articles whose extraction was partial (not an article) remain rejected.
+
+### D-18 · Automated feature-level leakage audit; the build fails on violation
+- `fe_news.leakage.audit_features` runs inside `build-dataset` and writes `data/processed/leakage_audit.csv`. For every daily stock, sector and market row it checks:
+  1. every contributing timed article was published ≤ 14:30 on its session;
+  2. every date-only article's session is after its publication date;
+  3. every session is a verified trading day;
+  4. `news_volume` equals an independent recount of articles assigned to that session (reproducibility);
+  5. `recency_window_volume` equals a recount over the 7 sessions ending at T, so no future session contributes.
+- Any FAIL stops the build. Tests in `tests/test_leakage.py` and `tests/test_timing.py` cover:
+  - after-cutoff articles, including ±1 s around 14:30 in Dhaka and UTC input;
+  - weekends and holidays;
+  - missing timestamps and missing dates;
+  - dates before and after the verified calendar;
+  - injected leaks (an after-cutoff article in a session, a future count in a recency window).
+
+### D-19 · No news–market merge in this project until the corrected rebuild is verified
+- Restated from the approved methodology. News is aggregated independently (daily stock, sector and market) and joined to market data in Model 2 only:
+  - stock rows on `trading_date + ticker`;
+  - sector rows on date + sector;
+  - market rows on date.
+
+  Article rows are never merged directly with market rows.
+
+### D-20 · NaN window counts on not-crawled sessions (added 2026-12-16, late evening)
+- **Finding:** the first corrected rebuild (build 5) failed the D-18 recency checks: 371 stock, 568 sector and 221 market rows, for example `2013-01-02/Banking: 0 != 17`.
+  - No future article was involved. All cutoff, calendar, date-only and volume checks passed.
+  - The cause was a definitional mismatch. `features.py` sets `recency_window_volume` to **NaN** on a `not_crawled` session with no observed news, because the true window total is unknown. The audit read NaN as 0 and compared it with a recount of the past window.
+- **Decision:** features keep the NaN; an unknown value is not reported as a count (consistent with D-13 and the coverage rules). The audit now:
+  - accepts NaN in `recency_window_volume` and `news_volume` **only** on `not_crawled` rows;
+  - fails NaN on any `complete` or `partial` row;
+  - still requires every non-NaN value to equal the recount over the 7 sessions ending at T.
+
+  A regression test was added (`tests/test_leakage.py::TestFeatureAuditNaN`).
+- **Result:** rebuild 6 (`--skip-process`, the same extraction snapshot as build 5) passes all 12 audit checks (`data/processed/leakage_audit.csv`).
+
+### D-21 · Gate B: frozen 15-feature news set and the Model 2 export (2026-12-18)
+- **Context:** DSE Research Plan v4 §4.3 targets about 20 or fewer engineered daily news features, frozen before the final Model 2 evaluation (P7 / Gate B). The pipeline produces about 40 candidates: 11 stock, 11 sector, 11 market, plus 7 financial and macro.
+- **Decision:** freeze 15 features, the same 5 at each of the plan's three levels (company / sector / market):
+  - `news_volume` and `has_news`: the plan's article count and has-news indicator;
+  - `avg_sentiment`: mean sentiment;
+  - `recency_weighted_sentiment` and `recency_window_volume`: recency/decay and the 7-session aggregate.
+- **Dropped:** `positive_count`, `negative_count`, `neutral_count`, `net_sentiment`, `pos_neg_balance`, `sentiment_intensity`, the financial and macro market variants, and article type.
+  - They are redundant with the kept set, or undefined on most rows (`pos_neg_balance`).
+  - Article type had validation accuracy 0.52.
+  - All stay in `data/processed/` for robustness checks only.
+- **Chosen before evaluation:** this set was chosen before any Model 2 result exists, from the plan's feature list, not by looking at predictive performance.
+- **Export:** `fe_pipeline.py export-model2` writes `data/model2/fe_news_features_model2.csv` and a manifest.
+  - It refuses to run unless the leakage audit is all PASS.
+  - It covers the primary period only, with one row per (session, ticker).
+  - Rows with no news on crawled sessions are filled with 0 for counts and sentiment. This is a constant, not fitted, with `has_news` = 0. Uncrawled sessions stay NaN, with `news_features_available` = 0.
+  - Nothing from the price data is read (D-19).
+
+### D-22 · Parallel extraction in build-dataset (2026-12-18)
+- `process()` now uses an ordered process pool (`imap`, cpu_count − 2 workers) instead of one core.
+- On a 400-page sample, the serial and parallel outputs were checked byte-for-byte **identical**. Only the wall-clock time changes: about 550 → about 1,700 pages per minute.
+
+### D-23 · Plan v4 reconciliation: what is and is not met (2026-12-18)
+- **Cutoff:** plan §4.4 says "end-of-day". The approved methodology (D-15) fixes it at 14:30 Asia/Dhaka, the DSE close. This is a clarification, not a change.
+- **P6 (human annotation) is NOT met.** All labels are AI. The human round is prepared: blank sheets, `annotation-merge --pass1/--pass2/--human-names`, and `docs/HUMAN_ANNOTATION_ROUND.md`. Until it is done, every sentiment figure must be reported as "validated against AI labels only".
+- **Other gates:** P3, P4/Gate A, P5 and P8 are met once the final rebuild passes the audit. Gate B is met by D-21.
+
+### D-24 · Faster FinBERT scoring with unchanged scores (2026-12-18)
+- **Finding:** on the full collection, 36,947 articles are in the FinBERT scope. At the build's rate (about 55 articles per minute) that is about 11 hours.
+  - Splitting the work into more processes did not help on this 15 W laptop CPU: 1×10 threads gave 55/min, 4×3 gave 48, 6×2 gave 42.
+  - The waste was padding. Each batch of 32 sentences was padded to its longest, while typical sentences are far shorter.
+- **Changes:**
+  1. `FinBert.probs` batches sentences sorted by token length, then restores the original order. Padded positions are masked, so the probabilities are the same. On 60 articles, labels and 4-decimal scores were **identical** (0 rows differ, maximum score difference 0.0), and the step ran 1.73× faster.
+  2. One FinBERT instance per process (`sentiment_run._finbert`), instead of reloading the model on every `score_frame` call.
+  3. `fe_pipeline.py score-sentiment` (`sentiment_parallel.py`) fills the cache by appending to shard files. The old path rewrote the whole cache every 200 articles. It is resumable.
+- **Unchanged:** the model, inputs, scope (D-12), thresholds and labels. This is a throughput fix, not a methodology change. Measured rate: about 130–150 articles per minute.
+
+
+### D-25 · Final rebuild verified; Model 2 news file released (2026-12-18)
+- **Build:** the final build of 2026-12-18 21:08 (`build_dataset_20261218T204150_manifest.json`) used the complete 2014-01-01 → 2026-01-31 live crawl.
+  - Clean: 118,182 final, 6,860 rejected, 4,188 in review.
+  - Sentiment: 39,623 articles labelled with FinBERT.
+  - **Leakage audit: 12 / 12 PASS. Tests: 207 pass.**
+- **Export:** `export-model2` wrote `data/model2/fe_news_features_model2.csv` (34,524 rows, SHA-256 `c02bf128b6dbf65e1cb2b8b6fd5e5ae449970c406dc68fc8ec49af02582913ea`).
+  - 34,500 complete rows.
+  - 24 not_crawled rows, all NaN:
+    - 2014-01-01, because its window includes 2013-12-31, which is outside the crawl;
+    - 2014-08-20, because 2014-08-19 is incomplete. It is treated as not crawled, conservatively, rather than partial.
+- **What is now met:**
+  - M1 is met, so the D-19 restriction is lifted: the news–market merge may be done in the Model 2 project.
+  - Plan v4 P3, P4, P5 and P8 are met.
+- **What is not met:** P6 (human annotation). The validation caveat stays in force.
+- **Density:** the share of sessions with news is stock 0.107, sector 0.639, market 0.946. Per Plan v4 §8.1, stock-level claims stay descriptive.
+- **Benign anomalies, checked:**
+  - 47 articles have their feature day on their publication date. All have a verified page timestamp at or before 14:30 (D-15).
+  - 3 articles share a body hash with another article. These are reprints on different dates and are kept.
+  - 2 not_crawled stock rows in 2013 have a count. They are outside the primary period and the export does not use them.
